@@ -1,0 +1,41 @@
+{
+  "cpu_logical_cores": 8,
+  "source_stream_fps": 30.0,
+  "frame_resolution": "640x480_equiv_mjpeg",
+  "unthrottled_max_throughput": {
+    "target_fps": 0.0,
+    "duration_s": 12.02,
+    "frames_captured": 360,
+    "frames_inferred": 357,
+    "frames_dropped_in_slot": 0,
+    "invalid_frames": 0,
+    "average_fps": 29.71,
+    "inference_ms_mean": 4.63,
+    "inference_ms_p95": 5.18,
+    "end_to_end_ms_mean": 9.18,
+    "end_to_end_ms_p95": 10.72,
+    "cpu_percent_mean_all_cores": 107.1,
+    "cpu_percent_max_all_cores": 129.2,
+    "rss_before_mb": 133.18,
+    "rss_peak_mb": 168.2,
+    "rss_after_stop_mb": 168.05
+  },
+  "paced_10fps_mode": {
+    "target_fps": 10.0,
+    "duration_s": 12.01,
+    "frames_captured": 364,
+    "frames_inferred": 120,
+    "frames_dropped_in_slot": 241,
+    "invalid_frames": 0,
+    "average_fps": 9.99,
+    "inference_ms_mean": 4.81,
+    "inference_ms_p95": 5.41,
+    "end_to_end_ms_mean": 26.19,
+    "end_to_end_ms_p95": 42.79,
+    "cpu_percent_mean_all_cores": 60.5,
+    "cpu_percent_max_all_cores": 79.4,
+    "rss_before_mb": 169.04,
+    "rss_peak_mb": 180.82,
+    "rss_after_stop_mb": 180.69
+  }
+}

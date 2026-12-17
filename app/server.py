@@ -5,16 +5,25 @@ from __future__ import annotations
 import csv
 import io
 import json
+import os
+import sys
 import time
+from contextlib import asynccontextmanager
 from pathlib import Path
 
 import numpy as np
 import onnxruntime as ort
 from fastapi import FastAPI, File, HTTPException, UploadFile
-from fastapi.responses import FileResponse, HTMLResponse
+from fastapi.responses import FileResponse, HTMLResponse, Response, StreamingResponse
 from PIL import Image, ImageOps
+from pydantic import BaseModel
 
 ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from app.camera import LiveCameraManager, discover_linux_cameras  # noqa: E402
+
 MODEL_PATH = ROOT / "model" / "student_activity_mobilenetv3.onnx"
 METRICS_PATH = ROOT / "model" / "training_metrics.json"
 MANIFEST_PATH = ROOT / "splits" / "split_manifest.csv"
@@ -31,7 +40,6 @@ IMG_SIZE = 224
 MEAN = np.array([0.485, 0.456, 0.406], dtype=np.float32).reshape(1, 3, 1, 1)
 STD = np.array([0.229, 0.224, 0.225], dtype=np.float32).reshape(1, 3, 1, 1)
 
-app = FastAPI(title="Student Activity Monitoring UI", version="1.0.0")
 _session: ort.InferenceSession | None = None
 
 
@@ -40,7 +48,11 @@ def get_session() -> ort.InferenceSession:
     if _session is None:
         if not MODEL_PATH.is_file():
             raise RuntimeError(f"Trained ONNX model not found at {MODEL_PATH}")
-        _session = ort.InferenceSession(str(MODEL_PATH), providers=["CPUExecutionProvider"])
+        opts = ort.SessionOptions()
+        opts.intra_op_num_threads = min(4, max(1, os.cpu_count() or 2))
+        opts.inter_op_num_threads = 1
+        opts.add_session_config_entry("session.intra_op.allow_spinning", "0")
+        _session = ort.InferenceSession(str(MODEL_PATH), sess_options=opts, providers=["CPUExecutionProvider"])
     return _session
 
 
@@ -92,6 +104,22 @@ def infer_image(img: Image.Image) -> dict:
             "does not measure mental attention or comprehension. Teacher review required."
         ),
     }
+
+
+camera_manager = LiveCameraManager(infer_fn=infer_image)
+
+
+@asynccontextmanager
+async def lifespan(_app: FastAPI):
+    # Preload shared ONNX session once so the first live camera frame avoids cold-start lag.
+    get_session()
+    try:
+        yield
+    finally:
+        camera_manager.stop()
+
+
+app = FastAPI(title="Student Activity Monitoring UI", version="1.1.0", lifespan=lifespan)
 
 
 @app.get("/", response_class=HTMLResponse)
@@ -171,6 +199,50 @@ def serve_corpus_image(activity_class: str, filename: str) -> FileResponse:
     if corpus_root not in target.parents or not target.is_file():
         raise HTTPException(status_code=404, detail="Image not found")
     return FileResponse(target)
+
+
+class CameraStartRequest(BaseModel):
+    source: str
+    target_fps: float = 0.0
+
+
+@app.get("/api/camera/devices")
+def camera_devices() -> dict:
+    return {"devices": discover_linux_cameras()}
+
+
+@app.post("/api/camera/start")
+def camera_start(req: CameraStartRequest) -> dict:
+    try:
+        return camera_manager.start(req.source, target_fps=req.target_fps)
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+
+@app.post("/api/camera/stop")
+def camera_stop() -> dict:
+    return camera_manager.stop()
+
+
+@app.get("/api/camera/status")
+def camera_status() -> dict:
+    return camera_manager.get_status()
+
+
+@app.get("/api/camera/snapshot")
+def camera_snapshot() -> Response:
+    jpg = camera_manager.get_latest_jpeg()
+    if jpg is None:
+        raise HTTPException(status_code=404, detail="No camera frame available yet")
+    return Response(content=jpg, media_type="image/jpeg")
+
+
+@app.get("/api/camera/stream")
+def camera_stream() -> StreamingResponse:
+    return StreamingResponse(
+        camera_manager.mjpeg_generator(),
+        media_type="multipart/x-mixed-replace; boundary=frame",
+    )
 
 
 if __name__ == "__main__":

@@ -62,12 +62,14 @@ A curated, audited **50/50 clean image corpus** for single-label classroom stude
 
 ## Run the Interactive Verification UI & Training Pipeline
 
-Launch the local FastAPI verification server to upload single/batch images or inspect predictions across the `test` / `val` / `train` splits:
+Launch the local FastAPI verification server to perform live camera inference (Android phone via USB/Wi-Fi or Linux USB webcam), upload single/batch images, or inspect predictions across the `test` / `val` / `train` splits:
 
 ```bash
 /home/miko/Work/Student_Activity/.venv/bin/python /home/miko/Work/Student_Activity/app/server.py
 # Then open http://127.0.0.1:8000 in your browser
 ```
+
+For Android USB/ADB, `v4l2loopback`, Wi-Fi stream, and Linux V4L2 setup details, see [docs/LIVE_CAMERA_SETUP.md](docs/LIVE_CAMERA_SETUP.md).
 
 Re-create leakage-safe splits or re-train and export the ONNX model:
 
@@ -96,11 +98,14 @@ Student_Activity/
 │   ├── student_activity_mobilenetv3.pt        # PyTorch state checkpoint (5.939 MB)
 │   └── training_metrics.json                  # Exact CV, static test & latency telemetry
 ├── app/
-│   ├── server.py                              # FastAPI + ONNX Runtime inference API
-│   └── static/index.html                      # Interactive upload & split-test web UI
+│   ├── camera.py                              # Decoupled OpenCV capture & bounded inference worker
+│   ├── server.py                              # FastAPI + ONNX Runtime API (uploads & live camera)
+│   └── static/index.html                      # Interactive live camera, upload & split-test UI
 ├── scripts/
 │   ├── create_splits.py                       # Scene-grouped stratified split generator
 │   ├── train_model.py                         # Embedded MobileNetV3 trainer & ONNX exporter
+│   ├── test_live_camera.py                    # Live camera lifecycle, fault & UI tests
+│   ├── benchmark_live_camera.py               # Sustained CPU, memory, FPS & latency benchmark
 │   └── auto_label_workflow.py                 # Original vision-labeling workflow
 ├── labels/                                    # 50 structured 12-field .txt annotation files
 ├── quality_assurance/                         # QA protocol, tracker, contact sheets & logs
@@ -121,3 +126,5 @@ Student_Activity/
 - **22-Column CSV Schema:** [docs/DATASET_SCHEMA.md](docs/DATASET_SCHEMA.md)
 - **Known Uncertainties & Biases:** [docs/DATASET_LIMITATIONS.md](docs/DATASET_LIMITATIONS.md)
 - **QA Protocol & Decision Log:** [quality_assurance/HUMAN_REVIEW_PROTOCOL.md](quality_assurance/HUMAN_REVIEW_PROTOCOL.md), [quality_assurance/REVIEW_DECISIONS.md](quality_assurance/REVIEW_DECISIONS.md)
+- **Live Camera Setup (Linux & Android):** [docs/LIVE_CAMERA_SETUP.md](docs/LIVE_CAMERA_SETUP.md)
+- **Live Camera Audit & Benchmarks:** [LIVE_CAMERA_IMPLEMENTATION_REPORT.md](audit/LIVE_CAMERA_IMPLEMENTATION_REPORT.md), [LIVE_CAMERA_PERFORMANCE_REPORT.md](audit/LIVE_CAMERA_PERFORMANCE_REPORT.md)
