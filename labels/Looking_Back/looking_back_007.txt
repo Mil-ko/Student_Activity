@@ -1,0 +1,41 @@
+Image Filename: looking_back_007.jpg
+Assigned Class: Looking_Back
+
+Detailed Visual Description:
+In a classroom with three visible rows of desks oriented toward a projection screen on the front-left wall, the prominent foreground-center student seated in the middle row is turned backward toward the rear of the room. While his legs remain angled left under his desk, his torso is rotated clockwise toward the right aisle, his right arm is draped backward over the top of the chair backrest, and his left arm hangs downward near his lap. His head is turned sharply to the right in right-rear profile, directing his gaze backward across the aisle toward the rear row of desks and away from his open spiral notebook and pen sitting unused behind him. All other clearly visible students face left toward the front screen or engage with their desks: four students in the front-left row look left toward the screen (the nearest with an open laptop); three additional students further along the middle row face left (the student immediately beside the target types on an open laptop); and five seated students in the rear-right row face left toward the screen, with the foreground-right student typing on an open laptop. At the far-right foreground edge, a partially cropped student's hands hold a pen writing in a spiral notebook, while two mobile phones lie flat and untouched on the right-hand desk.
+
+Number of Visible Students:
+13–15 (13 seated students with heads and upper bodies clearly visible across three rows, plus 2 partially cropped individuals along the right edge—hands writing in the lower-right foreground and a partial face behind the foreground-right student; minor occlusion behind the foreground-center student and at the frame edges)
+
+Primary Student's Posture:
+Seated on a rolling chair in the middle row with legs angled left under the desk, upper torso twisted clockwise toward the right aisle, right arm draped backward over the chair backrest, and left arm resting downward near the lap.
+
+Head Orientation:
+Turned sharply to the right into a right-rear profile (roughly 150–170 degrees away from the front-left projection screen), directing gaze backward across the aisle toward the rear row of desks.
+
+Body Orientation:
+Lower body and knees remain angled left toward the middle desk and front of the classroom, while the upper torso and shoulders are twisted clockwise (~60–90 degrees) toward the right aisle, facing away from the desk and projection screen.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+The illuminated projection screen on the left wall and the uniform left-facing gaze of all 12 other clearly visible students establish left as the classroom front. In contrast, the foreground-center student has rotated his upper body away from his desk and unused notebook/pen, draped his right arm backward over his chair backrest, and turned his head sharply right to look backward across the aisle toward the rear row.
+
+Classroom Environment:
+Indoor lecture/seminar classroom with a wall-mounted projection screen displaying bright slide/desktop content and an adjacent whiteboard on the front-left wall, carpeted flooring, a distant side desk with a monitor, and three parallel rows of rectangular desks with rolling mesh-back chairs holding laptops, notebooks, and pens.
+
+Camera Perspective and Angle:
+Eye-level to slightly elevated camera viewpoint positioned behind and to the left-rear of the middle row, angled diagonally across the classroom rows toward the front-left screen and far wall.
+
+Lighting Conditions:
+Dimmed indoor classroom lighting typical of a presentation, illuminated mainly by the bright projection screen on the front-left wall, ceiling fixtures, and laptop screens.
+
+Image-Specific Characteristics:
+Sharp, well-resolved image of the foreground-center student's posture, arm placement, and head profile, with minor depth softness in the far background, partial cropping of two individuals along the right edge, and an empty desk/chair at the immediate lower-left foreground.
+
+Ambiguities or Limitations:
+Because the foreground-center student is viewed from a rear-right angle, his eyes and mouth are not clearly visible, so his exact focal target in the rear row (or off-camera to the right) and whether he is silently glancing or speaking cannot be determined. His upper body partially occludes the space behind him along the middle row, two individuals at the right border are partially cropped, and a dark shape beneath the far-left empty desk edge is ambiguous.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent with Looking_Back. The projection screen on the left wall and the uniform left-facing orientation of all surrounding students clearly define the front of the room. The prominent foreground-center student exhibits a clear torso twist and sharp head turn ~150–170 degrees away from the screen and his own desk toward the rear row across the aisle. He is turned away from the adjacent neighbor seated further along his own desk (who remains focused on a laptop), ruling out Side_Talking with his row neighbor, and no rear-row peers are visibly interacting with him.
+
+Manual Review Required: No

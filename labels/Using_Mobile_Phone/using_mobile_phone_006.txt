@@ -1,0 +1,41 @@
+Image Filename: using_mobile_phone_006.jpg
+Assigned Class: Using_Mobile_Phone
+
+Detailed Visual Description:
+A foreground student is seated at a wooden study table facing forward with an open book, a notebook with a pen resting on it, and stacks of spine-labeled hardcover books on the desk surface. She leans slightly forward with her right elbow resting on the table/notebook area and her right hand propping up her right cheek/jaw. Her left forearm rests near the table edge while her left hand is raised slightly above the open book, gripping a black smartphone upright in portrait orientation with the rear casing and upper-left camera lens facing the camera and the screen directed toward her face. Her head is tilted slightly downward and her gaze is fixed directly on the phone screen with a slight smile rather than on the open book or notebook below, with no peer interaction occurring. In the heavily out-of-focus right mid-background, a second seated individual is visible at another table with their head bowed downward and their right hand raised against the top of their head.
+
+Number of Visible Students:
+2 (1 clearly visible foreground student and 1 out-of-focus background individual seated further back to the right; deeper background areas are heavily blurred with no other distinct figures visible)
+
+Primary Student's Posture:
+Seated upright and leaning slightly forward at the desk, resting her right elbow on the table with her right hand supporting her cheek/jaw while raising her left hand above the desk to hold a mobile phone.
+
+Head Orientation:
+Head faces forward toward the desk/camera plane while tilted slightly downward, with eyes directed down toward the smartphone screen held in her left hand.
+
+Body Orientation:
+Torso is seated upright and oriented directly forward toward the study desk and camera, leaning slightly forward with both forearms supported on the desk surface.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+A black smartphone with a visible rear camera lens is gripped upright in the foreground student's left hand (thumb and fingers wrapping around the edges and back), angled directly toward her face, while her head tilts slightly down and her eyes gaze intently onto the device screen rather than the open book, notebook, and pen on the table below.
+
+Classroom Environment:
+Library or academic study hall rather than a lecture classroom: the foreground wooden study table holds an open book, an unused notebook with a pen resting on it, a closed notebook, and stacks of hardcover books bearing white library spine labels; the blurred background shows rows of wooden study tables/dividers and bookshelves on the left, with no visible board or instructor.
+
+Camera Perspective and Angle:
+Eye-level, front-facing medium close-up shot positioned across the study desk from the foreground student, capturing her upper body, hands, smartphone, and study materials in sharp focus while heavily blurring the background.
+
+Lighting Conditions:
+Bright, even, warm-toned indoor ambient lighting from overhead diffused ceiling light panels visible in the background, illuminating the student's face, hands, smartphone, and desk surface cleanly without harsh shadows.
+
+Image-Specific Characteristics:
+Shallow depth of field keeps the foreground student, hands, smartphone, and open book sharp while strongly blurring the background; clean composition and controlled lighting suggest a posed stock photograph; the smartphone screen faces away from the camera toward the user.
+
+Ambiguities or Limitations:
+Only the rear casing and top-left camera lens of the smartphone are visible because the screen faces the student, though her hand grip and downward gaze clearly establish active phone use. The setting depicts a library or study hall (bookshelves and spine-labeled hardcover books) rather than a traditional lecture classroom, and the shallow depth of field suggests a posed stock photograph. The single blurred individual seated in the right mid-background has their head angled down with one hand on their head, making their specific activity too out of focus to confirm.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent: Clear, direct visual evidence supports Using_Mobile_Phone. The foreground student actively holds a smartphone upright in her left hand above the desk and directs her gaze downward at the screen with a slight smile, leaving the open book, notebook, and pen in front of her unused. While the environment is a library/study hall rather than a lecture classroom and only the rear of the phone faces the camera, the primary behavior unmistakably shows mobile phone use in an academic study setting.
+
+Manual Review Required: No

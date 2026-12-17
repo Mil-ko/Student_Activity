@@ -1,0 +1,41 @@
+Image Filename: looking_back_008.jpg
+Assigned Class: Looking_Back
+
+Detailed Visual Description:
+In the center foreground, a single student seated in the frontmost visible row (flanked by empty seats on both sides) has turned around in his chair to face backward toward the second seating row. His back faces directly toward the camera and front-row desk while his upper torso is twisted backward toward the second row, with his left elbow and hand resting on the front-row desk and his right arm raised and extended backward onto the surface of the second-row desk. His head is turned backward toward the second-row desk area where one student sits behind an open laptop with a hand near an open notebook and another sits beside her; his face is completely turned away from the camera. Neither of those second-row students returns his gaze—both remain facing forward-left with their eyes directed toward the front of the lecture hall. To the right in the second row, another student leans slightly forward, holding a pen in his right hand and actively writing in an open spiral notebook. Two mobile phones lie flat and untouched on the second-row desk (one beside the open laptop and one beside the spiral notebook). Across all middle and rear tiered rows, every other visible student is oriented forward toward the front of the hall—attending toward the front, writing in notebooks, or working behind open laptops.
+
+Number of Visible Students:
+Uncertain (approximately 29-30 visible students; exact count is ambiguous because students at the far-left and far-right frame edges are partially cropped and multiple students in the middle and rear rows are partially occluded behind open laptops and seated peers).
+
+Primary Student's Posture:
+Seated in the frontmost visible row with his upper body twisted backward in his chair; left elbow and closed hand propped on the front-row desk and right arm extended backward onto the second-row desk.
+
+Head Orientation:
+Turned backward relative to the forward classroom seating direction (angled toward the upper-left/second row behind him, with only the back of his head visible to the camera and his face turned completely away).
+
+Body Orientation:
+Seated in a forward-facing front-row chair, his torso is strongly twisted backward (roughly 135-180 degrees away from the forward classroom axis) so that his back faces the camera and front desk while his chest and shoulders angle toward the second seating row behind him, with his left arm anchored on his own front-row desk and his right arm extending onto the second-row desk.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+1) All other visible students in the tiered hall face forward toward the camera/lower-left, establishing the forward direction of the classroom; 2) the foreground student sits in a front-row chair (flanked by empty seats and armrests) yet turns his back to the front desk and camera; 3) his head is angled backward toward the second-row desk/peers rather than forward; 4) his right arm rests back onto the second-row desk while his left forearm stays propped on his front-row desk; 5) adjacent seats in his own row are empty, ruling out same-row side interaction.
+
+Classroom Environment:
+Tiered university lecture hall with wooden theater-style seats with armrests behind continuous stepped long desks, three tall multi-pane windows along the left wall, a drop ceiling with recessed lighting panels, and open laptops, notebooks, and pens in active use across the rows.
+
+Camera Perspective and Angle:
+Slightly elevated front-of-room perspective positioned near the front of the lecture hall, looking diagonally upward and backward across the tiered seating rows.
+
+Lighting Conditions:
+Bright, even natural daylight entering through the tall left-side windows combined with diffuse overhead indoor lighting, clearly illuminating postures, hands, and desk interactions with minimal harsh shadows.
+
+Image-Specific Characteristics:
+Sharp focus and clear visibility across foreground and midground rows; the primary target occupies the center foreground immediately in front of the camera with an unobstructed view of his back, head turn, and arm placement, while upper rows appear progressively smaller and partially obstructed by open laptop lids.
+
+Ambiguities or Limitations:
+Because the primary student is turned away from the camera, his facial expression, exact eye-gaze target (whether looking at one of the two second-row students behind him or at the notebook on their desk), and whether he is speaking cannot be directly observed. His legs and seat pan are hidden below the foreground desk edge. Additionally, students at the far-left and far-right frame edges are partially cropped, and several background students are partially occluded behind open laptops and peers.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent with Looking_Back. The primary foreground student clearly breaks from the uniform forward-facing orientation of all surrounding peers by twisting his torso backward in his front-row seat, propping his right arm onto the second-row desk behind him, and turning his head completely backward toward the second row. Adjacent seats in his own row are empty (ruling out side-by-side Side_Talking), and the two second-row students behind him remain oriented forward toward the front of the room without visible reciprocal gaze or interaction.
+
+Manual Review Required: No

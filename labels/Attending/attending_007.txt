@@ -1,0 +1,41 @@
+Image Filename: attending_007.jpg
+Assigned Class: Attending
+
+Detailed Visual Description:
+Whole-classroom lecture scene showing 19 seated students arranged in desk rows facing a front projection screen and a standing instructor near a podium monitor who faces the class with one hand raised in a speaking gesture. In the foreground, two students sit side-by-side leaning slightly forward over the desk and actively taking notes: the foreground-left student holds a pen in his right hand writing in a two-page open spiral notebook, and the foreground-right student holds a blue pen in her right hand writing in an open notebook. Behind and to the right, students across the middle-right, front-right, and back-right rows sit upright or lean slightly forward toward their desks while orienting their faces and eyes forward-left toward the projection screen and instructor; several students rest a chin lightly on one hand or clasp hands near chin/desk level while maintaining attentive forward gaze. Three students have open laptops positioned in front of them facing forward (one in the left-center third row displaying a bright document page, one in the middle-right row, and one near the front-right window). On the left-center third-row desk beside the laptop and a water bottle, a small dark rectangular phone-like object lies flat and untouched while the student faces forward toward the laptop and screen. Students in the front-left and center-left rows sit upright facing straight toward the screen, with an open notebook visible on the second-row left desk. No peer conversation, backward head turns, sleeping postures, or active mobile phone use are visible.
+
+Number of Visible Students:
+19 (all 19 visible seated students are unambiguously countable, including 1 partially cropped at the far-right edge; 1 standing instructor at the front is excluded from the student count)
+
+Primary Student's Posture:
+Seated classroom lecture posture across all 19 students: the two prominent foreground students lean slightly forward over the desk writing with pens in open notebooks, while the remaining students sit upright or slightly leaned forward in their chairs, several resting a chin lightly on one hand or clasping hands while watching the front screen and instructor.
+
+Head Orientation:
+The two foreground note-taking students have their heads tilted downward toward their open notebooks. The remaining 17 students have their heads oriented forward or forward-left toward the projection screen and standing instructor (seen from behind in the left rows and in left or three-quarter profile in the right rows); zero students have heads turned backward or sideways toward peers.
+
+Body Orientation:
+All 19 visible students have their torsos/bodies oriented forward or forward-left in alignment with the desks facing the projection screen and instructor. The two foreground note-taking students keep their torsos angled forward toward the desk while tilting their heads downward onto their notebooks; the remaining listening and laptop-using students keep both torsos and heads aligned forward toward the front of the room.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+1) Foreground-left student holds a pen in his right hand writing in an open spiral notebook; 2) foreground-right student holds a blue pen in her right hand writing in an open notebook; 3) open notebooks and three forward-facing open laptops sit directly in front of seated students; 4) right-side and back-right students seen in left profile show eyes and faces oriented directly toward the front projection screen and the standing gesturing instructor; 5) front-left and center-left students sit upright facing directly toward the illuminated projection screen; 6) absence of backward head turns, peer-oriented conversations, desk-slumped sleeping postures, or handheld phone interaction.
+
+Classroom Environment:
+University/college lecture classroom with parallel rows of wooden-topped desks and black-framed chairs, a central aisle separating left and right seating sections, a large front projection screen displaying a bright slide flanked by two whiteboards with faint erased markings, a ceiling-mounted projector, a black podium with a mounted monitor near the front-right corner, and tall windows with partially lowered blinds along the right wall showing dark dusk/evening sky outside.
+
+Camera Perspective and Angle:
+Elevated rear-right high-angle wide shot looking diagonally across the classroom toward the front-left projection screen, capturing the two foreground note-taking students in back-right three-quarter view, the left rows from behind, and the right rows in left profile/three-quarter view.
+
+Lighting Conditions:
+Dim warm overhead artificial indoor lighting paired with bright white illumination from the front projection screen and dark-blue evening twilight visible through the right-side windows, producing soft shadows beneath desks and chairs.
+
+Image-Specific Characteristics:
+Wide whole-classroom composition rather than a tight single-student view; dim warm indoor illumination with moderate resolution/softness on distant details, rendering projected slide text and distant laptop screens illegible, and partially cropping one student at the far-right frame border.
+
+Ambiguities or Limitations:
+1) Students in the front-left and center-left rows are seen from behind, so their eyes and facial expressions are not directly visible; their attentiveness is supported by upright forward-aligned head/torso postures and open desk materials rather than visible gaze. 2) Text on the front projection screen and on open laptop screens is blurred/overexposed and illegible. 3) A small dark rectangular phone-like object rests flat and untouched on the left-center third-row desk beside a water bottle and open laptop, with no visible physical or visual interaction. 4) One student at the far-right frame edge is partially cropped.
+
+Class-Consistency Assessment:
+Status: Consistent
+Clear, direct visual evidence across the classroom supports Attending: the two prominent foreground students are actively taking handwritten notes in open notebooks, visible students in the middle-right and back-right rows have their heads and eyes directed forward-left toward the projection screen and gesturing instructor, front-left and center-left students sit upright facing the screen with open notebooks and a forward-facing laptop, and no students exhibit Looking_Back, Side_Talking, Sleeping, or Using_Mobile_Phone behaviors.
+
+Manual Review Required: No

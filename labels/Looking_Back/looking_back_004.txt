@@ -1,0 +1,41 @@
+Image Filename: looking_back_004.jpg
+Assigned Class: Looking_Back
+
+Detailed Visual Description:
+Inside a bright university classroom, an instructor stands at the front-left whiteboard writing mathematical equations while seated classmates across aligned wooden desk rows face forward taking notes or using laptops. In the prominent foreground center, a female student in a beige knit sweater pauses writing with a pen held in her right hand on an open spiral notebook, twisting her upper torso and turning her head ~160 degrees backward over her left shoulder to look directly back toward the male student in a dark hoodie seated directly behind her.
+
+Number of Visible Students:
+Approximately 12 to 14 visible students across the classroom rows (several peers in back-right rows are partially occluded behind foreground heads, and a bottom-right foreground student is cropped to writing hands); 1 student visibly exhibits Looking_Back.
+
+Primary Student's Posture:
+Target student sits properly in her middle-row chair with knees beneath her forward-facing desk, right hand holding a pen paused on her open notebook, left hand resting near her lap, and upper torso twisted toward the rear.
+
+Head Orientation:
+Target student's head rotates ~160 degrees backward over her left shoulder away from the front-left whiteboard and instructor toward the student behind her.
+
+Body Orientation:
+Target student's hips and legs stay oriented forward toward her desk while her shoulders and upper torso rotate backward-left.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Clear backward head and upper-torso rotation away from the active whiteboard lecture and her own paused note-taking notebook toward a student seated in the row behind her.
+
+Classroom Environment:
+Bright university classroom with aligned wooden/metal desks and chairs, front-left whiteboard, large right-side windows, backpacks, water bottles, and laptops.
+
+Camera Perspective and Angle:
+Eye-level side-front aisle view looking diagonally across the classroom rows toward the rear-right windows.
+
+Lighting Conditions:
+Bright overcast natural window daylight supplemented by overhead rectangular ceiling fluorescent panels.
+
+Image-Specific Characteristics:
+Synthetic classroom image (1152x864) with anatomically accurate hands/pen grip, physically normal chairs, and uniform front-to-back row orientation.
+
+Ambiguities or Limitations:
+Back-right peers are partially occluded and a bottom-right foreground peer is cropped to writing hands on a notebook; note-taking posture in background peers does not obscure the central Looking_Back target.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent: Clear backward gaze and torso twist toward a rear classmate relative to an unambiguous whiteboard front.
+
+Manual Review Required: No

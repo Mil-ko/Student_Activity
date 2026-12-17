@@ -1,0 +1,41 @@
+Image Filename: sleeping_010.jpg
+Assigned Class: Sleeping
+
+Detailed Visual Description:
+In the immediate foreground, a student is slumped forward over the curved edge of a light-gray study table with his eyes closed, resting his head sideways on a bunched patterned fabric used as an improvised pillow atop a closed hardcover textbook ('World Religions') and loose white sheets of paper. His visible left eye is fully shut, his facial expression is slack, and his left upper arm hangs straight down beside the table edge with the forearm extending out of the bottom frame; there is no active reading, writing, or device interaction. To the far left at the same table, a partially cropped peer sits upright with his right forearm resting flat on the tabletop and no visible writing tool or device. Behind the foreground student on the right, a third student is visible from the shoulders up with his head tilted steeply downward, though his hands and desk area are occluded by the sleeping student's torso. Further back behind a counter, an older adult (likely a librarian or staff member) is partially visible near a computer monitor, globe, and potted plant.
+
+Number of Visible Students:
+3 (1 foreground target student, 1 partially cropped peer at the far left, and 1 peer in the right midground; additionally, 1 adult figure—likely a librarian or teacher—is partially visible behind a rear counter)
+
+Primary Student's Posture:
+Torso slumped heavily forward over the table edge, head resting sideways on a bunched cloth atop a closed textbook and loose papers, and visible left upper arm hanging slackly downward past the edge of the table (lower forearm out of frame; right arm occluded).
+
+Head Orientation:
+The foreground student's head is lowered and turned sideways onto the table surface with the right side of the head resting on the folded cloth, the left side of the face turned up toward the camera, and the nose/chin angled slightly downward toward the lower left. The far-left peer's head is upright (mostly cropped above the upper-left edge), and the right-midground peer's head is tilted downward with gaze directed below the foreground student's shoulder.
+
+Body Orientation:
+The foreground student's upper torso is slumped steeply forward and downward over the edge of the curved table, with his back angled toward the lower-right foreground. The far-left peer sits upright with torso angled toward the table; the right-midground peer's upper shoulders face forward toward the camera/table area while the lower body is occluded.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Visible left eyelid is completely closed with a relaxed facial expression; head rests horizontally on a makeshift cloth pillow placed over a closed textbook and papers; upper torso is collapsed forward onto the table edge; left upper arm hangs vertically downward with no muscular engagement or object manipulation; no phone, pen, or active study interaction is present.
+
+Classroom Environment:
+School library or academic study center featuring a light-gray curved laminate study table in the foreground, tall bookshelves lined with cataloged books along the right, a rear circulation/reference counter holding a monitor, small globe, and potted plant, a central structural column displaying a wall-mounted cross, and a doorway/hallway with an exit sign in the rear.
+
+Camera Perspective and Angle:
+Medium close-up shot taken near tabletop height at the curved edge of the study table, angled slightly across the foreground student toward the rear counter and bookshelves, with a shallow depth of field keeping the foreground student in sharp focus while softly blurring the background.
+
+Lighting Conditions:
+Bright, even indoor fluorescent overhead lighting from recessed ceiling grid panels, casting soft shadows beneath the sleeping student's jawline, under the bundled cloth, and below the table edge.
+
+Image-Specific Characteristics:
+Tight foreground framing on a single sleeping student whose closed textbook ('World Religions' with a yellow 'USED' spine sticker) and loose papers serve solely as a base under an improvised cloth pillow; shallow depth of field isolates the primary subject against a school library backdrop.
+
+Ambiguities or Limitations:
+The target student's right eye, right cheek, right arm, and lower left forearm/hand are occluded or extend below the bottom frame edge, so only the left side of his face and upper left arm are visible. Additionally, the far-left peer's face and eyes are mostly cropped above the upper-left corner, the right-midground peer's hands and workspace are occluded behind the foreground student's torso, and the room is a school library/study space rather than a traditional lecture classroom. None of these minor limitations create ambiguity regarding the primary student's sleeping posture.
+
+Class-Consistency Assessment:
+Status: Consistent
+The primary visual evidence strongly and directly supports the assigned class Sleeping. The foreground student is framed clearly in sharp focus with his visible left eye completely shut, relaxed facial muscles, head resting sideways on a bundled cloth pillow atop a closed textbook and loose papers, torso slumped over the table edge, and left upper arm hanging slackly downward. No competing activity class (Attending, Looking_Back, Side_Talking, or Using_Mobile_Phone) is plausible for the primary subject, and the school library environment is an appropriate academic setting.
+
+Manual Review Required: No

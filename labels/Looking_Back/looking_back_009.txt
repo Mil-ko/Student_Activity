@@ -1,0 +1,41 @@
+Image Filename: looking_back_009.jpg
+Assigned Class: Looking_Back
+
+Detailed Visual Description:
+In the right-center foreground, a seated student in a tablet-arm chair has paused her desk work and turned away from the front of the classroom to look backward toward the rear of the room. Her legs remain positioned beneath her forward-facing wooden tablet surface, where an open spiral-bound notebook with handwritten notes on one page and an unused blue pen resting on top are placed. While her torso is twisted sideways toward the camera with her right hand resting on the far edge of the desk surface and her left arm draped backward over the top of the chair backrest, her head is rotated sharply over her left shoulder toward the right edge of the frame. Her eyes are shifted further toward the right corners of her sockets, directing her gaze behind her chair toward the rear-right area of the room with her mouth slightly parted. In the left midground and background, four clearly visible classmates sit facing toward the left of the frame (the front of the room): two students in the closer left row lean slightly over their desks with pens in hand writing/working in notebooks, and two students in the center-left background sit facing forward. Two additional partially occluded individuals are visible in the background—a partial head and shoulder directly behind the nearer center-left student, and the crown of a head just behind the foreground student's left shoulder—while several desks in the center-rear are empty. No mobile phone is visible anywhere in the frame.
+
+Number of Visible Students:
+5-7 (5 clearly visible students—1 primary foreground student and 4 forward-facing classmates on the left—plus 2 heavily occluded individuals: a partial head/shoulder behind a center-left student and the top of a head behind the foreground student's left shoulder)
+
+Primary Student's Posture:
+Seated upright in a tablet-arm chair with lower body directed forward under her desk, torso twisted sideways to the left, right arm extended forward with hand resting on the desk edge near her open notebook and unused pen, left arm slung backward over the chair's backrest, and head turned backward over her left shoulder.
+
+Head Orientation:
+Turned sharply over her left shoulder toward the right edge of the frame (facing backward toward the rear of the classroom, roughly 135 to 160 degrees rotated from the forward-facing classroom direction), with eyes shifted further rightward/backward and mouth slightly parted.
+
+Body Orientation:
+Lower body and knees remain directed forward toward her attached wooden tablet desk (facing left in the frame, aligned with the front of the classroom), while her upper torso and shoulders are twisted roughly 70 to 90 degrees to her left (angled toward the camera/side of the room) with her left arm draped backward over the chair backrest.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+1) Classroom forward direction (left of frame) is unambiguously defined by desk orientation and all visible classmates facing left, with two students on the left actively writing in notebooks. 2) The foreground student's lower body, open spiral notebook, and unused pen remain oriented toward the front-left, while she ceases writing and drapes her left arm over the chair backrest. 3) Her head rotates sharply past her left shoulder and her eyes shift sideways toward the right/rear of the classroom behind her seat. 4) Nearby seats immediately adjacent to her toward the center aisle are empty, confirming a backward-looking action rather than turning to speak with a side neighbor.
+
+Classroom Environment:
+Indoor lecture classroom equipped with rows of molded plastic tablet-arm chairs with attached wooden writing surfaces facing toward the left of the frame (front of the room). Visible architectural features include painted block walls, a bulletin board and wall switches/thermostat on the background wall, a window along the rear-right wall, and a suspended acoustic-tile ceiling with recessed fluorescent light panels.
+
+Camera Perspective and Angle:
+Eye-level (seated height) medium close-up shot taken from the front-left side of the primary student, angled diagonally across the classroom toward the back-right corner so the primary student fills the right-center foreground while other rows extend to the left and rear.
+
+Lighting Conditions:
+Bright, even indoor overhead lighting from recessed fluorescent ceiling panels supplemented by daylight through the rear-right window, providing clear visibility of facial expressions, eye direction, and posture with minimal shadow.
+
+Image-Specific Characteristics:
+Sharp focus and high resolution on the primary foreground student's face, eye gaze, torso twist, arm placement, and desk materials, captured with a wide enough field of view to show surrounding desk rows and background classmates establishing classroom orientation.
+
+Ambiguities or Limitations:
+The specific person, object, or event the foreground student is looking back at lies outside the right/rear edge of the frame or is obscured, so the exact trigger of her gaze cannot be verified. Her slightly parted mouth could indicate a brief reaction or remark, though no conversational partner is clearly visible in her line of sight. Two background individuals are heavily occluded (only a partial head/shoulder behind a center-left student and the crown of a head behind the foreground student's left shoulder), preventing inspection of their actions.
+
+Class-Consistency Assessment:
+Status: Consistent
+Direct, high-clarity visual evidence strongly supports Looking_Back. The uniform alignment of all tablet-arm desks and forward-facing background students unambiguously establishes the front of the classroom to the left of the frame. The dominant foreground student stops engaging with her open notebook and unused pen, twists her torso sideways with her left arm over her chair backrest, and rotates her head and eyes sharply backward over her left shoulder toward the rear of the classroom. Empty desks immediately behind/beside her in the center aisle and the rear-directed head/gaze angle clearly distinguish this action from Side_Talking or Attending.
+
+Manual Review Required: No

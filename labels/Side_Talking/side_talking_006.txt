@@ -1,0 +1,41 @@
+Image Filename: side_talking_006.jpg
+Assigned Class: Side_Talking
+
+Detailed Visual Description:
+In a bright university lecture classroom where surrounding students sit at grey tables facing forward toward the camera/front of the room with notebooks and laptops, two adjacent students at the right-center foreground table turn sideways toward each other in active conversation. The left member of the pair (olive-green overshirt) pauses with his pen on his open spiral notebook while turning his head sharply left toward his seatmate, and his neighbor (black quilted vest) turns her head sharply right toward him with a warm conversational smile and engaged eye contact.
+
+Number of Visible Students:
+Approximately 23 to 26 visible students across the classroom rows (rear rows partially occluded behind peers); 2 students visibly exhibit Side_Talking.
+
+Primary Student's Posture:
+Both foreground-right students sit forward at their shared classroom desk while angling slightly inward and pausing active independent work to converse.
+
+Head Orientation:
+The olive-shirt student turns his head ~80 degrees left toward his neighbor, while his neighbor turns her head ~75 degrees right to make direct mutual eye contact.
+
+Body Orientation:
+Torsos stay predominantly facing forward toward the shared classroom table with slight mutual lean-in.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Unmistakable mutual lateral head turns, direct eye contact, smiling expression, and paused pen/notebook engagement between adjacent seatmates contrasting against ~20+ forward-attending peers.
+
+Classroom Environment:
+Modern university classroom with grey two-person tables, black rolling chairs, ceiling-mounted projector, large windows on the left, and overhead recessed lights.
+
+Camera Perspective and Angle:
+Front-of-room eye-level medium-wide shot looking back across the rows of seated students.
+
+Lighting Conditions:
+Even, bright indoor overhead fluorescent ceiling lights combined with soft daylight from left-side windows.
+
+Image-Specific Characteristics:
+Synthetic Gemini classroom photograph (1152x864) with crisp facial expressions, natural hands, and consistent forward classroom alignment.
+
+Ambiguities or Limitations:
+Rear-row students have minor partial occlusion behind foreground peers, keeping total classroom count as needs_manual_review.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent: Clear foreground Side_Talking pair inside a realistic active lecture classroom.
+
+Manual Review Required: No

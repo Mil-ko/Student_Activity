@@ -1,0 +1,41 @@
+Image Filename: sleeping_008.jpg
+Assigned Class: Sleeping
+
+Detailed Visual Description:
+In the center foreground, a seated student is captured in close side profile facing right at a wooden-and-metal school desk, slumped steeply forward with his torso nearly horizontal over the desktop. His right arm extends forward onto the desk surface and bends inward to cradle his head, while his left hand rests palm-down on the desk directly below his chest/chin area. His head is bowed completely downward onto his folded right arm so that only the back and side of his head are visible and his face is hidden from view. Immediately adjacent to his right arm on the foreground desktop lies a stack of white paper with a pen resting flat on top, completely untouched, indicating total disengagement from desk work. Behind the primary student in the midground sits a partially occluded second student whose head is also tilted down/forward while one arm is bent upward at the elbow over or behind the head. At the extreme right edge of the frame, part of a white-shirted seated torso is heavily cropped behind and beside another wooden chair backrest, with no visible interaction occurring between any of the individuals.
+
+Number of Visible Students:
+2 to 3 (1 primary student clearly visible in the center foreground, 1 partially occluded student in the midground behind the primary student, and a heavily cropped seated torso in a white shirt at the extreme right edge that appears to be a third student)
+
+Primary Student's Posture:
+Seated at a desk with the torso hunched/pitched steeply forward almost parallel to the desktop, right arm resting bent on the desk supporting the lowered head, and left hand resting flat and inactive on the desk beneath the upper body.
+
+Head Orientation:
+Bowed completely downward onto his folded right arm on the desk and turned slightly away from the camera, exposing the upper-back/side of the head while keeping the face and eyes hidden against the arm (distinct from the right-facing alignment of his torso, with no outward visual gaze).
+
+Body Orientation:
+Seated in side profile with hips and torso oriented toward the right side of the frame (facing his desk), and the upper torso hinged sharply forward nearly horizontally over the desktop.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Steep forward slump of the primary student's torso over the desk; head resting face-down directly on the folded right forearm; relaxed, inactive left hand resting flat on the desk; unused pen lying flat atop untouched white paper sheets right beside the student's arm; complete absence of writing, reading, device use, or peer interaction.
+
+Classroom Environment:
+Indoor classroom interior featuring pale walls with a vertical structural column and a white panel edge at the upper right, rows of dark-metal-framed wooden school desk-chairs (including an empty seat in the bottom-left foreground and a cropped wooden backrest at the right border), and a red molded chair visible beneath the midground desk.
+
+Camera Perspective and Angle:
+Close-range lateral (side-profile) perspective captured near desktop height from the left side of the desk row, angled slightly across the empty foreground seat toward the primary student in the center and the adjacent desk behind him.
+
+Lighting Conditions:
+Even, diffuse indoor overhead classroom lighting producing soft, low-contrast shadows under the desks and chairs with no harsh glare.
+
+Image-Specific Characteristics:
+Close-up framing tightly cropped along the bottom, left, and right borders; sharp focus on the primary foreground student, wooden desk layers, and unused pen and paper; partial occlusion of the midground student behind the primary student's head and torso.
+
+Ambiguities or Limitations:
+The primary student's face and eyes are completely hidden against his folded right arm on the desk, so closed eyes cannot be directly observed to distinguish sleep from resting with the head down. The second student behind the primary student is partially occluded, with a bowed head and one arm raised and bent over/behind the head, leaving that student's exact activity partially unclear. A cropped white-shirted figure at the extreme right edge is too heavily truncated by the frame border to confirm posture or activity, preventing a strictly certain exact student count beyond two. No front-of-classroom focal point (teacher or main board) is visible in this tight side framing.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent with Sleeping. Without relying on label assumptions, the primary foreground student exhibits clear, direct behavioral cues of sleeping at a desk: torso slumped nearly horizontally forward, head lowered completely onto his folded right arm with face concealed, left hand resting idly on the desk surface, and a pen and paper sheets lying completely untouched beside his arm. There are no visible indicators of Attending, Looking_Back, Side_Talking, or Using_Mobile_Phone.
+
+Manual Review Required: No

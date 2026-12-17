@@ -1,0 +1,41 @@
+Image Filename: using_mobile_phone_009.jpg
+Assigned Class: Using_Mobile_Phone
+
+Detailed Visual Description:
+In a tiered lecture hall, three primary foreground students seated in the front visible row are actively using mobile phones held to their ears. The front-left student (blue shirt with name tag) holds a dark red mobile phone to her left ear with her left hand, with her mouth slightly open as if speaking and gaze directed forward-left. The front-center student (plaid shirt with name tag) holds a black mobile phone to his left ear with his left hand while smiling and looking forward-left. The front-right student (grey cardigan) holds a dark mobile phone to her right ear with her right hand while smiling with gaze directed forward-left/upward, and holds a pen and an open small white notebook on her lap with her left hand. In the second row, the left student (pink shirt) faces forward with hands resting together near his lap; the center student (red shirt) faces his torso forward while turning his head toward his right (viewer's left); and the right student, largely occluded behind the front-right student, raises her right hand near her right ear in a phone-holding gesture (device occluded). In the third row, the far-left student looks down toward her lap; the left-center student (black shirt) turns his head in profile toward the viewer's left with mouth open; the center student (white shirt) tilts his head slightly toward the viewer's left; and the right-center student (green shirt) looks downward at an open black laptop on his lap. In the rear row, one student at the far right behind an open silver laptop visibly holds a dark mobile phone to her right ear with her right hand and rests her left hand at her chin, while three others (rear-left, rear-center behind a silver laptop, and rear-center-right) hold a hand up to an ear in phone-like postures that are blurred or occluded, and a figure at the upper-left edge is cropped to a torso and arm.
+
+Number of Visible Students:
+16-17 (16 individuals with visible heads/faces across four seated rows, plus 1 partially cropped torso/arm at the upper-left frame edge; rear individuals are partially occluded and out of focus)
+
+Primary Student's Posture:
+Seated upright in tiered auditorium chairs; the three foreground students hold mobile phones pressed directly to their ears with one hand (left hand for front-left and front-center; right hand for front-right, whose left hand rests on her lap holding a pen and open notebook).
+
+Head Orientation:
+The three foreground students keep their heads oriented generally forward and angled slightly toward the viewer's left (front-left student ~30-45 degrees left; front-center slightly left; front-right angled slightly left and upward). In contrast to their forward-facing torsos, the Row 2 center student (red shirt) turns his head ~60-75 degrees toward his right (viewer's left), and the Row 3 left-center student (black shirt) turns his head ~90 degrees into left-facing profile. The Row 3 green-shirt student and far-left student tilt their heads downward.
+
+Body Orientation:
+The front-center and front-right students have torsos facing straight forward (with the front-right student leaning slightly forward over a notebook). The front-left student's torso is angled slightly toward the viewer's left. Most midground and rear individuals sit with torsos facing forward, except the Row 3 left-center student whose torso is angled forward-left.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Clearly visible dark red, black, and dark/silver-edged mobile phones pressed against the ears of the front-left, front-center, and front-right students respectively, plus a dark mobile phone held to the right ear of the rear-right student behind an open laptop, accompanied by raised elbows/hands cupping ears, an open speaking mouth (front-left), and three additional blurred/occluded hand-to-ear postures in upper rows.
+
+Classroom Environment:
+Tiered lecture hall or auditorium with rows of reddish-orange cushioned theater seats without fixed desks, a brick wall visible at the rear right, open laptops held on laps in upper rows, a small notebook on the front-right student's lap, and attendees wearing adhesive name tags.
+
+Camera Perspective and Angle:
+Eye-level front-facing medium-wide shot angled slightly from the front-left across tiered rows of auditorium seating, with shallow depth of field keeping the foreground row sharp and softening the rear rows.
+
+Lighting Conditions:
+Warm indoor artificial lecture-hall lighting, brighter from above and front-left on the foreground row, with noticeably dimmer, partially shadowed illumination in the rear row and against the brick back wall.
+
+Image-Specific Characteristics:
+Crowded multi-row lecture-hall portrait with shallow depth of field; three foreground subjects occupy the main focal plane in sharp detail from waist/chest up, while background rows have progressive defocus, partial occlusion behind foreground heads/seats, and frame-edge cropping at the upper-left and side edges.
+
+Ambiguities or Limitations:
+Three midground/rear individuals (Row 2 right behind the front-right student, rear-left near the upper edge, rear-center behind the silver laptop, and rear-center-right) raise a hand to an ear in phone-like postures, but any device is occluded, shadowed, or out of focus. The Row 3 far-left individual looks down toward hands in her lap where any object cannot be confirmed due to crop and blur. A figure at the top-left edge is cropped with only a torso/arm visible. Attendees wear adhesive name tags, which may indicate a workshop, seminar, or orientation session inside a lecture hall rather than a routine class.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent with Using_Mobile_Phone: all three prominent foreground students are unmistakably holding visible mobile phones directly against their ears in active calling postures, and at least one rear-right student visibly holds a dark mobile phone to her ear as well. Although a few midground and rear individuals look at laptops, face forward, or turn sideways, mobile phone use is overwhelmingly the dominant primary activity in the scene.
+
+Manual Review Required: No

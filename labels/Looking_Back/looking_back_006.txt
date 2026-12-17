@@ -1,0 +1,41 @@
+Image Filename: looking_back_006.jpg
+Assigned Class: Looking_Back
+
+Detailed Visual Description:
+In a tiered university lecture hall, a standing male instructor at the front-left whiteboard gestures while lecturing, and almost all seated students face forward toward their desks, laptops, open notebooks, or the front of the room. In contrast, the primary target student—seated in the foreground at the aisle end of the second-to-back visible row in the center-right seating bank (wearing a green plaid shirt)—has turned around in his seat away from his desk and the instructor. His legs are swung out toward the central aisle with his feet resting on the stepped floor, his torso is angled backward toward the rear aisle/camera, and his elbows rest near his thighs with empty hands loosely clasped in front of his lap. An open notebook lies unused on his attached desk behind his right shoulder. His head is turned further toward the rear-right of the classroom (viewer's right), with his gaze directed backward off-frame and his mouth slightly open, while the seat immediately to his right is empty and the next student along his row faces forward and writes in a notebook. Across the aisle at bottom-left, another foreground student faces forward while holding a pen and writing in an open notebook, and other visible students across both seating banks face forward toward open laptops, notebooks, or the whiteboard.
+
+Number of Visible Students:
+Approximately 26–28 visible students (around 8 in the left seating bank and 18–20 in the center-right seating bank, excluding 1 standing instructor at the front); an exact integer count is avoided because students at the extreme left and right frame edges are partially cropped and a few mid-row students in the center-right bank are partially occluded behind foreground heads.
+
+Primary Student's Posture:
+Seated sideways-backward at the aisle end of the second-to-back visible row in the center-right bank, turned out of his chair's forward alignment with his legs swung into the central aisle, feet on the stepped floor, torso leaning slightly forward over his thighs, elbows near his knees, and empty hands loosely clasped in front of his waist/lap, leaving the open notebook on the desk behind his right shoulder unused.
+
+Head Orientation:
+Turned further leftward relative to his torso (toward the viewer's right and the rear-right of the classroom), angled well away from both his desk and the front whiteboard; his gaze is directed backward off-frame toward the rear-right area behind the camera, with his mouth slightly open.
+
+Body Orientation:
+While his seat and attached desk face forward toward the front-left whiteboard, his hips, legs, and torso are rotated roughly 120–150 degrees away from the front of the room: his knees and thighs point out toward the central aisle (viewer's left), and his torso faces roughly toward the rear aisle and camera (angled slightly toward the viewer's left), distinct from his head which is turned further toward the rear-right (viewer's right).
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Direct, unobstructed visual cues show the foreground center-right aisle student rotated out of forward classroom alignment with his back turned to both the front whiteboard/instructor and his own open notebook on the desk behind his right shoulder. His hands are empty and clasped in front of his lap (no phone, pen, or laptop interaction), and his head and eyes are clearly directed backward toward the rear-right of the room. Neighboring cues also rule out sideways row-mate interaction: the seat immediately beside him in his row is empty, and the next student further right in that row is facing forward and writing in a notebook, while the surrounding class faces forward.
+
+Classroom Environment:
+Tiered university lecture hall with two main banks of curved wooden auditorium seats and continuous wooden desks attached behind each row, separated by a stepped central aisle. At the front-left stand a podium with a monitor/laptop and a wide whiteboard covered with diagrams and handwritten notes, where one instructor stands lecturing; tall windows line the left wall beside one front window and a closed door in the upper-right front wall.
+
+Camera Perspective and Angle:
+Elevated three-quarter rear-aisle view looking forward and slightly left down the stepped central aisle toward the front whiteboard and instructor, placing the primary target student prominently in the center-right foreground.
+
+Lighting Conditions:
+Bright natural daylight entering diagonally through the left-side windows—creating sunlit bands and crisp shadows across the central aisle and right-side seating—combined with even indoor overhead ceiling lighting.
+
+Image-Specific Characteristics:
+High-resolution, sharp photograph with crisp detail on the primary student's face, gaze direction, clasped hands, and body rotation; small whiteboard writings appear indistinct due to distance, and students at the extreme left and right edges are partially cropped.
+
+Ambiguities or Limitations:
+The target of the student's rear-rightward gaze (possibly an off-camera person or rear area, suggested by his slightly open mouth) lies outside the frame behind and to the right of the camera. Additionally, minor frame-edge cropping on the far left and right and partial head occlusion in the middle rows prevent a strictly unambiguous exact student count.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent with Looking_Back. The primary foreground student clearly turns both his body and head away from the instructor, whiteboard, and his open desk notebook to look backward toward the rear-right of the lecture hall, while no immediate adjacent peer interaction or competing dominant behavior contradicts this label.
+
+Manual Review Required: No

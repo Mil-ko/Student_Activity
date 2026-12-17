@@ -1,0 +1,41 @@
+Image Filename: sleeping_006.jpg
+Assigned Class: Sleeping
+
+Detailed Visual Description:
+Three students are visible seated along a window-side row in a classroom. The central primary student is seated at an individual desk with legs crossed beneath the chair and torso slumped horizontally forward across the desktop. Their head is bowed down to tabletop level behind an upright, angled printed book ("Lingua-Land" visible vertically on its outward-facing cover), shielding their face from view. Their right forearm rests flat on the desk with the hand lightly touching the lower edge of the book, while their left arm extends forward past the book and hangs limp over the front-right edge of the desk with relaxed fingers pointing downward. At the far-left edge, a second student is partially cropped by the frame border, leaning forward with their head lowered onto the adjacent desk next to a resting hand. At the far-right foreground edge, a third student is partially cropped and seated reclining slightly back in a chair with their right forearm raised horizontally across their eyes/face and their left hand resting loosely near their lap. No peer interaction, upright attentiveness, writing, or mobile phone use is visible.
+
+Number of Visible Students:
+3
+
+Primary Student's Posture:
+Seated in a classroom chair with legs crossed beneath the desk and torso collapsed horizontally forward over the desktop; head lowered down to desk level behind a propped book, right forearm resting on the desk near the book's base, and left arm dangling limp over the front edge of the desk.
+
+Head Orientation:
+Primary (central) student: head is bowed sharply downward to desk height behind the propped book (facing down/slightly rightward toward the desktop, face occluded), distinctly lower and more downward-angled than the horizontally slumped side-profile torso. Far-left student: head is tucked downward onto the desk surface/arms. Far-right student: head is angled slightly forward/downward behind the raised right forearm draped across the upper face.
+
+Body Orientation:
+Primary (central) student: torso and lower body are angled rightward toward the desk in right-facing profile (roughly 90 degrees right relative to the camera view), collapsed horizontally forward across the tabletop with legs crossed beneath the chair. Far-left student: torso is bent forward/rightward over the adjacent desk. Far-right student: torso is oriented toward the left in three-quarter/profile view, reclining slightly back in the chair rather than leaning forward onto a desk.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Direct visual evidence includes the central student's horizontally collapsed torso across the desk, head lowered to tabletop level behind an outward-facing propped book (not oriented for reading), limp left arm hanging over the front desk edge with relaxed fingers, and slack right hand resting on the desk; additionally, the far-left student has their head lowered onto the adjacent desk, and the far-right student sits with an arm draped across their eyes/face. No books are held in an active reading orientation, and no pens in use, laptops, peer conversations, backward glances, or mobile phones are present.
+
+Classroom Environment:
+Indoor classroom area beside a large two-pane sliding glass window set above a light lower wall ledge, with horizontal wood paneling on the upper-left wall, a light-colored curtain hanging to the right of the window, and individual metal-framed wooden-top student desks and chairs positioned along the window wall; trees, a field, a utility pole, and small outdoor structures are visible outside the window.
+
+Camera Perspective and Angle:
+Medium-wide, approximately seated-eye-level indoor shot taken from an oblique side angle looking across the row of window-side desks, framing the primary student in right-facing profile with two adjacent students partially cropped at the left and right edges.
+
+Lighting Conditions:
+Strong natural daylight entering from the large window on the left-center creates bright backlighting along the window frame and softer, dim ambient lighting across the interior side of the central student and deeper shadow on the foreground student at the right.
+
+Image-Specific Characteristics:
+The central student uses an upright printed book ("Lingua-Land") propped with its cover facing outward toward the room as a screen in front of their lowered head, hiding their face. Peripheral students at both the far-left and far-right edges are partially cropped by the image borders, and strong window backlighting places the foreground right student in deeper shadow compared to the bright exterior window.
+
+Ambiguities or Limitations:
+The central student's face and eyes are occluded by the propped book in front of their lowered head, so closed eyes cannot be directly verified and sleeping is inferred from their collapsed posture and limp dangling arm. The far-left student is largely cropped at the left frame border with their face lowered against the desk. The far-right student is partially cropped at the right border, lacks a visible desk, and obscures their face with a raised forearm, making it uncertain whether that edge student is sleeping upright, resting, or shielding/rubbing their eyes.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent with Sleeping. The central primary student displays clear, direct postural evidence of sleeping at a desk: torso collapsed horizontally across the tabletop, head lowered to desk height behind an upright outward-facing book acting as a shield rather than being held for reading, right hand resting slackly on the desk, and left arm dangling limp over the front desk edge. This is reinforced by the far-left student also slumped forward with their head resting down on the adjacent desk. While the central student's eyes are hidden behind the book and the partially cropped far-right student shields their face with a raised forearm, no conflicting activities (attending, looking back, side talking, or mobile phone use) are visible.
+
+Manual Review Required: No

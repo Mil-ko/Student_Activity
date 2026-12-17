@@ -1,0 +1,41 @@
+Image Filename: using_mobile_phone_002.jpg
+Assigned Class: Using_Mobile_Phone
+
+Detailed Visual Description:
+In the right foreground, a seated student is captured in sharp focus looking down at a handheld mobile phone while sitting beside her desk. An open notebook and a resting pen lie unused on the wooden desk in front of her (foreground left), alongside the edge of another book at the bottom-left corner. Both of the primary student's hands are positioned near her lap just below desk level, cradling a slim, light-framed rectangular smartphone angled upward toward her face: her right hand holds the upper-left side of the device with a digit near the upper edge/screen area, while her left hand's fingers curl underneath to support the lower-right edge. Her head is tilted sharply downward with eyes directed squarely onto the phone rather than toward the open notebook or the front of the room. In the out-of-focus left-midground and background, several other seated students are visible at desks: one student directly behind the primary student looks down toward an open book; to the left, a student turned partially away from the camera holds one hand against the side of their head near an adjacent student who rests his head on his right hand while looking down at papers on his desk; and in the center rear, a standing adult leans forward over a seated student's desk.
+
+Number of Visible Students:
+Uncertain (approximately 6 to 9 seated students partially or clearly visible, plus 1 standing adult figure in the rear; exact count is ambiguous because background and left-edge figures are heavily out of focus, cropped, or occluded behind foreground subjects).
+
+Primary Student's Posture:
+Seated in a chair beside a desk with shoulders slightly relaxed/slouched forward, both arms bent downward, and both hands held together near lap level to support and operate a smartphone.
+
+Head Orientation:
+Head pitched sharply downward (roughly 35–45 degrees) and angled slightly toward the left-foreground so that her face and downward gaze point directly at the mobile phone held in her hands.
+
+Body Orientation:
+Seated at a foreground desk with the torso angled diagonally toward the front-left of the frame (three-quarter view relative to the camera) and slightly slouched forward, shoulders remaining aligned toward the desk rather than turned back or sideways.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Clear, in-focus view of a rectangular gold/light-framed smartphone held in both hands below desk level; curled supporting fingers of the left hand and upper positioning of the right hand/digit around the device; downward-tilted head and direct downward eye gaze locked onto the phone rather than the open notebook and pen resting untouched on the adjacent desk.
+
+Classroom Environment:
+Indoor classroom furnished with rows of light wooden desks with green metal frames and wooden chairs, open textbooks and notebooks on multiple desks, large multi-pane windows along the right/rear wall, and a standing adult figure leaning over a desk in the center background.
+
+Camera Perspective and Angle:
+Eye-level / seated-height medium close-up taken from a three-quarter front-right angle relative to the primary student, using a very shallow depth of field that keeps the foreground student and phone sharp while strongly blurring background peers and desks.
+
+Lighting Conditions:
+Bright, diffused natural daylight entering from large rear-right windows, casting soft highlights across the foreground-left desk surface and the left side of the primary student's face and arms, with gentle shadows on the camera-facing side.
+
+Image-Specific Characteristics:
+Medium-resolution JPEG with strong optical bokeh (shallow depth of field) isolating the foreground student, hands, and smartphone; the foreground-most book corner and all midground/background desks, students, and standing adult appear heavily blurred.
+
+Ambiguities or Limitations:
+The mobile phone's display screen faces upward toward the primary student and away from the camera, so the screen content itself cannot be seen. Due to shallow depth of field and framing, background and far-left figures are heavily blurred, cropped, or partially occluded, making an exact total student count impossible and obscuring the exact actions of some rear peers (e.g., an adjacent left-midground student turned partially away with a hand raised near their head, and a background student resting their head on one hand over a desk).
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent with Using_Mobile_Phone. The primary foreground subject is in sharp focus holding a rectangular smartphone in both hands below desk level, with her head tilted downward and gaze fixed directly on the device while an open notebook and pen sit unused on the desk beside her. No conflicting visual cues undermine the assigned class for the primary subject.
+
+Manual Review Required: No

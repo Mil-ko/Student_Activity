@@ -1,0 +1,41 @@
+Image Filename: using_mobile_phone_004.jpg
+Assigned Class: Using_Mobile_Phone
+
+Detailed Visual Description:
+The primary foreground student sits upright at an individual classroom desk facing forward, resting both forearms on the wooden desktop while holding a rectangular smartphone upright in both hands just above a closed composition notebook. Her fingers wrap around the sides and back of the phone—whose rear case and top horizontal camera cutout face the camera—while her thumbs rest along the front edges to hold or operate the screen facing her. Her head is pitched slightly downward and her lowered eyelids and gaze are directed squarely down at the phone screen, with no writing utensil in hand and the notebook beneath remaining closed. Behind her and partially occluded by her head and hair, a second student sits facing forward at a rear desk with her head tilted downward toward pale desk materials, showing no interaction with the primary student. Unoccupied blue-and-wood chair-desk units flank both sides of the room.
+
+Number of Visible Students:
+2
+
+Primary Student's Posture:
+Seated upright at a student desk with shoulders square, elbows/forearms resting forward on the desktop surface, and both hands cupped together in front of the torso to hold and view a smartphone positioned above a closed notebook.
+
+Head Orientation:
+Head is aligned forward toward the front of the room (aligned horizontally with the torso) and pitched slightly downward, with eyes/gaze directed down onto the smartphone screen held in her hands.
+
+Body Orientation:
+Torso is upright and oriented squarely forward toward the front edge of the desk and directly toward the camera, with shoulders level and both arms extended symmetrically forward onto the desktop.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+1) A rectangular smartphone (rear case and camera module clearly visible) is held upright in both hands above the desk. 2) Both hands and thumbs actively cradle and engage with the front/sides of the phone. 3) The student's head is tilted downward with lowered eyelids and gaze locked onto the phone screen. 4) The composition notebook on the desk remains closed with no pen or pencil present, ruling out writing or reading from the notebook.
+
+Classroom Environment:
+Indoor classroom featuring light-colored walls, dark flooring with dark baseboard trim, and rows of individual student chair-desk units with molded blue plastic seats/backs and light wood-grain rectangular desktops. The foreground student sits at a front-row desk with a closed composition notebook resting flat in front of her; one occupied desk is directly behind her, and four unoccupied chair-desk units are visible to the left and right.
+
+Camera Perspective and Angle:
+Eye-level to slightly above-desk frontal medium close-up positioned directly in front of the foreground student's desk, looking straight back across the classroom; shallow depth of field places the primary student, hands, phone, and desktop in sharp focus while softly blurring the background student and adjacent empty desks.
+
+Lighting Conditions:
+Even, soft, bright indoor overhead illumination with a slightly warm-neutral tone, cleanly lighting the foreground student's face, hands, smartphone exterior, and desk surface without harsh shadows or glare.
+
+Image-Specific Characteristics:
+High-clarity photograph with sharp focus on the foreground student's face, hands, smartphone, and desktop, combined with pronounced shallow depth-of-field background blur (bokeh) and clean, unobstructed frontal framing of the primary subject.
+
+Ambiguities or Limitations:
+Because the camera faces the student from the front, the smartphone screen is turned away from view, so screen illumination and on-screen content cannot be directly observed. Additionally, the single background student is softly blurred by shallow depth of field and partially occluded behind the foreground student's head, preventing clear inspection of her hands or desk materials.
+
+Class-Consistency Assessment:
+Status: Consistent
+Strong, direct visual evidence supports Using_Mobile_Phone. A rectangular smartphone with a visible rear camera cutout and protective case is clearly held in both hands by the foreground student directly in front of her chest above a closed composition notebook, while her head is tilted downward and her eyes are visibly focused onto the device screen. Although the screen itself faces away from the camera, the physical presence of the phone, two-handed holding posture, thumb placement, and sustained downward gaze unambiguously demonstrate active mobile phone use, and the closed notebook confirms she is not writing or reading from paper. The secondary background student is non-interfering and out of focus.
+
+Manual Review Required: No

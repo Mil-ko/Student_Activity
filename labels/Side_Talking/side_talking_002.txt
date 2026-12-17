@@ -1,0 +1,41 @@
+Image Filename: side_talking_002.jpg
+Assigned Class: Side_Talking
+
+Detailed Visual Description:
+In the foreground of a classroom, two adjacent students seated side-by-side at a shared front wooden desk are actively engaged in face-to-face sideways conversation. The male student on the left keeps his torso facing predominantly forward while turning his head sharply to his left to look directly at the female student beside him; his mouth is open mid-speech, his right forearm rests along the desk edge, and his left hand is raised over the desk gripping a blue pen in an active conversational gesture directed toward her, leaving an open spiral notebook on the desk in front of him untouched. The female student on the right also keeps her torso mostly forward-facing while turning her head to her right to maintain direct eye contact with him, responding with an open-mouthed smile; her left forearm and hand rest passively on an open printed textbook while an open spiral notebook with a marker resting on it sits between them. In the out-of-focus background rows behind them, visible students are seated facing forward toward the camera direction, leaning over desks, looking downward at papers or books, and writing individually rather than conversing sideways.
+
+Number of Visible Students:
+13 to 14 (13 students with visible heads or partial faces—2 in the foreground and 11 across the midground/background rows—plus 1 partially occluded grey-sleeved shoulder/arm immediately behind the foreground male student whose head is completely hidden behind him).
+
+Primary Student's Posture:
+Both primary targets are seated upright at the front wooden desk row. The foreground left student rests his right forearm on the desk while bending and raising his left forearm/hand mid-gesture holding a blue pen; the foreground right student leans slightly upright with her right arm bent near her torso/desk and her left forearm and hand resting on an open textbook.
+
+Head Orientation:
+Foreground left male student: head turned sharply to his left (viewer's right, roughly 60-80 degrees near-profile) toward his deskmate. Foreground right female student: head turned to her right (viewer's left, roughly 45-60 degrees) toward the male student, establishing direct mutual gaze. Background students' heads face generally forward and are tilted downward toward their desks.
+
+Body Orientation:
+Both foreground students keep their torsos and shoulders oriented predominantly forward toward the front wooden desk and camera, angled only slightly inward toward each other along their shared desk row rather than twisted backward.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Direct mutual sideways eye contact between adjacent deskmates; foreground left student's parted lips and open mouth indicating active speech paired with a raised left-hand conversational gesture holding a blue pen; foreground right student's open-mouthed smiling reaction turned away from her open textbook; and idle open notebooks on the foreground desk while attention is directed entirely to peer interaction.
+
+Classroom Environment:
+Indoor classroom furnished with rows of wooden-topped desks and maroon-backed chairs over carpeted flooring, light-colored walls, drop-ceiling acoustic tiles with recessed square ceiling lights, and a whiteboard beside a chalkboard on the rear-right wall. Desks hold open spiral notebooks, pens/markers, and an open printed textbook; no laptops, tablets, or mobile phones are visible.
+
+Camera Perspective and Angle:
+Eye-level medium shot positioned in front of the foreground desk row, angled slightly from front-left toward the rear-right corner of the classroom, using a shallow depth of field that keeps the foreground pair sharp and blurs rear rows.
+
+Lighting Conditions:
+Even, diffuse warm-neutral indoor lighting from overhead rectangular recessed ceiling fixtures visible near the top of the frame, producing soft shadows beneath desks, chins, and arms without harsh glare.
+
+Image-Specific Characteristics:
+Shallow depth of field isolates the two foreground students in crisp detail while progressively blurring background rows and wall boards. Facial expressions, eye gaze, mouth positions, and the foreground pen-holding hand gesture are clear, whereas fine notebook/textbook text is unreadable. Notably, a whiteboard and chalkboard are positioned on the wall behind forward-facing student rows, and an occluded grey-sleeved shoulder/arm is visible behind the foreground male student's neck/hood without a visible head.
+
+Ambiguities or Limitations:
+As a single still frame, audio cannot be verified directly, though open-mouth speaking posture, active hand gesturing, and mutual eye contact provide strong visual evidence of speech. Background student counting has minor occlusion ambiguity (13 students have visible heads/partial faces, while a grey-sleeved arm/shoulder visible behind the foreground male student has its head completely occluded, and a student behind the foreground female student's left ear is mostly hidden). Small text on notebooks and the open textbook is too soft to read, and background students in rear rows are performing quiet individual desk work out of sharp focus.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent with Side_Talking. The two dominant, sharply focused foreground students sit side-by-side at the same front desk row and display clear, direct visual cues of mutual lateral conversation: both turn their heads sideways toward one another while keeping their torsos aligned forward, maintain direct eye contact, and exhibit active conversational expressions and gestures (the left student speaks with an open mouth and gestures with a pen; the right student smiles with parted lips while looking away from her open textbook). There is no indication of Looking_Back (interaction is strictly lateral between adjacent seatmates rather than toward a rear row), Sleeping, Using_Mobile_Phone (no phone is visible), or quiet Attending by the foreground subjects. Quiet individual desk work by out-of-focus background students provides normal classroom context and does not undermine the clearly dominant foreground Side_Talking activity.
+
+Manual Review Required: No

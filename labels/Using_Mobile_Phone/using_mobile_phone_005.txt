@@ -1,0 +1,41 @@
+Image Filename: using_mobile_phone_005.jpg
+Assigned Class: Using_Mobile_Phone
+
+Detailed Visual Description:
+The primary foreground student on the right is seated beside a desk in a three-quarter rear-side profile facing left, leaning slightly forward while holding an upright mobile phone in his left hand at chest/lap height. His left fingers curl around the left side of the phone, his thumb rests along the right edge, and his head and gaze are angled downward onto the lit screen showing lines of text, while his right arm hangs down near his lap. Immediately behind him on the right side of the desk, a second student leans forward with his left hand propped against his cheek/jaw, looking left toward the desk and laptops. Further back across the desk in the midground, a third student sits facing left toward an open laptop with a hand raised to her chin/mouth, gazing at the laptop screen. On the far left foreground, a fourth student is cropped out of frame except for an extended arm and hand resting on the desk edge next to a folded sheet of paper and an open laptop. Partial, blurred silhouettes of additional students appear behind the leftmost laptop and near the foreground-right student's collar/shoulder.
+
+Number of Visible Students:
+Uncertain (approximately 6 to 7; 3 foreground/midground students clearly visible, 1 foreground-left student mostly cropped to an arm and hand, and 2 to 3 background students heavily occluded or blurred behind laptops and foreground figures)
+
+Primary Student's Posture:
+Seated beside the desk leaning slightly forward, left forearm extended forward to hold a mobile phone at lap/chest level and right arm lowered beside his torso.
+
+Head Orientation:
+Turned left in side/three-quarter profile and tilted downward, aligning face and gaze directly onto the illuminated mobile phone screen held in front of him.
+
+Body Orientation:
+Torso and shoulders are seated upright to slightly leaning forward, angled leftward toward the desk in a three-quarter rear-side orientation with the student's right shoulder and upper back closest to the camera and legs extending leftward toward the desk.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Direct, sharp visual view of an upright mobile phone (light case border, circular home button, and illuminated text-filled screen) held in the foreground-right student's left hand, with thumb on the side edge and head/gaze angled straight down onto the display.
+
+Classroom Environment:
+Indoor classroom or study lab containing a shared light-colored desk with two open laptops, a folded sheet of white paper with faint handwritten notes near the desk edge, a partially visible clear glass behind the leftmost laptop, and light-toned walls with vertical window/panel sections in the background.
+
+Camera Perspective and Angle:
+Close-to-medium eye-level side-profile shot captured from the right side of the desk, looking slightly forward-left across the seated students and laptop table.
+
+Lighting Conditions:
+Soft, diffused indoor ambient/overhead lighting evenly illuminates the room, complemented by self-illumination from the mobile phone screen and dim light from the open laptop displays.
+
+Image-Specific Characteristics:
+Very shallow depth of field keeps the mobile phone and the foreground student's left hand in sharp focus at the center-right focal plane while softening his face and heavily blurring midground peers and background structures; tight framing crops the foreground-right student near the top of the head and lower thighs and crops the foreground-left student to a single arm.
+
+Ambiguities or Limitations:
+Tight edge cropping and heavy background blur/occlusion prevent an exact total student count, particularly for partially visible silhouettes behind the leftmost laptop and a dark curved head-like shape behind the foreground-right student's shoulder/collar. The foreground-right student's right hand is hidden near his lap, and a thin dark cord hangs downward beneath the phone/hand area with its connection point occluded.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent with Using_Mobile_Phone. The closest, sharpest foreground student holds an active, illuminated mobile phone with visible screen text in his left hand and directs his head and gaze squarely down at the screen. While midground and left-foreground peers focus on open laptops and desk work, the primary foreground subject clearly and unambiguously demonstrates mobile phone usage.
+
+Manual Review Required: No

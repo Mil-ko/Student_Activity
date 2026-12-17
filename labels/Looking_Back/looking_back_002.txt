@@ -1,0 +1,41 @@
+Image Filename: looking_back_002.jpg
+Assigned Class: Looking_Back
+
+Detailed Visual Description:
+Inside a college seminar classroom with uniform forward-facing tablet-arm desks, an instructor stands at the front-left beside an illuminated projection screen while surrounding students sit facing forward toward the front of the room. In the foreground right-center, a female student in a beige knit sweater twists her upper torso sideways and turns her head sharply ~170 degrees backward over her right shoulder toward the rear of the room, resting her right hand naturally on the top edge of her chair backrest while her open textbook and pen lie untouched on her desk.
+
+Number of Visible Students:
+Approximately 14 to 15 visible students across the rows (one rear-right midground student is partially occluded behind an upright peer, leaving exact total uncertain); 1 student visibly exhibits Looking_Back.
+
+Primary Student's Posture:
+Target student sits in the foreground right-center tablet-arm chair twisting her upper torso sideways/backward with her right hand resting on the chair backrest, leaving her open textbook and pen untouched on the desk.
+
+Head Orientation:
+Target student's head is turned sharply ~170 degrees backward away from her front-facing desk, textbook, and the front projection screen, directing her gaze toward the rear of the room.
+
+Body Orientation:
+Target student's lower body remains seated facing forward toward her desk while her shoulders and upper torso twist toward the right/rear.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Unmistakable backward head and torso turn away from the front teaching area (projector screen, instructor, and uniform forward-facing classmates) with untouched desk textbook and pen.
+
+Classroom Environment:
+College seminar classroom with tablet-arm chairs arranged in neat forward-facing columns, large windows on the left, whiteboard and ceiling-mounted projector with active slide screen at the front, and backpacks beside desks.
+
+Camera Perspective and Angle:
+Rear-aisle eye-level medium-wide shot looking forward toward the instructor and screen, framing the backward-looking foreground student clearly against forward-facing rows.
+
+Lighting Conditions:
+Bright natural window daylight from the left mixed with even overhead classroom ceiling lights, cleanly illuminating faces and desk materials.
+
+Image-Specific Characteristics:
+Synthetic classroom photograph (1152x864) with coherent desk alignment, physically consistent chairs, and natural 5-fingered hand anatomy.
+
+Ambiguities or Limitations:
+Minor partial occlusion of a rear-right peer behind a midground student's shoulders prevents an exact full-room integer count.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent: Clear, unambiguous backward head/torso orientation relative to a well-defined classroom front axis.
+
+Manual Review Required: No

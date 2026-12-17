@@ -1,0 +1,41 @@
+Image Filename: using_mobile_phone_001.jpg
+Assigned Class: Using_Mobile_Phone
+
+Detailed Visual Description:
+In the center-left foreground, a seated student occupies a wooden tablet-arm desk while actively using a handheld smartphone. While his torso remains aligned forward toward the front-right of the classroom, his head is pitched sharply downward and angled slightly right so his eyes focus directly on the illuminated phone screen. His right forearm rests on the wooden desk surface as his right hand supports the lower edge of the phone, and his left arm extends across his torso so his left hand grips the upper side of the device, with both thumbs positioned near the screen and bezel edges in an active two-handed viewing or scrolling posture. The phone is held slightly raised above the wooden tablet surface and angled up toward his face, showing a lit screen with pale horizontal interface content at an oblique angle. Immediately beside and slightly behind his hands on the adjacent desk surface lies an open lined notebook containing handwritten lines with a blue pen resting untouched on the right page. No peer interaction occurs around the foreground student, as the immediately adjacent desks behind and to his right are unoccupied by students. Further forward and to the right in the background, six additional students are seated facing the front-right whiteboard and front workstation area; several sit upright looking toward the front of the room while others lean slightly forward over their desks, including one student near the front-right leaning over desk materials with a hand poised as if writing.
+
+Number of Visible Students:
+7-8 (7 clearly identifiable students: 1 prominent foreground student and 6 seated in the background rows, including 1 partially cropped at the far right edge; additionally, a single lower foot is partially visible near the floor behind the foreground student's left arm, with the rest of the figure occluded by the midground desk and resting bags so it cannot be determined whether it belongs to one of the visible background students or an occluded person).
+
+Primary Student's Posture:
+Seated upright in a tablet-arm chair-desk with shoulders slightly hunched forward, right forearm resting on the wooden desk surface, and left arm angled across the torso so both hands hold a raised smartphone above the front edge of the desk.
+
+Head Orientation:
+Pitched markedly downward (chin lowered toward the chest) and angled slightly toward the viewer's right relative to the seat, directing his face and downward gaze squarely onto the illuminated smartphone held in his hands rather than toward the front whiteboard.
+
+Body Orientation:
+Seated upright in a wooden tablet-arm desk with the torso angled forward and to the viewer's right (facing toward the front-right wall of the classroom in alignment with the desk rows), shoulders slightly inclined forward toward the hands.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Direct visual evidence includes the illuminated rectangular smartphone held in both hands just above the desk, the student's downward head tilt and fixed downward gaze onto the screen, active placement of both thumbs along the sides/surface of the lit screen, and the untouched open lined notebook and resting blue pen nearby indicating attention is on the phone rather than note-taking.
+
+Classroom Environment:
+A traditional classroom furnished with rows of wooden-and-metal tablet-arm student desks facing a front-right wall containing a large dry-erase whiteboard, a posted sheet beside it, and a front desk/lectern with a computer monitor and desk lamp. Large multi-pane windows line the left wall above a wooden rail, with acoustic ceiling tiles overhead.
+
+Camera Perspective and Angle:
+Eye-level to slightly elevated side-three-quarter medium close-up positioned to the foreground student's front-right side, looking diagonally across the classroom toward the front-right corner. Wide-angle proximity emphasizes the foreground student and desk relative to the background rows.
+
+Lighting Conditions:
+Bright natural daylight entering from the large multi-pane windows along the left wall provides even, soft illumination across the classroom and highlights the foreground student's face, arms, hands, and wooden desk, supplemented by faint screen glow from the smartphone and minor window glare.
+
+Image-Specific Characteristics:
+Sharp focus and high detail on the foreground student, hands, smartphone, and adjacent open notebook/pen, with progressive depth-of-field softening across the background rows. Slight wide-angle foreshortening enlarges the foreground desk and student relative to the background. No overlays, motion blur, or compression artifacts; mild specular highlights appear on the upper window panes.
+
+Ambiguities or Limitations:
+The smartphone screen is viewed from an oblique side angle, so the exact application or text content cannot be read despite visible screen illumination and layout lines. The foreground student's lower legs beneath the desk and parts of the midground floor/seating area are occluded by furniture and resting bags (leaving a partially visible foot near the floor behind the foreground student's left arm that cannot be definitively linked to a specific student). The rightmost background student is partially cropped at the frame edge, and distant background students are seen mostly from behind at smaller scale. None of these limitations affect the clarity of the foreground student's mobile phone use.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent with Using_Mobile_Phone. The prominent foreground student sits at a desk with his torso angled toward the front-right of the classroom and his head pitched downward, looking directly at a clearly visible, illuminated smartphone held in both hands just above the wooden tablet surface. Both hands actively grip the phone with thumbs positioned along the screen edges in a viewing or interaction posture, while an open lined notebook and pen nearby sit untouched. While background students face the front of the room or work at their desks, the dominant foreground subject provides direct, unambiguous visual evidence of mobile phone use.
+
+Manual Review Required: No

@@ -1,0 +1,41 @@
+Image Filename: using_mobile_phone_008.jpg
+Assigned Class: Using_Mobile_Phone
+
+Detailed Visual Description:
+Three clearly visible seated students and one partially cropped student occupy a grouped table holding four open white laptops. In the foreground left, the primary student sits leaning slightly forward with elbows tucked and both hands holding a dark-cased smartphone just below tabletop height; the phone screen is illuminated and visibly displays a grid of app icons, with a white cable running from its bottom edge into the left port of the open laptop directly in front of him (whose screen is dark/off). Immediately beyond him on the left side of the table, a second student faces rightward toward the desk while holding a small handheld device with an illuminated blue screen and gazing down at it, with a white cable trailing down from the adjacent laptop's left port. Across the table, a third student faces forward toward the desk and holds a dark smartphone upright in both hands just above desk level, looking sharply down at it while another open white laptop sits untouched to his right. At the bottom-right edge, a fourth student is cropped out except for one lower leg and shoe beneath the desk next to a fourth open white laptop with a dark screen. None of the visible students are touching laptop keyboards or interacting with each other.
+
+Number of Visible Students:
+4 (3 upper-body visible students seated around the desk cluster, plus 1 partially cropped student at the bottom-right edge visible only by a lower leg and shoe beneath the desk; rear tables are unoccupied)
+
+Primary Student's Posture:
+The primary foreground-left student is seated in a classroom chair with his back and shoulders slightly rounded forward, elbows held close to his torso, and both forearms angled inward in front of his lap/chest to support and operate a smartphone below desk height while ignoring the powered-off open laptop on the desk in front of him.
+
+Head Orientation:
+Foreground-left student: head aligned with his rightward-angled torso and tilted downward approximately 35-45 degrees so his gaze aims straight down onto the smartphone in his hands. Middle-left student: head facing rightward in profile, aligned with his body toward the desk, and tilted slightly downward toward his handheld device. Far-side student: head facing forward in alignment with his torso and bowed downward so his eyes focus on the phone held in both hands. No student exhibits head-versus-torso twist or rearward turning.
+
+Body Orientation:
+Foreground-left student: seated torso angled roughly 45-60 degrees to the right toward the desk cluster (viewed from a three-quarter rear-left angle) with shoulders slightly hunched forward. Middle-left student: torso seated on the left side of the table facing rightward toward the desk and laptop. Far-side student: torso seated across the table facing forward toward the desk and camera. Fourth bottom-right student: only a lower leg facing inward under the desk is visible.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Direct visual evidence of mobile phone use includes: (1) the foreground-left student's two-handed grip on a smartphone with a clearly visible illuminated app-icon grid display and his downward gaze locked onto it while his open laptop screen remains dark; (2) the far-side student's upright two-handed grip on a dark smartphone above the desk edge with bowed head and downward gaze; (3) the middle-left student's hands off the laptop keyboard while holding and looking down at a small illuminated handheld mobile device; and (4) absence of peer conversation, rearward turning, sleeping, or keyboard typing among all visible students.
+
+Classroom Environment:
+Indoor classroom setting organized around a cluster of light-colored modular desks with classroom chairs, four open white laptops with white cables attached to their left-side ports, and taped student name strips on the tabletops. In the unoccupied background, chairs are stacked atop rear tables alongside storage shelving, bins, and another empty desk group.
+
+Camera Perspective and Angle:
+Elevated close-to-mid-range three-quarter rear-left oblique angle, positioned behind and slightly to the left of the foreground student and looking downward at approximately 25-35 degrees across the grouped desks toward the opposite side of the table and empty rear classroom.
+
+Lighting Conditions:
+Moderate indoor overhead/ambient classroom lighting with uneven illumination: brighter light falls across the tabletop, white laptop exteriors, and students' upper backs/faces, while the under-desk spaces, foreground lap area, and rear corners are darker; the foreground-left and middle-left handheld screens emit visible display glow against the dimmer lower foreground.
+
+Image-Specific Characteristics:
+Close-range indoor candid photograph with sharp focus across the foreground smartphone screen, hands, and white laptops, tight framing that crops the bottom-right student and right-edge laptop, and mild dimness/shadow detail under the desks and in rear classroom corners.
+
+Ambiguities or Limitations:
+Only the primary foreground-left student's phone screen is directly visible to the camera; the far-side student's phone screen faces away from the camera, and the middle-left student's small illuminated blue-screened device is seen partly from the side so a compact handheld media device cannot be visually ruled out. White cables connect the foreground phone (and run from the middle-left and right-side laptops toward the seats) to open laptops on the table, though the visible laptop screens are dark/off and no visible student is typing. A fourth student at the bottom-right edge is cropped to only a lower leg and shoe under the table, leaving their activity unobservable.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent with Using_Mobile_Phone. All three clearly visible students are simultaneously holding handheld mobile devices and directing their gaze downward onto them rather than using the open laptops on the desks, talking to peers, looking backward, or sleeping. The primary foreground-left student provides unmistakable direct evidence: both hands hold a smartphone with an illuminated app-icon screen while his head is bowed directly toward it and the open laptop in front of him has a dark/off screen. Although the far-side student's screen faces away and the fourth student at the bottom-right is cropped out, the dominant visible classroom activity clearly supports the assigned class.
+
+Manual Review Required: No

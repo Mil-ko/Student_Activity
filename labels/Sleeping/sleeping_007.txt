@@ -1,0 +1,41 @@
+Image Filename: sleeping_007.jpg
+Assigned Class: Sleeping
+
+Detailed Visual Description:
+A classroom scene captured along rows of desks where the primary foreground student is bent far forward over a desk, resting his head down onto his folded arms atop an open notebook with his visible eye closed and a pen lying untouched beside his arms. Directly behind him in the same row, a second student is similarly slumped forward with his head resting face-down on his folded arms across the desk, near idle papers/notebooks. Further back in the same right-side row, a partially occluded and blurred figure leans forward behind the second student, while a fourth student at the rear right sits fully upright with his head up and gaze directed across the room toward the front-left. In the adjacent row to the left, a cropped student shoulder appears at the lower-left edge, behind whom another student is hunched deeply forward toward the left with head lowered out of view, followed by a midground student leaning forward over a desk with gaze angled downward. Additional partially occluded and silhouetted students sit near the bright window at the far rear-left. No peer-to-peer conversation, phone interaction, or active writing is visible among the foreground subjects.
+
+Number of Visible Students:
+Uncertain (approximately 10–11 students partially or fully visible; rear-left students near the bright window are silhouetted, left-edge figures are cropped, a mid-row figure behind the second sleeping student is partially occluded, and a tiny sliver of a head appears at the far-right border)
+
+Primary Student's Posture:
+Seated at a desk with the upper body bent sharply forward nearly horizontal over the tabletop; both arms are folded tightly on top of an open notebook as a cushion for the head, with no active hand motion or writing.
+
+Head Orientation:
+The primary foreground student's head is lowered completely onto his folded forearms and turned slightly downward/into his arms so that the left side of his face and left ear face the camera, with his left eye closed and no outward gaze. The second student behind him has his head buried straight face-down into his folded arms on the desk. By contrast, the upright background-right student holds his head upright and turned slightly toward the camera-left with open eyes looking across the room.
+
+Body Orientation:
+The primary foreground student's torso is oriented toward the left side of the frame (away from the windowed right wall) and bent sharply forward/downward nearly flat over the desk surface. The second student behind him has a matching torso orientation bent forward toward the left over the desk, whereas the upright student in the back right has his torso angled toward the front-left/camera-left.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+The primary foreground student's closed left eye is directly visible as his cheek and brow rest against his folded forearms; his posture is completely collapsed onto the desk rather than upright or engaged in coursework, and a blue pen sits unused on the open notebook under his arm. Behind him in the same row, a second student exhibits the same head-down sleeping posture on folded arms over the desk, and a student to the left is likewise hunched deeply forward toward the desk.
+
+Classroom Environment:
+Indoor classroom featuring parallel rows of pale green desks and bench seats with grey backrests aligned along a right-hand wall with tall window/doorway openings. A bright window is on the rear-left wall, with small "B" and "A" markers mounted above a plain wall section, a ceiling fan, and an overhead fluorescent light fixture.
+
+Camera Perspective and Angle:
+Oblique side-angle view taken from slightly above desk height near the right-hand row, looking diagonally along the rows of desks toward the far wall and rear-left window, placing the primary foreground student close to the camera.
+
+Lighting Conditions:
+Mixed daylight and artificial lighting: intense, overexposed bluish-white daylight enters through the rear-left window and right-side openings, creating backlighting/silhouettes near the rear window, while a single illuminated overhead fluorescent tube provides softer, slightly dim interior light across the shaded foreground desks.
+
+Image-Specific Characteristics:
+Moderate softness and slight motion blur across foreground and midground textures, slight overexposure and bluish-purple glare/bloom in the rear-left and side windows, modest contrast in shadowed areas, and tight framing that crops the foreground desk edge and students near the left and right edges.
+
+Ambiguities or Limitations:
+Several background and edge students are difficult to assess precisely due to cropping at the left and right borders, bright window backlighting causing silhouettes in the rear-left, slight motion blur/soft focus in the midground, and occlusion (notably the figure behind the second sleeping student in the right row). In addition, the midground-left student leaning forward shows only a partial profile looking downward (possibly resting, reading, or drowsing), and one student in the background right is clearly awake and sitting upright. None of these background ambiguities affect the clear visual evidence for the primary foreground student or the second student behind him.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent with Sleeping. Direct, unambiguous visual evidence in the primary foreground student—torso collapsed forward over the desk, head resting completely down onto folded forearms over an open notebook, visible left eye closed, and a pen lying idle beside his arms—strongly supports the Sleeping label. This is further reinforced by the second student directly behind him in the same row, who is also slumped forward with his head face-down on folded arms on the desk, and another hunched-forward student to the left. While one background-right student sits upright and awake and a couple of midground-left students lean forward looking down, the dominant foreground subject clearly depicts Sleeping.
+
+Manual Review Required: No

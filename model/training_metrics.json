@@ -1,0 +1,1109 @@
+{
+  "backbone": "MobileNetV3-Small (ImageNet pretrained, frozen 1024-d L2-normalized features + closed-form L2 Ridge head)",
+  "input_resolution": "224x224",
+  "classes": [
+    "Attending",
+    "Looking_Back",
+    "Side_Talking",
+    "Using_Mobile_Phone",
+    "Sleeping"
+  ],
+  "hyperparameters": {
+    "ridge_lambda": 2.0,
+    "logit_temperature": 4.5,
+    "train_augmentation": "original + horizontal_flip"
+  },
+  "total_parameters": 1522981,
+  "head_parameters": 5125,
+  "pytorch_size_mb": 5.939,
+  "onnx_size_mb": 5.819,
+  "onnx_max_logit_diff": 5.2e-06,
+  "cpu_latency_mean_ms": 2.73,
+  "cpu_latency_p95_ms": 3.3,
+  "grouped_5fold_cv": {
+    "oof_accuracy": 0.6,
+    "oof_correct": 30,
+    "oof_total": 50,
+    "folds": [
+      {
+        "fold": 0,
+        "train_n": 40,
+        "val_n": 10,
+        "val_acc": 0.7,
+        "correct": 7
+      },
+      {
+        "fold": 1,
+        "train_n": 40,
+        "val_n": 10,
+        "val_acc": 0.7,
+        "correct": 7
+      },
+      {
+        "fold": 2,
+        "train_n": 40,
+        "val_n": 10,
+        "val_acc": 0.5,
+        "correct": 5
+      },
+      {
+        "fold": 3,
+        "train_n": 40,
+        "val_n": 10,
+        "val_acc": 0.6,
+        "correct": 6
+      },
+      {
+        "fold": 4,
+        "train_n": 40,
+        "val_n": 10,
+        "val_acc": 0.5,
+        "correct": 5
+      }
+    ],
+    "confusion_matrix": [
+      [
+        5,
+        2,
+        1,
+        2,
+        0
+      ],
+      [
+        4,
+        4,
+        0,
+        1,
+        1
+      ],
+      [
+        2,
+        0,
+        5,
+        2,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        8,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        8
+      ]
+    ],
+    "classification_report": {
+      "Attending": {
+        "precision": 0.45454545454545453,
+        "recall": 0.5,
+        "f1-score": 0.47619047619047616,
+        "support": 10.0
+      },
+      "Looking_Back": {
+        "precision": 0.5,
+        "recall": 0.4,
+        "f1-score": 0.4444444444444444,
+        "support": 10.0
+      },
+      "Side_Talking": {
+        "precision": 0.8333333333333334,
+        "recall": 0.5,
+        "f1-score": 0.625,
+        "support": 10.0
+      },
+      "Using_Mobile_Phone": {
+        "precision": 0.5714285714285714,
+        "recall": 0.8,
+        "f1-score": 0.6666666666666666,
+        "support": 10.0
+      },
+      "Sleeping": {
+        "precision": 0.7272727272727273,
+        "recall": 0.8,
+        "f1-score": 0.7619047619047619,
+        "support": 10.0
+      },
+      "accuracy": 0.6,
+      "macro avg": {
+        "precision": 0.6173160173160174,
+        "recall": 0.6,
+        "f1-score": 0.5948412698412697,
+        "support": 50.0
+      },
+      "weighted avg": {
+        "precision": 0.6173160173160173,
+        "recall": 0.6,
+        "f1-score": 0.5948412698412698,
+        "support": 50.0
+      }
+    },
+    "oof_predictions": [
+      {
+        "image_id": "attending_003",
+        "true_class": "Attending",
+        "pred_class": "Attending",
+        "confidence": 0.3537,
+        "probabilities": {
+          "Attending": 0.3537,
+          "Looking_Back": 0.3464,
+          "Side_Talking": 0.1225,
+          "Using_Mobile_Phone": 0.09,
+          "Sleeping": 0.0873
+        }
+      },
+      {
+        "image_id": "attending_005",
+        "true_class": "Attending",
+        "pred_class": "Looking_Back",
+        "confidence": 0.495,
+        "probabilities": {
+          "Attending": 0.2686,
+          "Looking_Back": 0.495,
+          "Side_Talking": 0.0859,
+          "Using_Mobile_Phone": 0.0653,
+          "Sleeping": 0.0852
+        }
+      },
+      {
+        "image_id": "looking_back_002",
+        "true_class": "Looking_Back",
+        "pred_class": "Looking_Back",
+        "confidence": 0.3701,
+        "probabilities": {
+          "Attending": 0.228,
+          "Looking_Back": 0.3701,
+          "Side_Talking": 0.1089,
+          "Using_Mobile_Phone": 0.1373,
+          "Sleeping": 0.1557
+        }
+      },
+      {
+        "image_id": "looking_back_004",
+        "true_class": "Looking_Back",
+        "pred_class": "Looking_Back",
+        "confidence": 0.3273,
+        "probabilities": {
+          "Attending": 0.322,
+          "Looking_Back": 0.3273,
+          "Side_Talking": 0.1599,
+          "Using_Mobile_Phone": 0.0787,
+          "Sleeping": 0.1122
+        }
+      },
+      {
+        "image_id": "side_talking_006",
+        "true_class": "Side_Talking",
+        "pred_class": "Side_Talking",
+        "confidence": 0.316,
+        "probabilities": {
+          "Attending": 0.1948,
+          "Looking_Back": 0.2785,
+          "Side_Talking": 0.316,
+          "Using_Mobile_Phone": 0.1102,
+          "Sleeping": 0.1006
+        }
+      },
+      {
+        "image_id": "side_talking_009",
+        "true_class": "Side_Talking",
+        "pred_class": "Side_Talking",
+        "confidence": 0.3695,
+        "probabilities": {
+          "Attending": 0.2686,
+          "Looking_Back": 0.1605,
+          "Side_Talking": 0.3695,
+          "Using_Mobile_Phone": 0.084,
+          "Sleeping": 0.1174
+        }
+      },
+      {
+        "image_id": "using_mobile_phone_001",
+        "true_class": "Using_Mobile_Phone",
+        "pred_class": "Sleeping",
+        "confidence": 0.3826,
+        "probabilities": {
+          "Attending": 0.0904,
+          "Looking_Back": 0.3032,
+          "Side_Talking": 0.0858,
+          "Using_Mobile_Phone": 0.138,
+          "Sleeping": 0.3826
+        }
+      },
+      {
+        "image_id": "using_mobile_phone_010",
+        "true_class": "Using_Mobile_Phone",
+        "pred_class": "Looking_Back",
+        "confidence": 0.3499,
+        "probabilities": {
+          "Attending": 0.138,
+          "Looking_Back": 0.3499,
+          "Side_Talking": 0.1676,
+          "Using_Mobile_Phone": 0.1503,
+          "Sleeping": 0.1942
+        }
+      },
+      {
+        "image_id": "sleeping_001",
+        "true_class": "Sleeping",
+        "pred_class": "Sleeping",
+        "confidence": 0.3849,
+        "probabilities": {
+          "Attending": 0.1507,
+          "Looking_Back": 0.2807,
+          "Side_Talking": 0.1006,
+          "Using_Mobile_Phone": 0.0831,
+          "Sleeping": 0.3849
+        }
+      },
+      {
+        "image_id": "sleeping_004",
+        "true_class": "Sleeping",
+        "pred_class": "Sleeping",
+        "confidence": 0.5433,
+        "probabilities": {
+          "Attending": 0.084,
+          "Looking_Back": 0.0872,
+          "Side_Talking": 0.0933,
+          "Using_Mobile_Phone": 0.1922,
+          "Sleeping": 0.5433
+        }
+      },
+      {
+        "image_id": "attending_001",
+        "true_class": "Attending",
+        "pred_class": "Attending",
+        "confidence": 0.2838,
+        "probabilities": {
+          "Attending": 0.2838,
+          "Looking_Back": 0.2055,
+          "Side_Talking": 0.2786,
+          "Using_Mobile_Phone": 0.0948,
+          "Sleeping": 0.1372
+        }
+      },
+      {
+        "image_id": "attending_007",
+        "true_class": "Attending",
+        "pred_class": "Attending",
+        "confidence": 0.4353,
+        "probabilities": {
+          "Attending": 0.4353,
+          "Looking_Back": 0.2877,
+          "Side_Talking": 0.0925,
+          "Using_Mobile_Phone": 0.0709,
+          "Sleeping": 0.1136
+        }
+      },
+      {
+        "image_id": "looking_back_006",
+        "true_class": "Looking_Back",
+        "pred_class": "Attending",
+        "confidence": 0.3746,
+        "probabilities": {
+          "Attending": 0.3746,
+          "Looking_Back": 0.3543,
+          "Side_Talking": 0.1298,
+          "Using_Mobile_Phone": 0.0708,
+          "Sleeping": 0.0705
+        }
+      },
+      {
+        "image_id": "looking_back_008",
+        "true_class": "Looking_Back",
+        "pred_class": "Looking_Back",
+        "confidence": 0.3122,
+        "probabilities": {
+          "Attending": 0.1989,
+          "Looking_Back": 0.3122,
+          "Side_Talking": 0.2576,
+          "Using_Mobile_Phone": 0.1201,
+          "Sleeping": 0.1112
+        }
+      },
+      {
+        "image_id": "side_talking_001",
+        "true_class": "Side_Talking",
+        "pred_class": "Side_Talking",
+        "confidence": 0.3344,
+        "probabilities": {
+          "Attending": 0.1155,
+          "Looking_Back": 0.2634,
+          "Side_Talking": 0.3344,
+          "Using_Mobile_Phone": 0.1525,
+          "Sleeping": 0.1343
+        }
+      },
+      {
+        "image_id": "side_talking_003",
+        "true_class": "Side_Talking",
+        "pred_class": "Attending",
+        "confidence": 0.4281,
+        "probabilities": {
+          "Attending": 0.4281,
+          "Looking_Back": 0.1028,
+          "Side_Talking": 0.2109,
+          "Using_Mobile_Phone": 0.1327,
+          "Sleeping": 0.1255
+        }
+      },
+      {
+        "image_id": "using_mobile_phone_002",
+        "true_class": "Using_Mobile_Phone",
+        "pred_class": "Using_Mobile_Phone",
+        "confidence": 0.436,
+        "probabilities": {
+          "Attending": 0.1425,
+          "Looking_Back": 0.1,
+          "Side_Talking": 0.2239,
+          "Using_Mobile_Phone": 0.436,
+          "Sleeping": 0.0975
+        }
+      },
+      {
+        "image_id": "using_mobile_phone_004",
+        "true_class": "Using_Mobile_Phone",
+        "pred_class": "Using_Mobile_Phone",
+        "confidence": 0.3935,
+        "probabilities": {
+          "Attending": 0.1476,
+          "Looking_Back": 0.0885,
+          "Side_Talking": 0.1883,
+          "Using_Mobile_Phone": 0.3935,
+          "Sleeping": 0.182
+        }
+      },
+      {
+        "image_id": "sleeping_002",
+        "true_class": "Sleeping",
+        "pred_class": "Looking_Back",
+        "confidence": 0.3033,
+        "probabilities": {
+          "Attending": 0.2062,
+          "Looking_Back": 0.3033,
+          "Side_Talking": 0.2905,
+          "Using_Mobile_Phone": 0.0948,
+          "Sleeping": 0.1052
+        }
+      },
+      {
+        "image_id": "sleeping_005",
+        "true_class": "Sleeping",
+        "pred_class": "Sleeping",
+        "confidence": 0.5262,
+        "probabilities": {
+          "Attending": 0.0804,
+          "Looking_Back": 0.081,
+          "Side_Talking": 0.1056,
+          "Using_Mobile_Phone": 0.2067,
+          "Sleeping": 0.5262
+        }
+      },
+      {
+        "image_id": "attending_002",
+        "true_class": "Attending",
+        "pred_class": "Using_Mobile_Phone",
+        "confidence": 0.5228,
+        "probabilities": {
+          "Attending": 0.0957,
+          "Looking_Back": 0.0945,
+          "Side_Talking": 0.1968,
+          "Using_Mobile_Phone": 0.5228,
+          "Sleeping": 0.0902
+        }
+      },
+      {
+        "image_id": "attending_009",
+        "true_class": "Attending",
+        "pred_class": "Using_Mobile_Phone",
+        "confidence": 0.4071,
+        "probabilities": {
+          "Attending": 0.0942,
+          "Looking_Back": 0.1564,
+          "Side_Talking": 0.2195,
+          "Using_Mobile_Phone": 0.4071,
+          "Sleeping": 0.1228
+        }
+      },
+      {
+        "image_id": "looking_back_001",
+        "true_class": "Looking_Back",
+        "pred_class": "Looking_Back",
+        "confidence": 0.3756,
+        "probabilities": {
+          "Attending": 0.3188,
+          "Looking_Back": 0.3756,
+          "Side_Talking": 0.1149,
+          "Using_Mobile_Phone": 0.1032,
+          "Sleeping": 0.0875
+        }
+      },
+      {
+        "image_id": "looking_back_003",
+        "true_class": "Looking_Back",
+        "pred_class": "Using_Mobile_Phone",
+        "confidence": 0.3057,
+        "probabilities": {
+          "Attending": 0.1129,
+          "Looking_Back": 0.1473,
+          "Side_Talking": 0.1855,
+          "Using_Mobile_Phone": 0.3057,
+          "Sleeping": 0.2487
+        }
+      },
+      {
+        "image_id": "side_talking_002",
+        "true_class": "Side_Talking",
+        "pred_class": "Using_Mobile_Phone",
+        "confidence": 0.5082,
+        "probabilities": {
+          "Attending": 0.1115,
+          "Looking_Back": 0.1438,
+          "Side_Talking": 0.1605,
+          "Using_Mobile_Phone": 0.5082,
+          "Sleeping": 0.076
+        }
+      },
+      {
+        "image_id": "side_talking_005",
+        "true_class": "Side_Talking",
+        "pred_class": "Sleeping",
+        "confidence": 0.2793,
+        "probabilities": {
+          "Attending": 0.2118,
+          "Looking_Back": 0.1169,
+          "Side_Talking": 0.118,
+          "Using_Mobile_Phone": 0.274,
+          "Sleeping": 0.2793
+        }
+      },
+      {
+        "image_id": "using_mobile_phone_003",
+        "true_class": "Using_Mobile_Phone",
+        "pred_class": "Using_Mobile_Phone",
+        "confidence": 0.5198,
+        "probabilities": {
+          "Attending": 0.0453,
+          "Looking_Back": 0.0618,
+          "Side_Talking": 0.2719,
+          "Using_Mobile_Phone": 0.5198,
+          "Sleeping": 0.1011
+        }
+      },
+      {
+        "image_id": "using_mobile_phone_005",
+        "true_class": "Using_Mobile_Phone",
+        "pred_class": "Using_Mobile_Phone",
+        "confidence": 0.5021,
+        "probabilities": {
+          "Attending": 0.0739,
+          "Looking_Back": 0.0542,
+          "Side_Talking": 0.1314,
+          "Using_Mobile_Phone": 0.5021,
+          "Sleeping": 0.2385
+        }
+      },
+      {
+        "image_id": "sleeping_003",
+        "true_class": "Sleeping",
+        "pred_class": "Sleeping",
+        "confidence": 0.325,
+        "probabilities": {
+          "Attending": 0.0877,
+          "Looking_Back": 0.2601,
+          "Side_Talking": 0.1115,
+          "Using_Mobile_Phone": 0.2156,
+          "Sleeping": 0.325
+        }
+      },
+      {
+        "image_id": "sleeping_008",
+        "true_class": "Sleeping",
+        "pred_class": "Sleeping",
+        "confidence": 0.6422,
+        "probabilities": {
+          "Attending": 0.0601,
+          "Looking_Back": 0.0687,
+          "Side_Talking": 0.0799,
+          "Using_Mobile_Phone": 0.149,
+          "Sleeping": 0.6422
+        }
+      },
+      {
+        "image_id": "attending_004",
+        "true_class": "Attending",
+        "pred_class": "Attending",
+        "confidence": 0.2979,
+        "probabilities": {
+          "Attending": 0.2979,
+          "Looking_Back": 0.2717,
+          "Side_Talking": 0.2438,
+          "Using_Mobile_Phone": 0.0671,
+          "Sleeping": 0.1195
+        }
+      },
+      {
+        "image_id": "attending_008",
+        "true_class": "Attending",
+        "pred_class": "Side_Talking",
+        "confidence": 0.2588,
+        "probabilities": {
+          "Attending": 0.1867,
+          "Looking_Back": 0.2405,
+          "Side_Talking": 0.2588,
+          "Using_Mobile_Phone": 0.1389,
+          "Sleeping": 0.175
+        }
+      },
+      {
+        "image_id": "looking_back_005",
+        "true_class": "Looking_Back",
+        "pred_class": "Attending",
+        "confidence": 0.4924,
+        "probabilities": {
+          "Attending": 0.4924,
+          "Looking_Back": 0.2134,
+          "Side_Talking": 0.1428,
+          "Using_Mobile_Phone": 0.0798,
+          "Sleeping": 0.0717
+        }
+      },
+      {
+        "image_id": "looking_back_007",
+        "true_class": "Looking_Back",
+        "pred_class": "Attending",
+        "confidence": 0.3784,
+        "probabilities": {
+          "Attending": 0.3784,
+          "Looking_Back": 0.1338,
+          "Side_Talking": 0.1649,
+          "Using_Mobile_Phone": 0.1242,
+          "Sleeping": 0.1987
+        }
+      },
+      {
+        "image_id": "side_talking_004",
+        "true_class": "Side_Talking",
+        "pred_class": "Attending",
+        "confidence": 0.3667,
+        "probabilities": {
+          "Attending": 0.3667,
+          "Looking_Back": 0.1313,
+          "Side_Talking": 0.1711,
+          "Using_Mobile_Phone": 0.2164,
+          "Sleeping": 0.1145
+        }
+      },
+      {
+        "image_id": "side_talking_008",
+        "true_class": "Side_Talking",
+        "pred_class": "Side_Talking",
+        "confidence": 0.5722,
+        "probabilities": {
+          "Attending": 0.1359,
+          "Looking_Back": 0.1081,
+          "Side_Talking": 0.5722,
+          "Using_Mobile_Phone": 0.0772,
+          "Sleeping": 0.1066
+        }
+      },
+      {
+        "image_id": "using_mobile_phone_006",
+        "true_class": "Using_Mobile_Phone",
+        "pred_class": "Using_Mobile_Phone",
+        "confidence": 0.361,
+        "probabilities": {
+          "Attending": 0.074,
+          "Looking_Back": 0.1111,
+          "Side_Talking": 0.235,
+          "Using_Mobile_Phone": 0.361,
+          "Sleeping": 0.2189
+        }
+      },
+      {
+        "image_id": "using_mobile_phone_007",
+        "true_class": "Using_Mobile_Phone",
+        "pred_class": "Using_Mobile_Phone",
+        "confidence": 0.2811,
+        "probabilities": {
+          "Attending": 0.1906,
+          "Looking_Back": 0.0993,
+          "Side_Talking": 0.2058,
+          "Using_Mobile_Phone": 0.2811,
+          "Sleeping": 0.2232
+        }
+      },
+      {
+        "image_id": "sleeping_006",
+        "true_class": "Sleeping",
+        "pred_class": "Sleeping",
+        "confidence": 0.371,
+        "probabilities": {
+          "Attending": 0.361,
+          "Looking_Back": 0.1004,
+          "Side_Talking": 0.0938,
+          "Using_Mobile_Phone": 0.0738,
+          "Sleeping": 0.371
+        }
+      },
+      {
+        "image_id": "sleeping_007",
+        "true_class": "Sleeping",
+        "pred_class": "Sleeping",
+        "confidence": 0.4094,
+        "probabilities": {
+          "Attending": 0.1807,
+          "Looking_Back": 0.0959,
+          "Side_Talking": 0.1559,
+          "Using_Mobile_Phone": 0.1581,
+          "Sleeping": 0.4094
+        }
+      },
+      {
+        "image_id": "attending_006",
+        "true_class": "Attending",
+        "pred_class": "Looking_Back",
+        "confidence": 0.4491,
+        "probabilities": {
+          "Attending": 0.2321,
+          "Looking_Back": 0.4491,
+          "Side_Talking": 0.2045,
+          "Using_Mobile_Phone": 0.0417,
+          "Sleeping": 0.0726
+        }
+      },
+      {
+        "image_id": "attending_010",
+        "true_class": "Attending",
+        "pred_class": "Attending",
+        "confidence": 0.3225,
+        "probabilities": {
+          "Attending": 0.3225,
+          "Looking_Back": 0.2496,
+          "Side_Talking": 0.1849,
+          "Using_Mobile_Phone": 0.1083,
+          "Sleeping": 0.1347
+        }
+      },
+      {
+        "image_id": "looking_back_009",
+        "true_class": "Looking_Back",
+        "pred_class": "Sleeping",
+        "confidence": 0.2725,
+        "probabilities": {
+          "Attending": 0.1515,
+          "Looking_Back": 0.2344,
+          "Side_Talking": 0.1077,
+          "Using_Mobile_Phone": 0.2338,
+          "Sleeping": 0.2725
+        }
+      },
+      {
+        "image_id": "looking_back_010",
+        "true_class": "Looking_Back",
+        "pred_class": "Attending",
+        "confidence": 0.2985,
+        "probabilities": {
+          "Attending": 0.2985,
+          "Looking_Back": 0.2866,
+          "Side_Talking": 0.2151,
+          "Using_Mobile_Phone": 0.0786,
+          "Sleeping": 0.1211
+        }
+      },
+      {
+        "image_id": "side_talking_007",
+        "true_class": "Side_Talking",
+        "pred_class": "Using_Mobile_Phone",
+        "confidence": 0.4986,
+        "probabilities": {
+          "Attending": 0.2019,
+          "Looking_Back": 0.0713,
+          "Side_Talking": 0.095,
+          "Using_Mobile_Phone": 0.4986,
+          "Sleeping": 0.1331
+        }
+      },
+      {
+        "image_id": "side_talking_010",
+        "true_class": "Side_Talking",
+        "pred_class": "Side_Talking",
+        "confidence": 0.3313,
+        "probabilities": {
+          "Attending": 0.1515,
+          "Looking_Back": 0.3096,
+          "Side_Talking": 0.3313,
+          "Using_Mobile_Phone": 0.1203,
+          "Sleeping": 0.0873
+        }
+      },
+      {
+        "image_id": "using_mobile_phone_008",
+        "true_class": "Using_Mobile_Phone",
+        "pred_class": "Using_Mobile_Phone",
+        "confidence": 0.348,
+        "probabilities": {
+          "Attending": 0.2159,
+          "Looking_Back": 0.1683,
+          "Side_Talking": 0.1058,
+          "Using_Mobile_Phone": 0.348,
+          "Sleeping": 0.162
+        }
+      },
+      {
+        "image_id": "using_mobile_phone_009",
+        "true_class": "Using_Mobile_Phone",
+        "pred_class": "Using_Mobile_Phone",
+        "confidence": 0.358,
+        "probabilities": {
+          "Attending": 0.1619,
+          "Looking_Back": 0.1172,
+          "Side_Talking": 0.2759,
+          "Using_Mobile_Phone": 0.358,
+          "Sleeping": 0.087
+        }
+      },
+      {
+        "image_id": "sleeping_009",
+        "true_class": "Sleeping",
+        "pred_class": "Sleeping",
+        "confidence": 0.4649,
+        "probabilities": {
+          "Attending": 0.068,
+          "Looking_Back": 0.0495,
+          "Side_Talking": 0.0963,
+          "Using_Mobile_Phone": 0.3213,
+          "Sleeping": 0.4649
+        }
+      },
+      {
+        "image_id": "sleeping_010",
+        "true_class": "Sleeping",
+        "pred_class": "Using_Mobile_Phone",
+        "confidence": 0.599,
+        "probabilities": {
+          "Attending": 0.1169,
+          "Looking_Back": 0.0857,
+          "Side_Talking": 0.1025,
+          "Using_Mobile_Phone": 0.599,
+          "Sleeping": 0.0958
+        }
+      }
+    ]
+  },
+  "static_split_6_2_2": {
+    "train_n": 30,
+    "val_n": 10,
+    "test_n": 10,
+    "val_correct": 5,
+    "test_correct": 5,
+    "val_accuracy": 0.5,
+    "test_accuracy": 0.5,
+    "test_confusion_matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "val_predictions": [
+      {
+        "image_id": "attending_006",
+        "true_class": "Attending",
+        "pred_class": "Looking_Back",
+        "confidence": 0.3151,
+        "probabilities": {
+          "Attending": 0.2693,
+          "Looking_Back": 0.3151,
+          "Side_Talking": 0.2346,
+          "Using_Mobile_Phone": 0.0643,
+          "Sleeping": 0.1167
+        }
+      },
+      {
+        "image_id": "attending_009",
+        "true_class": "Attending",
+        "pred_class": "Using_Mobile_Phone",
+        "confidence": 0.4107,
+        "probabilities": {
+          "Attending": 0.1055,
+          "Looking_Back": 0.1324,
+          "Side_Talking": 0.2115,
+          "Using_Mobile_Phone": 0.4107,
+          "Sleeping": 0.14
+        }
+      },
+      {
+        "image_id": "looking_back_005",
+        "true_class": "Looking_Back",
+        "pred_class": "Attending",
+        "confidence": 0.3754,
+        "probabilities": {
+          "Attending": 0.3754,
+          "Looking_Back": 0.2696,
+          "Side_Talking": 0.1799,
+          "Using_Mobile_Phone": 0.0985,
+          "Sleeping": 0.0767
+        }
+      },
+      {
+        "image_id": "looking_back_009",
+        "true_class": "Looking_Back",
+        "pred_class": "Sleeping",
+        "confidence": 0.2645,
+        "probabilities": {
+          "Attending": 0.1282,
+          "Looking_Back": 0.2282,
+          "Side_Talking": 0.1185,
+          "Using_Mobile_Phone": 0.2606,
+          "Sleeping": 0.2645
+        }
+      },
+      {
+        "image_id": "side_talking_007",
+        "true_class": "Side_Talking",
+        "pred_class": "Using_Mobile_Phone",
+        "confidence": 0.443,
+        "probabilities": {
+          "Attending": 0.1728,
+          "Looking_Back": 0.085,
+          "Side_Talking": 0.1247,
+          "Using_Mobile_Phone": 0.443,
+          "Sleeping": 0.1745
+        }
+      },
+      {
+        "image_id": "side_talking_010",
+        "true_class": "Side_Talking",
+        "pred_class": "Side_Talking",
+        "confidence": 0.3812,
+        "probabilities": {
+          "Attending": 0.1522,
+          "Looking_Back": 0.2116,
+          "Side_Talking": 0.3812,
+          "Using_Mobile_Phone": 0.1636,
+          "Sleeping": 0.0915
+        }
+      },
+      {
+        "image_id": "using_mobile_phone_004",
+        "true_class": "Using_Mobile_Phone",
+        "pred_class": "Using_Mobile_Phone",
+        "confidence": 0.5105,
+        "probabilities": {
+          "Attending": 0.1073,
+          "Looking_Back": 0.0829,
+          "Side_Talking": 0.1554,
+          "Using_Mobile_Phone": 0.5105,
+          "Sleeping": 0.1438
+        }
+      },
+      {
+        "image_id": "using_mobile_phone_009",
+        "true_class": "Using_Mobile_Phone",
+        "pred_class": "Using_Mobile_Phone",
+        "confidence": 0.3461,
+        "probabilities": {
+          "Attending": 0.1954,
+          "Looking_Back": 0.1252,
+          "Side_Talking": 0.2081,
+          "Using_Mobile_Phone": 0.3461,
+          "Sleeping": 0.1252
+        }
+      },
+      {
+        "image_id": "sleeping_005",
+        "true_class": "Sleeping",
+        "pred_class": "Sleeping",
+        "confidence": 0.4915,
+        "probabilities": {
+          "Attending": 0.0924,
+          "Looking_Back": 0.0725,
+          "Side_Talking": 0.1116,
+          "Using_Mobile_Phone": 0.232,
+          "Sleeping": 0.4915
+        }
+      },
+      {
+        "image_id": "sleeping_008",
+        "true_class": "Sleeping",
+        "pred_class": "Sleeping",
+        "confidence": 0.5913,
+        "probabilities": {
+          "Attending": 0.0617,
+          "Looking_Back": 0.0763,
+          "Side_Talking": 0.0869,
+          "Using_Mobile_Phone": 0.1838,
+          "Sleeping": 0.5913
+        }
+      }
+    ],
+    "test_predictions": [
+      {
+        "image_id": "attending_008",
+        "true_class": "Attending",
+        "pred_class": "Sleeping",
+        "confidence": 0.26,
+        "probabilities": {
+          "Attending": 0.1794,
+          "Looking_Back": 0.2311,
+          "Side_Talking": 0.1614,
+          "Using_Mobile_Phone": 0.168,
+          "Sleeping": 0.26
+        }
+      },
+      {
+        "image_id": "attending_010",
+        "true_class": "Attending",
+        "pred_class": "Attending",
+        "confidence": 0.323,
+        "probabilities": {
+          "Attending": 0.323,
+          "Looking_Back": 0.2326,
+          "Side_Talking": 0.154,
+          "Using_Mobile_Phone": 0.1285,
+          "Sleeping": 0.162
+        }
+      },
+      {
+        "image_id": "looking_back_003",
+        "true_class": "Looking_Back",
+        "pred_class": "Using_Mobile_Phone",
+        "confidence": 0.2739,
+        "probabilities": {
+          "Attending": 0.0956,
+          "Looking_Back": 0.1601,
+          "Side_Talking": 0.1973,
+          "Using_Mobile_Phone": 0.2739,
+          "Sleeping": 0.2731
+        }
+      },
+      {
+        "image_id": "looking_back_010",
+        "true_class": "Looking_Back",
+        "pred_class": "Attending",
+        "confidence": 0.2831,
+        "probabilities": {
+          "Attending": 0.2831,
+          "Looking_Back": 0.2712,
+          "Side_Talking": 0.2185,
+          "Using_Mobile_Phone": 0.0832,
+          "Sleeping": 0.144
+        }
+      },
+      {
+        "image_id": "side_talking_003",
+        "true_class": "Side_Talking",
+        "pred_class": "Side_Talking",
+        "confidence": 0.2471,
+        "probabilities": {
+          "Attending": 0.2303,
+          "Looking_Back": 0.1785,
+          "Side_Talking": 0.2471,
+          "Using_Mobile_Phone": 0.1165,
+          "Sleeping": 0.2276
+        }
+      },
+      {
+        "image_id": "side_talking_005",
+        "true_class": "Side_Talking",
+        "pred_class": "Sleeping",
+        "confidence": 0.3294,
+        "probabilities": {
+          "Attending": 0.1825,
+          "Looking_Back": 0.1432,
+          "Side_Talking": 0.1126,
+          "Using_Mobile_Phone": 0.2323,
+          "Sleeping": 0.3294
+        }
+      },
+      {
+        "image_id": "using_mobile_phone_005",
+        "true_class": "Using_Mobile_Phone",
+        "pred_class": "Using_Mobile_Phone",
+        "confidence": 0.5499,
+        "probabilities": {
+          "Attending": 0.0885,
+          "Looking_Back": 0.0595,
+          "Side_Talking": 0.1191,
+          "Using_Mobile_Phone": 0.5499,
+          "Sleeping": 0.183
+        }
+      },
+      {
+        "image_id": "using_mobile_phone_007",
+        "true_class": "Using_Mobile_Phone",
+        "pred_class": "Using_Mobile_Phone",
+        "confidence": 0.334,
+        "probabilities": {
+          "Attending": 0.1631,
+          "Looking_Back": 0.068,
+          "Side_Talking": 0.1666,
+          "Using_Mobile_Phone": 0.334,
+          "Sleeping": 0.2683
+        }
+      },
+      {
+        "image_id": "sleeping_004",
+        "true_class": "Sleeping",
+        "pred_class": "Sleeping",
+        "confidence": 0.5648,
+        "probabilities": {
+          "Attending": 0.1026,
+          "Looking_Back": 0.0566,
+          "Side_Talking": 0.0771,
+          "Using_Mobile_Phone": 0.199,
+          "Sleeping": 0.5648
+        }
+      },
+      {
+        "image_id": "sleeping_010",
+        "true_class": "Sleeping",
+        "pred_class": "Using_Mobile_Phone",
+        "confidence": 0.5206,
+        "probabilities": {
+          "Attending": 0.1139,
+          "Looking_Back": 0.0879,
+          "Side_Talking": 0.1295,
+          "Using_Mobile_Phone": 0.5206,
+          "Sleeping": 0.148
+        }
+      }
+    ]
+  }
+}

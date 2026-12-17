@@ -1,0 +1,41 @@
+Image Filename: attending_004.jpg
+Assigned Class: Attending
+
+Detailed Visual Description:
+Nine seated students are arranged across rows of tablet-arm desks facing toward the front-right of the classroom, where one standing instructor stands beside a large whiteboard holding a white marker in her right hand and gesturing as she speaks to the class. In the front-most row nearest the whiteboard, the front-center foreground student sits upright with his gaze fixed on the instructor, left forearm resting on the desk and right hand holding a pen poised over an open spiral notebook; to his right in the front-right seat, another student leans slightly forward, looking down while writing in an open notebook with a pen/pencil in his right hand. In the next row back, the foreground left-center student leans slightly forward looking down at an open book/notebook while writing with a yellow pencil in her right hand and steadying the page with her left; beside and slightly behind her, the center-mid student sits upright looking forward-right toward the instructor, and further toward the windows, the back-right student sits upright with arms resting forward on his desk and gaze directed toward the instructor. Further back toward the left wall, a mid-left student sits upright looking toward the instructor with a blue pen held over an open notebook, a mid-left-back student behind him sits upright facing the instructor with a pencil/pen held on her desk, a back-center student rests his hand near his chin while gazing toward the instructor, and the far-left student near the wall sits with hands resting on an open notebook while looking toward the instructor.
+
+Number of Visible Students:
+9
+
+Primary Student's Posture:
+All 9 students are seated upright or slightly leaning forward in individual tablet-arm desks in attentive listening or note-taking postures, with forearms resting on desk surfaces or hands positioned over open notebooks/books.
+
+Head Orientation:
+Seven of the nine seated students hold their heads upright and turned forward-right toward the standing instructor and whiteboard, matching or slightly refining their torso alignment toward the lecturer. The remaining two students (foreground left-center and front-right) have their heads pitched downward toward the open notebooks on their desks to view their writing.
+
+Body Orientation:
+All 9 seated students have their torsos positioned upright in tablet-arm desks angled forward-right toward the front wall, whiteboard, and standing instructor. The two students actively writing lean slightly forward over their desks while maintaining the same forward-right torso alignment; no student exhibits backward or sideways torso twists.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Direct visual cues supporting Attending include: (1) 7 seated students visibly directing their heads and eye gaze toward the standing lecturer/whiteboard; (2) 2 foreground/front-row students actively holding pens/pencils and writing in open notebooks while looking down at the pages; (3) 3 additional students holding pens/pencils over open notebooks/papers and 1 far-left student resting hands on an open notebook in note-taking readiness; (4) 1 back-center student resting a hand near his chin while facing the instructor in a listening posture; (5) an instructor standing at the whiteboard holding a marker and addressing the class; and (6) complete absence of mobile phones, sleeping postures, backward glances, or peer-to-peer side conversations.
+
+Classroom Environment:
+Traditional lecture classroom with rows of metal-framed tablet-arm desks with wooden tops and maroon seats facing a large wall-mounted whiteboard on the right wall. A teacher's desk with a desktop monitor and office chair sits in the front-right corner near curtained windows along the rear/right wall; two cork bulletin boards with pinned notices hang on the cinderblock left wall over a tiled floor.
+
+Camera Perspective and Angle:
+Wide, eye-level to slightly elevated perspective captured from the back-left corner of the classroom looking diagonally toward the front-right corner, showing the seated students in three-quarter view and the standing instructor facing the class.
+
+Lighting Conditions:
+Bright, even indoor lighting produced by overhead rectangular fluorescent ceiling panels combined with natural daylight entering through large windows along the rear-right wall.
+
+Image-Specific Characteristics:
+Sharp focus and clear visibility across all foreground, midground, and background rows, clearly resolving facial orientation, eye gaze, pens/pencils, and open notebooks; the handwriting/diagrams on the whiteboard and text on the wall notices appear partially garbled and illegible upon close inspection.
+
+Ambiguities or Limitations:
+Minor partial occlusion affects the center-mid and back-center students, whose desks and lower arms are obscured by foreground desks and students, although their heads, shoulders, and gaze directions remain clearly visible. Two foreground/front-row students look down at their notebooks while writing rather than directly at the instructor, which is consistent with active note-taking during a lecture. Handwritten text on the whiteboard and small notices on the bulletin boards are too small or garbled to read.
+
+Class-Consistency Assessment:
+Status: Consistent
+Direct visual evidence strongly supports the assigned Attending label. During an active lecture by a standing instructor at the whiteboard, 7 of the 9 seated students direct their head and eye gaze straight toward the instructor/whiteboard area (several with pens poised over open notebooks or hands resting attentively on desks, and one resting a chin on a hand while listening), while the remaining 2 foreground/front-row students lean slightly over their desks actively writing in open notebooks with pens/pencils. There are no visible off-task or conflicting behaviors such as phone use, sleeping, side-talking, or looking backward.
+
+Manual Review Required: No

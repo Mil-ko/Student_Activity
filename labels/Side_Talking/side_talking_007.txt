@@ -1,0 +1,41 @@
+Image Filename: side_talking_007.jpg
+Assigned Class: Side_Talking
+
+Detailed Visual Description:
+A close-up classroom scene centered on a seated student in the right-center foreground engaged in direct conversation with a peer in the left foreground. The primary student sits upright at a desk with an open spiral-bound lined notebook lying flat in front of her. Rather than writing or looking toward a front board or instructor, she has paused with both forearms over the notebook, holding a pink-barreled pen between her hands just above the paper. Her mouth is visibly open mid-speech or laughter with an animated expression, and her gaze is directed slightly to her right (viewer's left) toward the left-foreground peer. The left-foreground peer, viewed from behind and out of focus in an over-the-shoulder framing, has her head angled rightward toward the primary student, with the edge of an eyeglass frame and cheek contour turned toward her in attentive conversation. In the heavily blurred background, several additional figures are partially visible, including a hunched figure behind the left-foreground peer, an indistinct figure further back near the upper center, a partially cropped standing figure at the far-left edge, and a seated figure in left-facing profile on the right with a hand raised near the face above desk materials.
+
+Number of Visible Students:
+Uncertain (2 clearly visible students in the foreground, plus 3 to 4 heavily blurred or partially occluded/cropped background figures whose exact count and status as students—such as the cropped standing figure at the far-left edge and the occluded hunched figure behind the left-foreground peer—cannot be unambiguously confirmed)
+
+Primary Student's Posture:
+Seated upright at a desk, leaning very slightly forward with both forearms resting/hovering over an open spiral-bound notebook; her right hand holds a pink pen horizontally above the page while her left hand is positioned near the pen's opposite end, paused from writing.
+
+Head Orientation:
+The primary student's head is angled slightly sideways to her right (roughly 15 to 25 degrees toward the viewer's left), with her gaze directed squarely at the left-foreground peer. The left-foreground peer's head is seen from the rear-right, turned toward the primary student.
+
+Body Orientation:
+The primary student's torso and shoulders remain squared roughly forward toward the open notebook on the desk in front of her (facing the camera), contrasting with the slight lateral turn of her head. The left-foreground peer's upper torso faces largely away from the camera and diagonally right toward the primary student.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Direct visual cues of peer conversation include the primary student's visibly open mouth mid-utterance/smile, animated facial expression, sustained gaze locked onto the adjacent/facing peer rather than class materials or an instructor, hands paused while holding a pen idly above her open notebook, and the left-foreground peer's head turned toward her in close conversational proximity.
+
+Classroom Environment:
+Indoor classroom workspace featuring a desk surface with an open spiral-bound notebook in the foreground, another blurred desk with papers or books on the right, and out-of-focus classroom cabinetry/shelving and wall surfaces in the background.
+
+Camera Perspective and Angle:
+Eye-level, tight over-the-shoulder medium close-up positioned behind and slightly to the left of the left-foreground peer, facing toward the primary student.
+
+Lighting Conditions:
+Soft, warm ambient indoor lighting combined with directional light from the front-left/upper-left, illuminating the primary student's face, hands, and notebook while casting gentle shadows toward the right.
+
+Image-Specific Characteristics:
+Shallow depth of field keeps the right-center student's face, hands, pen, and notebook edge sharply in focus while strongly blurring the over-the-shoulder foreground peer and all background figures and classroom structures.
+
+Ambiguities or Limitations:
+Because the camera uses a tight over-the-shoulder framing and shallow depth of field, the front of the classroom, board, and instructor are not visible; thus, it cannot be determined from pixels alone whether the conversation is off-task side-talking during instruction or an authorized pair discussion. Additionally, heavy background blur and frame-edge cropping prevent unambiguous counting and activity verification for background figures, and the two foreground students appear angled opposite/across from one another rather than strictly side-by-side in forward-facing rows.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent with Side_Talking. The sharp, unoccluded primary student displays clear and direct visual evidence of pausing her notebook work to engage in active conversation with a nearby peer (open mouth mid-speech, animated expression, gaze directed slightly sideways toward the peer, and pen held idle above her notebook while the peer faces her). None of the competing dataset classes (Attending, Looking_Back, Using_Mobile_Phone, or Sleeping) fits the visible primary activity.
+
+Manual Review Required: No

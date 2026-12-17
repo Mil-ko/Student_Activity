@@ -1,0 +1,41 @@
+Image Filename: attending_003.jpeg
+Assigned Class: Attending
+
+Detailed Visual Description:
+A classroom lecture scene showing one standing instructor at the front-left whiteboard and 17 seated students distributed across angled desk rows, all focused on instruction or individual coursework. At the front-left, the standing instructor points/writes on the right half of the whiteboard with a marker held in his right hand. In the foreground center-right, a seated student leans slightly over an open two-page spiral notebook, steadying the left page with his left hand while writing on the right page with a pen in his right hand and looking down at his writing. To his right foreground, another seated student holds a multi-page printed handout with both hands over his desk, head tilted downward reading the sheets. Behind and to the left of the foreground writer, a center-left student sits with an open thick textbook on the left side of the desk and hands positioned over notebook/paper at the desk center, head angled downward. Just behind that row in the center-right midground, a student with glasses sits with an open textbook and open notebook on the desk, holding a pen in his right hand poised above the notebook while turning his head toward the instructor and whiteboard. Neighboring center and right-side students likewise demonstrate attentive engagement: a center-row student leans forward holding a pen on paper; a front-left student and the student seated behind her face directly forward toward the whiteboard (with a smartphone lying flat and untouched beside a water bottle on the second student's desk); a mid-back student rests his chin lightly on one hand while looking toward the board; students along the right wall and far-right column sit upright with heads turned forward-left toward the whiteboard; and two students on the mid-right and back-right lean slightly over their desks with pens in hand on notebooks/papers. No students are talking with peers, sleeping, turning backward, or handling mobile phones.
+
+Number of Visible Students:
+17 (plus 1 standing instructor)
+
+Primary Student's Posture:
+Seated in classroom chairs with upright or slightly forward-leaning postures oriented toward desks and the front whiteboard; several students lean forward over desks to write or hold printed sheets, while listening students sit upright with forearms resting on desks or a chin lightly supported by one hand.
+
+Head Orientation:
+Distinct from the uniform forward-left torso alignment, students' heads follow two task-specific orientations: listening students (front-left, second-left, center-right textbook user, center-back, right-wall row, and far-right column) keep their heads upright or slightly turned to gaze forward-left toward the instructor and whiteboard, whereas students actively writing or reading (foreground center-right writer, right-foreground paper reader, center-left and center note-takers, mid-right and back-right writers) tilt their heads downward toward the notebooks, textbooks, or printed sheets directly on their desks. None are turned backward.
+
+Body Orientation:
+All seated students' torsos are consistently angled forward-left toward the front whiteboard and their individual desks. Students actively writing or reading lean slightly forward over their tabletops while keeping their upper bodies squared toward the front-left of the room; listening students sit upright facing the front-left lecture area. The standing instructor's torso is turned partially toward the whiteboard on the left and partially toward the seated students.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Direct pixel evidence includes: (1) the standing instructor holding a marker against the whiteboard; (2) the foreground center-right student holding a pen in his right hand and writing in an open spiral notebook steadied by his left hand; (3) the right-foreground student holding and reading printed paper sheets with both hands; (4) multiple midground students with open thick textbooks, open spiral notebooks, and pens held in writing hands; (5) upright forward-left head and gaze orientations toward the whiteboard among students in the left, back-wall, center-right, and far-right rows; and (6) absence of peer conversation, backward turning, slumped sleeping postures, or phone interaction.
+
+Classroom Environment:
+Medium-sized classroom with beige walls, a wooden chair rail along the right wall, speckled tile flooring, and a drop ceiling with rectangular light panels and a mounted projector. A large wall-mounted whiteboard with a rolled projection screen above it spans the front wall, flanked by large multi-pane windows on the left and front-left walls. Rectangular two-person wood-laminate desks with grey plastic chairs are arranged in rows angled toward the whiteboard, alongside an unoccupied instructor desk with a swivel chair and computer monitor edge at the far left. Visible study materials include open spiral notebooks, open thick textbooks, printed paper handouts, pens, a pencil pouch, water bottles, and a drink cup on an unoccupied desk.
+
+Camera Perspective and Angle:
+Slightly elevated wide-angle view positioned toward the rear-right of the classroom, looking diagonally forward-left across the seated student rows toward the front whiteboard, instructor, and exterior windows.
+
+Lighting Conditions:
+Bright, even, diffuse indoor illumination combining cool overcast natural daylight from the large left and front-left windows with overhead rectangular ceiling lights, producing soft shadows and clear visibility of postures, hand actions, and desk materials throughout the room.
+
+Image-Specific Characteristics:
+High-resolution wide-angle view with deep depth of field keeping both foreground desks and the front whiteboard in sharp focus. The writing and diagrams on the whiteboard consist of garbled, nonsensical pseudo-words (such as "Overcast facleer" and "Eereey tsvo dennoreers") and the print/writing inside open textbooks and notebooks appears as illegible squiggles, indicating synthetic image characteristics despite coherent human poses and classroom layout. A single smartphone lies flat and untouched beside a clear water bottle on the second desk in the left column.
+
+Ambiguities or Limitations:
+Several students in the front-left and left-foreground rows are viewed from behind or rear three-quarter angles, so their facial expressions, eye gaze, and exact hand positions beneath desk edges are not directly visible. The two students at the far-right rear corner are partially occluded below the shoulders by students seated in front of them. Additionally, the text on the whiteboard and inside open books/notebooks appears as garbled, illegible pseudo-text typical of synthetic rendering, preventing verification of specific written content, though this does not create ambiguity regarding the classroom activity itself.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent. Clear, direct visual evidence across the entire classroom supports Attending: an instructor is actively pointing at/writing on the front whiteboard while all 17 visible students are engaged in lecture-focused behaviors—either sitting upright with heads and gazes oriented toward the whiteboard/instructor, writing with pens in open notebooks alongside open textbooks, or reading printed sheets. No students exhibit Looking_Back, Side_Talking, or Sleeping behaviors, and although a single mobile phone is visible flat on a left-row desk next to a water bottle, it is completely untouched with no student looking at or handling a phone.
+
+Manual Review Required: No

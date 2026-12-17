@@ -1,0 +1,46 @@
+{
+  "review_queue_index": 11,
+  "image_id": "sleeping_004",
+  "image_filename": "sleeping_004.jpg",
+  "activity_class": "Sleeping",
+  "canonical_original_files": {
+    "image_path": "Student_Activity_Corpus/Sleeping/sleeping_004.jpg",
+    "image_sha256": "30807e1c9a5fd9d9484fedee23fa909fd267562ba53b4b4e0dea0d503f5d9036",
+    "annotation_file": "labels/Sleeping/sleeping_004.txt",
+    "annotation_sha256": "f17994d3f327a7a0471f64bfa5bdb1568bc4a99f9fa156035cc7c8d5e29e67cd"
+  },
+  "package_local_copies": {
+    "image": "sleeping_004.jpg",
+    "annotation": "sleeping_004.txt"
+  },
+  "consolidated_csv_metadata": {
+    "image_width": 1024,
+    "image_height": 686,
+    "image_format": "JPG",
+    "source_type": "Real photograph (Public web)",
+    "source": "Public CC web / Openverse (https://www.flickr.com/photos/52436778@N00/2533808944)",
+    "creator": "unknown",
+    "license_code": "CC BY-NC-ND",
+    "session_id": "public_batch_01",
+    "number_of_visible_students": "1",
+    "number_of_students_showing_target_activity": "1",
+    "review_status": "needs_manual_review",
+    "class_consistency": "Contradictory / Ambiguous",
+    "camera_perspective": "Close-up, desk-level perspective from the front-left looking diagonally right toward the person's face and arms, with shallow depth of field leaving the foreground eyeglasses and background items blurred.",
+    "lighting_conditions": "Bright natural daylight entering from the window on the left, evenly illuminating the person's face, forearm, and tabletop with soft shadows toward the right and rear.",
+    "manual_review_required": "true",
+    "manual_review_reason_csv": "[REPLACE] Sleeping behavior is visually clear, but the scene appears to depict an unrelated non-classroom setting (home or private desk with patterned curtains, camera box, toy, bookshelf, and an adult-appearing subject with no classroom or peer cues), requiring manual review for classroom dataset validity."
+  },
+  "original_metadata_csv_baseline": {
+    "review_status": "approved",
+    "number_of_visible_students": "1",
+    "number_of_students_showing_target_activity": "1",
+    "source": "Public CC/educational web & Wikimedia/Openverse",
+    "session_id": "public_batch_01"
+  },
+  "original_manual_review_reason": "Sleeping behavior is visually clear, but the scene appears to depict an unrelated non-classroom setting (home or private desk with patterned curtains, camera box, toy, bookshelf, and an adult-appearing subject with no classroom or peer cues), requiring manual review for classroom dataset validity.",
+  "tracker_status": {
+    "original_review_status": "needs_manual_review",
+    "final_decision": ""
+  }
+}

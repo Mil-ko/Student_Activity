@@ -1,0 +1,41 @@
+Image Filename: side_talking_004.png
+Assigned Class: Side_Talking
+
+Detailed Visual Description:
+In the left-to-center foreground, three seated students form an active conversational group. The central student wearing glasses (3rd from left) sits facing his torso forward while turning his head sideways to his right (viewer's left) toward the 2nd student; his mouth is visibly open mid-speech, his gaze is directed straight at her, and both hands are raised before his chest with fingers spread in an animated gesture. The 2nd student turns her head rightward in profile toward him and raises both hands with open fingers in matching conversational gestures. The leftmost foreground student leans forward and rightward toward the pair, seen from behind/side and partially overlapping the edge of the 2nd student's cheek. An open black laptop sits untouched on a wooden desk surface in the lower-center foreground, and a black smartphone lies flat and untouched on the wooden side surface beside the central student. Further right along the wall row, the 4th and 5th students lean forward and inward looking down at a shared open silver laptop, with the 4th student's hands near the laptop and another untouched smartphone lying flat nearby. The 6th student leans slightly forward looking down/left toward an open laptop in front of him, and the rightmost student wearing glasses looks directly down at an open laptop or tablet. Two heavily cropped, out-of-focus dark-haired figures occupy the lower-right foreground corner.
+
+Number of Visible Students:
+9 to 10 (7 students are unambiguously countable seated along the main wall row, plus 2 heavily cropped, out-of-focus figures visible in the lower-right foreground where dark hair and edge cropping create minor uncertainty about a potential overlapping figure)
+
+Primary Student's Posture:
+The central student wearing glasses sits upright with his torso angled forward, head turned laterally toward his right-hand neighbor, and both forearms raised in front of his upper body with open gesturing hands. The adjacent student sits upright with her head turned sideways toward him and both arms raised in active mid-conversation hand gestures, while the leftmost peer leans forward toward them.
+
+Head Orientation:
+Central student (3rd from left): head turned approximately 60 to 80 degrees to his right (viewer's left) toward the adjacent peer, clearly distinct from his forward-facing torso. Second student from left: head turned rightward in profile facing the central student. Leftmost student: head angled forward-right toward the conversing peers (back/left side visible). Fourth and fifth students: heads tilted downward and slightly inward toward their shared laptop screen. Sixth student: head angled downward and slightly right (viewer's left) toward a laptop. Rightmost student (7th from left): head pitched straight downward at a device in front of him. Lower-right cropped figures: one seen from behind facing into the room, the other angled downward.
+
+Body Orientation:
+The central student (3rd from left) sits with his torso and legs oriented forward and slightly toward the viewer's right, facing away from the projected wall toward the open desk space. The adjacent student (2nd from left) sits with her torso angled mostly forward and slightly right toward the open foreground laptop. The leftmost foreground student leans her torso forward and rightward toward those two peers. The four students positioned further right along the wall row sit with their torsos facing forward away from the projected wall toward their wooden desk surfaces, with the 4th and 5th angled slightly inward toward a shared laptop.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Direct visual evidence of Side_Talking includes: (1) the central student's sharp lateral head turn toward an adjacent seated peer while his torso remains forward-facing; (2) his visibly open mouth indicating active speech and direct eye contact with the peer; (3) bilateral raised, open-fingered hand gestures by both the central student and the adjacent student; (4) the leftmost student leaning inward toward the conversing pair; and (5) nearby laptops and desk-resting smartphones left untouched by the talking group.
+
+Classroom Environment:
+Indoor seminar or workshop classroom with white walls displaying large, bright projections of a block-based programming interface across two adjacent walls behind the main student row. Students along the wall are seated on individual bent-wood desk-chair units or small side tables holding open laptops and unused smartphones lying flat on the wooden surfaces, while partially visible foreground participants sit at the lower right facing inward.
+
+Camera Perspective and Angle:
+Eye-level to slightly low-angle medium shot captured from the front-left of the row, looking diagonally rightward across the seated students. Shallow depth of field keeps the central conversing students and mid-row students in sharp focus while softly blurring the closest foreground edges (leftmost student's back/shoulder and bottom-right cropped figures).
+
+Lighting Conditions:
+Bright indoor diffuse lighting supplemented by strong illumination from the large wall projections behind the main row. The projection surfaces appear very bright/washed-out near the upper walls, while the students' faces and gesturing hands are clearly and evenly lit.
+
+Image-Specific Characteristics:
+High-clarity DSLR-style framing with shallow depth of field causing soft foreground blur on the leftmost figure and bottom-right cropped heads, alongside high contrast between the bright, slightly overexposed wall projections and evenly exposed foreground subjects.
+
+Ambiguities or Limitations:
+The leftmost foreground student is viewed from behind and the left side, hiding her facial expression and partially occluding the lower-left side of the adjacent peer's face from the camera angle (though the peer's gaze direction and bilateral hand gestures remain clearly visible). Two dark-haired figures in the lower-right foreground are heavily cropped and out of focus, making the exact total student count slightly uncertain at the frame edge. Additionally, while the foreground triad is clearly talking sideways to one another, four students further right along the wall row are quietly looking down at laptops/tablets, and the dual-wall projection layout indicates a collaborative seminar/workshop room rather than a strictly unidirectional lecture hall. Two smartphones lie flat on wooden desk surfaces without being held or operated.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent with Side_Talking. Clear, direct visual evidence in the sharp foreground/midground focal group shows active lateral peer-to-peer conversation: the central student turns his head sharply sideways toward his neighbor while keeping his torso angled forward, maintains direct eye contact, holds his mouth visibly open mid-speech, and gestures with both raised hands, while the adjacent student turns her head toward him and reciprocates with bilateral raised hand gestures and a third peer leans in beside them. Although four students further right along the row look down silently at laptops, the dominant focal behavior in the frame unambiguously demonstrates Side_Talking without conflicting phone use, sleeping, or backward-looking posture.
+
+Manual Review Required: No

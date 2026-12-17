@@ -1,0 +1,46 @@
+{
+  "review_queue_index": 7,
+  "image_id": "side_talking_003",
+  "image_filename": "side_talking_003.jpg",
+  "activity_class": "Side_Talking",
+  "canonical_original_files": {
+    "image_path": "Student_Activity_Corpus/Side_Talking/side_talking_003.jpg",
+    "image_sha256": "ff3672bbef04b489191d750dd858398249313fb9b835c728e0617caa82f4a115",
+    "annotation_file": "labels/Side_Talking/side_talking_003.txt",
+    "annotation_sha256": "3c19a13d4e3a7c044358544ce2a8527c0686dc57bf9027ef02365449626de034"
+  },
+  "package_local_copies": {
+    "image": "side_talking_003.jpg",
+    "annotation": "side_talking_003.txt"
+  },
+  "consolidated_csv_metadata": {
+    "image_width": 2048,
+    "image_height": 1366,
+    "image_format": "JPG",
+    "source_type": "Real photograph (Public web)",
+    "source": "Public CC web (https://durham.autism-uni.org/wp-content/uploads/2020/06/74008-2048x1366.jpg)",
+    "creator": "unknown",
+    "license_code": "unknown",
+    "session_id": "public_batch_01",
+    "number_of_visible_students": "5",
+    "number_of_students_showing_target_activity": "5",
+    "review_status": "needs_manual_review",
+    "class_consistency": "Contradictory / Ambiguous",
+    "camera_perspective": "Eye-level medium group shot relative to the seated students, captured from the front-side edge of the rectangular study table, showing all five participants from approximately lap/waist level upward along with the full tabletop workspace.",
+    "lighting_conditions": "Strong natural daylight coming from the large windows behind the table (producing bright backlighting and soft bloom/glare in the upper center window pane), balanced with even ambient/fill lighting across the students' faces, hands, and study materials.",
+    "manual_review_required": "true",
+    "manual_review_reason_csv": "[REPLACE] Depicts a collaborative small-group study session around a shared table in a library/lounge-like setting with no forward-facing classroom context and mixed dominant activities (three students interacting/laughing across the table while two look downward at books/notebooks), making the Side_Talking label ambiguous."
+  },
+  "original_metadata_csv_baseline": {
+    "review_status": "approved",
+    "number_of_visible_students": "5",
+    "number_of_students_showing_target_activity": "5",
+    "source": "Public CC/educational web & Wikimedia/Openverse",
+    "session_id": "public_batch_01"
+  },
+  "original_manual_review_reason": "Depicts a collaborative small-group study session around a shared table in a library/lounge-like setting with no forward-facing classroom context and mixed dominant activities (three students interacting/laughing across the table while two look downward at books/notebooks), making the Side_Talking label ambiguous.",
+  "tracker_status": {
+    "original_review_status": "needs_manual_review",
+    "final_decision": ""
+  }
+}

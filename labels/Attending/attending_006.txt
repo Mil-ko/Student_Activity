@@ -1,0 +1,41 @@
+Image Filename: attending_006.jpg
+Assigned Class: Attending
+
+Detailed Visual Description:
+A classroom lecture scene showing approximately 42 to 44 seated students arranged across a short front-left desk and multiple full-width parallel rows of wooden desks facing the off-frame front-left of the room. In the front-left two-person desk and the four-student foreground main row, students sit upright with torsos and heads oriented toward the front-left; most rest their left hands on open spiral notebooks or the desk surface while holding pens in their right hands poised on or writing in open notebooks, gazing steadily forward-left. In the second, third, and fourth main rows behind them, students similarly maintain upright seated posture facing forward-left, with numerous students holding pens over open notebooks or resting hands on textbooks and desks. One student in the rear-right area rests a chin on one hand while facing forward-left near an open silver laptop on the desk, and rear-row students seated along the back wall also face forward-left. Several smartphones lie flat and untouched on desk surfaces (front-left desk, foreground row leftmost seat, second row rightmost seat, and third row mid-right seat), with no visible phone interaction, peer-to-peer conversation, backward head turns, or head-on-desk sleeping postures.
+
+Number of Visible Students:
+Approximately 42 to 44 visible students (exact count uncertain because one student at the far-right edge is partially cropped out of frame and 2-3 students in the rear-center/rear-right rows are partially occluded by midground peers)
+
+Primary Student's Posture:
+Upright seated posture across all visible rows (exemplified clearly by the unobstructed foreground and midground students): backs upright in chairs, forearms resting on the wooden desks, right hands mostly holding pens over open spiral notebooks and left hands resting on notebook pages or desk surfaces, with a few students clasping hands on the desk or resting a hand beneath the chin in an attentive listening stance.
+
+Head Orientation:
+Heads across foreground, midground, and rear rows are consistently oriented forward-left toward the off-frame front of the classroom, matching torso alignment. Most students hold their heads level with forward-directed gaze, while a few tilt their heads slightly downward toward open notebooks while writing; none turn sideways toward peers or backward toward the rear wall.
+
+Body Orientation:
+Across all visible rows, students' torsos and shoulders face squarely forward-left, perpendicular to the long wooden desk rows and aligned toward the off-frame front of the classroom without noticeable twisting toward neighbors or the rear.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+1) Uniform upright seated posture across ~42-44 students facing forward-left; 2) Active note-taking cues in foreground and midground rows, with right hands holding pens on open spiral notebooks and left hands steadying pages; 3) Steady forward-left gaze directed toward the off-frame front instructional area (or slightly down at active notebooks); 4) Visible smartphones on four desks remain flat and completely untouched while those students hold pens or face forward; 5) Absence of turned heads, peer conversation, or sleeping postures.
+
+Classroom Environment:
+Indoor lecture classroom furnished with multiple parallel rows of long wooden desks and chairs facing front-left, three tall windows with horizontal blinds along the left wall, rectangular wall panels along the upper walls, and a circular wall clock high on the upper-right rear wall.
+
+Camera Perspective and Angle:
+Elevated high-angle three-quarter perspective positioned toward the students' front-left (from the front-right side of the classroom), looking diagonally across and back toward the side windows and rear wall, capturing most students from a front-left three-quarter view.
+
+Lighting Conditions:
+Bright natural daylight entering from the three blinded windows on the left wall casts warm sunlight and horizontal blind shadow patterns across the left floor, desk surfaces, and upper-right rear wall, combined with even ambient indoor lighting.
+
+Image-Specific Characteristics:
+Sharp, wide-depth-of-field color photograph showing foreground, midground, and rear rows in clear focus, with highly uniform forward-left alignment across the class, minor right-edge frame cropping of one student in the fourth main row, and slight overlapping occlusion of 2-3 students in the rear-center/rear-right cluster.
+
+Ambiguities or Limitations:
+The front focal point of the classroom (instructor, whiteboard, or projection screen) lies off-frame to the front-left, so attentiveness toward instruction is evidenced by uniform forward gaze and note-taking rather than a visible presenter. Exact headcount is slightly imprecise due to one student being partially cropped at the far-right edge (fourth main row) and 2-3 students in the rear-center/rear-right cluster being partially occluded behind midground peers. Several smartphones rest flat on desks and one silver laptop sits open in a rear-right row, though no student is visibly holding, tapping, or focusing on a phone.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent. Strong, direct visual evidence across the unoccluded foreground and midground rows (as well as the visible rear rows) supports Attending: students sit upright at desks with torsos and heads oriented forward-left toward the front of the room, many hold pens poised over or writing in open spiral notebooks, and there are no visible indicators of Looking_Back, Side_Talking, Sleeping, or Using_Mobile_Phone (visible phones lie flat and untouched on desks). Off-frame placement of the instructor/board and minor rear/edge occlusion do not create ambiguity in the dominant classroom behavior.
+
+Manual Review Required: No

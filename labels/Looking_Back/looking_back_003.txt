@@ -1,0 +1,41 @@
+Image Filename: looking_back_003.jpg
+Assigned Class: Looking_Back
+
+Detailed Visual Description:
+Elevated view of a tiered wooden university lecture hall where 23 students across seven ascending seating rows sit facing forward writing in notebooks or typing on open laptops. In the second row center-left, one male student wearing an olive-green hoodie breaks from the uniform forward alignment by twisting his shoulders and turning his head ~160 degrees backward over his left shoulder toward a classmate seated two rows behind him, resting his left arm along the wooden row ledge behind his seat while his open silver laptop and spiral notebook sit untouched in front of him.
+
+Number of Visible Students:
+24 visible students clearly countable across the seven tiered rows; 1 student visibly exhibits Looking_Back.
+
+Primary Student's Posture:
+Target second-row student twists his upper torso backward to his left with his left arm extended onto the rear desk ledge, turning away from his open laptop and spiral notebook.
+
+Head Orientation:
+Target student's head rotates sharply ~160 degrees backward away from the front of the lecture hall, directing his gaze toward the rear tiers behind him.
+
+Body Orientation:
+Target student's lower body remains seated at the second-row desk while his upper torso and shoulders twist significantly backward-left.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Clear contrast between the target student's ~160-degree backward turn and the uniform forward-facing note-taking/laptop posture of all 23 surrounding classmates across the tiered rows.
+
+Classroom Environment:
+Large tiered wooden university lecture hall with stepped center/right aisle, continuous wooden bench desks, tall left-side multi-pane windows, and student backpacks along steps.
+
+Camera Perspective and Angle:
+Elevated front-corner CCTV-like high-angle perspective looking diagonally up and across the tiered lecture hall rows.
+
+Lighting Conditions:
+Warm afternoon natural sunlight streaming through tall left-side windows combined with soft ambient indoor illumination.
+
+Image-Specific Characteristics:
+Synthetic high-angle lecture-hall image (1152x864) with crisp visibility across all 7 rows and zero anatomical or furniture anomalies.
+
+Ambiguities or Limitations:
+None observed; target behavior and all 24 student positions are clearly discernible.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent: Strong visual contrast of one student turning ~160 degrees backward against 23 uniformly forward-attending tiered classmates.
+
+Manual Review Required: No

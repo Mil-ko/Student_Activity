@@ -1,0 +1,41 @@
+Image Filename: side_talking_003.jpg
+Assigned Class: Side_Talking
+
+Detailed Visual Description:
+Inside a university lecture classroom where a standing instructor in a suit and tie presents beside a projected slide on the front whiteboard, seven students sit at blue-topped classroom desks. On the left side of the room in the second row, two female students break from forward attention toward the instructor: the left student (orange sweater) leans sideways toward her seatmate in a white floral top, who turns toward her in close face-to-face side conversation, while the remaining five students orient forward toward the front of the room or their desk notes.
+
+Number of Visible Students:
+7 clearly visible students across the foreground and midground classroom rows (plus 1 standing lecturer); 2 students visibly exhibit Side_Talking.
+
+Primary Student's Posture:
+The two left-row students lean slightly inward toward one another across adjacent seats; remaining students sit facing forward at their desks.
+
+Head Orientation:
+The two left-row students turn their heads laterally toward each other in close profile/three-quarter view away from the standing presenter and projection screen.
+
+Body Orientation:
+Lower bodies remain seated in the forward-facing left classroom row while upper torsos angle subtly toward one another during conversation.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Clear lateral face-to-face proximity and mutual head turn between two adjacent seated classmates during an active classroom lecture with a visible professor and projection slide.
+
+Classroom Environment:
+University lecture classroom with rows of blue desks, front whiteboard and illuminated slide projection, blinds along the left windows, and overhead fluorescent lighting.
+
+Camera Perspective and Angle:
+Rear-diagonal eye-level perspective from behind the foreground row looking forward-right toward the standing instructor and screen.
+
+Lighting Conditions:
+Warm directional natural daylight filtering through left window blinds mixed with overhead indoor fluorescent lighting (slight backlight bloom near left window).
+
+Image-Specific Characteristics:
+Real candid Openverse/Flickr classroom photograph (1024x768, CC BY) capturing genuine peer side-talking during a lecture.
+
+Ambiguities or Limitations:
+Foreground students sit facing away from the camera, while the active Side_Talking pair is positioned cleanly in the mid-left row.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent: Genuine lecture-room Side_Talking between adjacent seated classmates while instructor lectures at front.
+
+Manual Review Required: No

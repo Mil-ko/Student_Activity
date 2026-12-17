@@ -1,0 +1,41 @@
+Image Filename: looking_back_010.jpg
+Assigned Class: Looking_Back
+
+Detailed Visual Description:
+In the center-foreground (second desk row from the bottom, aisle-side seat of the left-center desk section), the primary target student (wearing a grey hoodie) has turned away from the front lecture. His legs remain under his desk facing forward, where an open spiral notebook and a pen rest idle near his position alongside a closed laptop at the adjacent empty seat to his left. His upper torso is twisted sharply to his right with his right forearm resting along the top of his chair backrest and his left arm reaching across so both hands rest near the top-right corner of the chair back. His head is rotated backward over his right shoulder, facing directly toward the rear of the classroom and looking straight into the camera with his mouth closed. At the front of the room, a standing instructor faces the class near the whiteboard with hands together at waist level while lecturing. Across the remaining rows, other visible students generally face forward or forward-left toward the whiteboard, instructor, or open laptops on their desks. In the same row as the target student, the adjacent student to his right leans forward typing on an open laptop (with an untouched dark smartphone lying flat beside it), the student next to her faces forward/slightly left toward the front, and the student at the far right of that row leans slightly forward-left with one elbow on the desk and his hand propped against his chin/cheek. The left and center seats of the bottom-most rear row are unoccupied, while only the legs of a partially cropped student are visible under the far bottom-right desk beside a notebook, pen, and an untouched smartphone lying on the desk.
+
+Number of Visible Students:
+Approximately 24–26 visible students (24 students with distinguishable heads and upper bodies across the rows plus 1 partially cropped student whose legs are visible at the bottom-right edge; slight uncertainty arises from partial overlap in the front-center and front-right rows and cropping along the right edge; excludes the 1 instructor standing at the front)
+
+Primary Student's Posture:
+Seated at a classroom desk with lower body facing forward under the desk, upper torso twisted sharply to the right, right forearm resting along the top edge of the chair backrest, left arm reaching across so both hands meet near the backrest's top-right edge, and head turned backward over the right shoulder toward the rear of the room.
+
+Head Orientation:
+The primary target student's head is rotated sharply backward (approximately 160 to 180 degrees relative to the front of the room) over his right shoulder, facing almost straight back toward the rear of the classroom and camera. Surrounding students orient their heads forward toward the front board and instructor or angled downward toward open laptops on their desks, except the student at the far right of the target's row whose head is angled toward the front-left/aisle while resting on his hand.
+
+Body Orientation:
+The primary target student's lower body remains seated facing forward under his desk, while his upper torso is twisted roughly 90 to 120 degrees to his right toward the center-right/rear, leaning against his chair backrest. Nearly all other visible students orient their torsos forward toward their desks and the front of the room, with students along the right side angled slightly forward-left toward the whiteboard and instructor.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+The primary target student is centrally framed and completely unobstructed in the foreground; his face and eyes are clearly turned straight backward away from the instructor, whiteboard, and his open spiral notebook and pen on the desk. The seat immediately to his left and the rear chairs behind him are empty, and the neighboring student to his right has her back to him while typing on a laptop, ruling out peer-to-peer Side_Talking or forward Attending.
+
+Classroom Environment:
+Indoor lecture classroom containing rows of long wooden desks with dark front panels and grey chairs, windows along the left wall, a whiteboard with handwritten notes, a blank projection screen, a ceiling-mounted projector, a front podium and wooden table where an adult instructor stands lecturing, and a door in the front-right corner.
+
+Camera Perspective and Angle:
+Elevated rear wide-angle view taken from behind the back row, angled slightly forward across the seating tiers toward the front whiteboard, projection screen, and right-side desks.
+
+Lighting Conditions:
+Bright, even indoor illumination from recessed overhead fluorescent ceiling fixtures combined with daylight entering through the windows on the left wall, producing clean visibility with minimal shadows.
+
+Image-Specific Characteristics:
+Clear, well-focused classroom photograph providing sharp detail of the foreground target student's twisted posture, hand placement, and backward gaze, with moderate depth perspective rendering front-right background occupants smaller and cropping the far bottom-right desk occupant.
+
+Ambiguities or Limitations:
+Minor visual overlap among a few heads in the front-center and front-right rows, along with cropping along the right frame edge (where one seated student's legs are partially visible), introduces slight uncertainty in an exact total student count. The primary student directs his backward gaze toward the camera/rear of the room where the seats directly behind him are empty, rather than toward a visible peer, though this does not create ambiguity regarding the backward-looking behavior itself.
+
+Class-Consistency Assessment:
+Status: Consistent
+Clear, direct visual evidence supports Looking_Back. The prominent foreground-center student has his torso twisted in his seat and his head turned nearly 180 degrees backward away from the instructor, front board, and his own desk materials, gazing directly toward the rear of the classroom/camera. No peer interaction indicates Side_Talking, no phone is held or used, and his posture clearly contrasts with Attending or Sleeping.
+
+Manual Review Required: No

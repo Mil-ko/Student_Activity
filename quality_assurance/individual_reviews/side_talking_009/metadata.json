@@ -1,0 +1,46 @@
+{
+  "review_queue_index": 9,
+  "image_id": "side_talking_009",
+  "image_filename": "side_talking_009.jpg",
+  "activity_class": "Side_Talking",
+  "canonical_original_files": {
+    "image_path": "Student_Activity_Corpus/Side_Talking/side_talking_009.jpg",
+    "image_sha256": "19c2232a971f9b6d5dfc6fd061f7cc5ba7bc894ffbec19f0b19bf695bf4ea9b1",
+    "annotation_file": "labels/Side_Talking/side_talking_009.txt",
+    "annotation_sha256": "d39de705d6168bf55cb1a7510830278bb82298467fed3b21bac2f598cb601abd"
+  },
+  "package_local_copies": {
+    "image": "side_talking_009.jpg",
+    "annotation": "side_talking_009.txt"
+  },
+  "consolidated_csv_metadata": {
+    "image_width": 4032,
+    "image_height": 1960,
+    "image_format": "JPG",
+    "source_type": "Real photograph (Public web)",
+    "source": "Public CC web (https://www.cristinacabal.com/imagenes/agony1.jpg)",
+    "creator": "unknown",
+    "license_code": "unknown",
+    "session_id": "public_batch_02",
+    "number_of_visible_students": "7",
+    "number_of_students_showing_target_activity": "needs_manual_review",
+    "review_status": "needs_manual_review",
+    "class_consistency": "Contradictory / Ambiguous",
+    "camera_perspective": "Eye-level, end-of-table horizontal perspective looking lengthwise between two opposing rows of seated participants, capturing left-row participants in right-facing profile and right-row participants in left-facing profile.",
+    "lighting_conditions": "Bright indoor overhead artificial fluorescent lighting (reflected in the dark background windows), providing clear, even illumination across faces, hands, and desk materials; dark exterior outside the windows.",
+    "manual_review_required": "true",
+    "manual_review_reason_csv": "[HUMAN CONFIRMATION] Class ambiguity and scene/target mismatch: participants are seated in opposing face-to-face rows with aligned heads and torsos participating in what appears to be a structured speaking/vocabulary activity (desk tents and upright 'Vocabulary' notebook) rather than turning sideways to talk to an adjacent peer; additionally, adult-aged participants may include instructors/facilitators and foreground participants are cropped with no single primary student."
+  },
+  "original_metadata_csv_baseline": {
+    "review_status": "approved",
+    "number_of_visible_students": "7",
+    "number_of_students_showing_target_activity": "needs_manual_review",
+    "source": "Public CC web (https://www.cristinacabal.com/imagenes/agony1.jpg)",
+    "session_id": "public_batch_02"
+  },
+  "original_manual_review_reason": "Class ambiguity and scene/target mismatch: participants are seated in opposing face-to-face rows with aligned heads and torsos participating in what appears to be a structured speaking/vocabulary activity (desk tents and upright 'Vocabulary' notebook) rather than turning sideways to talk to an adjacent peer; additionally, adult-aged participants may include instructors/facilitators and foreground participants are cropped with no single primary student.",
+  "tracker_status": {
+    "original_review_status": "needs_manual_review",
+    "final_decision": ""
+  }
+}

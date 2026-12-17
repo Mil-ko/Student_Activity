@@ -1,0 +1,41 @@
+Image Filename: looking_back_001.jpg
+Assigned Class: Looking_Back
+
+Detailed Visual Description:
+In a classroom with rows of tablet-arm desk-chairs facing a front-left projection screen and whiteboard, the prominent foreground student left of center (wearing an olive-green jacket) is seated facing forward-left with an open notebook on his desk and a blue pen held paused in his right hand over the page. While his legs and pen-holding hand remain oriented toward his forward-facing desk, he twists his upper torso sideways/backward and turns his head sharply back over his left shoulder to gaze directly at the student seated in the row behind him, with lips slightly parted in an attentive or conversational expression. In the row directly behind him, that peer (wearing a dark navy sweater and glasses) sits facing toward him and the front-left, leaning slightly forward with his right hand resting against his chin/mouth while a spiral notebook and pen lie unused on his desk. Across the rest of the room, visible students are oriented forward-left toward the front screen and podium, engaged in note-taking with pens in spiral notebooks (such as students in the center-right foreground and middle row), typing on or viewing open laptops (including students in the bottom-right foreground, front-left row, and middle-right rows), or sitting looking forward toward the front of the room.
+
+Number of Visible Students:
+Approximately 24–27 (exact count uncertain because several students along the far wall, behind the middle row, and in the back-right corner are partially occluded behind foreground heads and shoulders)
+
+Primary Student's Posture:
+Seated upright in a forward-left-facing tablet-arm desk-chair with legs positioned under the front desk; upper torso twisted backward/sideways toward the camera side, left arm lowered near his lap/side, and right arm extended forward across the desk holding a blue pen resting over an open notebook.
+
+Head Orientation:
+Primary student's head is rotated roughly 135 to 180 degrees backward over his left shoulder relative to the forward-left classroom direction, facing toward the right side of the frame (rear of the room) with his face and eye line directed horizontally at the student behind him. Surrounding students have heads oriented forward-left toward the front board/screen or tilted downward toward their notebooks and laptop screens.
+
+Body Orientation:
+Primary student's lower body and hips remain seated facing forward-left under his tablet-arm desk toward the front whiteboard/screen, while his upper torso and shoulders are twisted roughly 90 to 135 degrees away from his desk toward the camera side/rear. All other visible students maintain forward-left torso orientations aligned with their forward-facing desks.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+1. Clear postural divergence between the primary student's forward-left-facing legs/desk/notebook/pen-holding hand and his strongly rotated torso and backward-turned head. 2. Direct alignment of the primary student's gaze backward over his left shoulder toward the face of the student seated in the next row behind him. 3. Suspended writing action (pen held motionless over the notebook while looking away from both desk and front screen). 4. Responsive posture of the peer directly behind him, whose notebook and pen sit untouched while he rests his hand at his chin facing toward the turned-around student. 5. Consistent forward-left orientation of the projection screen, whiteboard, and remaining classroom peers confirming the rear-directed orientation of the gaze.
+
+Classroom Environment:
+University-style classroom equipped with rows of wooden tablet-arm desk-chairs facing a front-left wall with a mounted projection screen, whiteboard, and instructor podium/desk with a monitor, bounded by a plain light-colored block wall along the far side.
+
+Camera Perspective and Angle:
+Eye-level to slightly elevated diagonal side perspective from the left-rear side of the seating area, looking across the rows toward the front-left projection screen/whiteboard and the far wall.
+
+Lighting Conditions:
+Even, moderately bright indoor overhead fluorescent ceiling lighting from recessed rectangular fixtures, creating diffuse illumination and soft shadows without harsh glare.
+
+Image-Specific Characteristics:
+Sharp focus and crisp detail across the foreground and midground rows where the primary student and adjacent peers appear, with mild perspective compression, smaller scale, and partial overlapping/occlusion in the far-wall and back-right seating areas; students at the far-left and bottom-right edges are partially cropped by the frame boundaries.
+
+Ambiguities or Limitations:
+As a still frame, it is not possible to determine whether the primary student and the peer behind him are actively speaking or silently looking at each other. Behind eyeglasses, whether the rear student's gaze is locked strictly onto the primary student or angled slightly past him toward the front is less definitive than the primary student's own gaze. Additionally, several students in the far-wall and back-right rows are partially occluded behind foreground heads and shoulders, preventing an exact full-room count, though the primary target behavior is completely unobstructed.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent: Direct, high-clarity visual evidence supports Looking_Back. The prominent foreground left-center student's chair, legs, notebook, and pen-holding right hand remain oriented toward the front-left of the classroom, while his upper torso twists and his head rotates sharply backward over his left shoulder to direct his gaze straight at the student seated in the row behind him. The unambiguous front-of-room reference (projection screen, whiteboard, and uniform forward seating of surrounding peers) and the front-to-back row relationship clearly establish Looking_Back rather than lateral Side_Talking or forward Attending.
+
+Manual Review Required: No

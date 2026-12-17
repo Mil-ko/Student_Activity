@@ -1,0 +1,41 @@
+Image Filename: attending_002.png
+Assigned Class: Attending
+
+Detailed Visual Description:
+Six seated students across two rows are oriented attentively toward a partially visible, out-of-focus standing speaker gesturing with an open raised hand in the right foreground. In the front row, the front-left student sits upright with his right forearm on the desk, holding a blue pen in his right hand poised over an open notebook while his head is turned right and tilted slightly upward toward the speaker. Beside him, the front-center student sits upright with both forearms resting on the desk behind an open lined notebook, holding a dark pen in her left hand poised over the page while looking upward and rightward toward the speaker with a slight attentive smile; her right arm rests tucked along the desk beneath her left forearm. In the second row behind them, all four students sit behind open laptops and direct their gazes rightward/forward toward the speaker: the far-left student faces right behind a laptop edge; the center-left student (wearing glasses) rests his left elbow on the desk with his left hand propped under his chin while looking rightward; the center-right student leans slightly forward beside an open silver laptop looking toward the speaker; and the far-right student faces forward-right behind the speaker's gesturing hand and a dark laptop edge. No mobile phones are visible, and no students are conversing with peers, looking backward, or resting their heads on desks.
+
+Number of Visible Students:
+6 (6 seated students clearly countable; 1 standing speaker/instructor also partially visible at the right foreground)
+
+Primary Student's Posture:
+The two prominent front-row students sit upright at their shared desk with forearms resting on the desktop and hands holding pens poised over open notebooks while leaning slightly into an attentive listening stance. Behind them, the four second-row students sit upright at desks behind open laptops, including one leaning his chin on a raised hand.
+
+Head Orientation:
+All six students have their heads turned forward-right or slightly upward toward the standing speaker in the right foreground, showing clear divergence from their mostly forward-facing torsos where applicable (most noticeably in the front-left and far-left students, whose heads are angled substantially toward the right while their torsos remain angled closer to forward). The center-left second-row student's head is slightly tilted upward/rightward as his chin rests on his left hand.
+
+Body Orientation:
+The two front-row students sit upright with torsos facing mostly forward toward the front desk edge and angled slightly rightward. All four second-row students sit upright behind their desks with torsos facing forward toward the front of the room (the center-right second-row student leans slightly forward over her desk). The partially visible standing speaker at the right edge is oriented toward the left/students, seen from a back/side three-quarter perspective.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+1) Synchronized eye gaze and head angles across all 6 seated students aimed directly at the gesturing speaker in the right foreground; 2) Front-left student holding a blue pen in his right hand over an open notebook; 3) Front-center student holding a dark pen in her left hand poised over an open notebook; 4) Center-left second-row student resting his chin on his left hand with eyes fixed on the speaker; 5) Upright, alert posture throughout both rows with four open laptops on second-row desks; 6) Active open-hand speaking gesture by the standing foreground person facing the students; 7) Complete absence of mobile phones, sleeping postures, backward glances, or peer-to-peer conversation.
+
+Classroom Environment:
+A classroom or seminar setting with light-colored desks arranged in at least two rows facing forward-right. The front desk holds two open paper notebooks and pens; the second-row desks hold four open laptops. Large windows run along the left wall, and a light wall behind the students displays a dark-framed rectangular board/panel on the upper right.
+
+Camera Perspective and Angle:
+Eye-level medium-close view positioned at the front-right side of the seating area just behind/beside the standing speaker, angled diagonally across the front and second rows of desks toward the windows on the left wall.
+
+Lighting Conditions:
+Bright, diffused natural daylight entering from the tall windows along the left wall illuminates the left sides of the students' faces and desks evenly, supplemented by soft ambient indoor lighting that leaves facial expressions and eye gazes clearly visible without harsh shadows.
+
+Image-Specific Characteristics:
+Widescreen 16:9 composition with shallow depth of field: the two front-row students, their notebooks, and their pens are in sharp focus; the four second-row students and background wall/windows are moderately blurred; and the foreground speaker on the right edge is strongly blurred. Clean, uncluttered desk surfaces and polished editorial-style framing.
+
+Ambiguities or Limitations:
+The lower desks, torsos, and hands of the four second-row students are partially occluded behind the front-row students and open laptop screens, and the standing speaker at the far right foreground is heavily out of focus and seen only partially from behind (no board content or screen being viewed by the speaker is visible). However, the posture, head orientation, gaze direction, and foreground pen-and-notebook activity of all six seated students are clearly visible without ambiguity.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent: All six visible seated students exhibit direct, unobstructed visual indicators of attending behavior—upright seated posture, open eyes, synchronized head and gaze orientation directed toward the gesturing speaker in the right foreground, and active note-taking readiness (both foreground students holding pens poised over open notebooks). There are no signs of sleeping, turning backward, peer-to-peer side talking, or mobile phone use.
+
+Manual Review Required: No

@@ -1,0 +1,41 @@
+Image Filename: using_mobile_phone_007.jpg
+Assigned Class: Using_Mobile_Phone
+
+Detailed Visual Description:
+Two students are visible in a medium close-up at a wooden study desk. In the foreground left, the primary student sits upright on a wooden chair with elbows close to her torso and forearms raised above the desk, holding a light-blue smartphone upright in both hands. Her torso is angled three-quarters toward the viewer's right, while her head is pitched distinctly downward and turned slightly further right so her gaze focuses directly on the phone screen; her mouth is closed in a calm, slight smile. Her left hand cradles the left and bottom edges of the phone, while her right hand grips the right side with fingers behind the case and thumb near the front screen edge, indicating active holding or interaction. The rear of the phone faces the camera, showing a vertical dual-camera cutout in the upper-left corner. Standing behind and to the right of the seated student is a second student whose torso faces nearly straight forward toward the desk/camera, with upper arms hanging naturally down at his sides (hands hidden below the desk level). His head is tilted downward and angled slightly toward the viewer's left so he also looks down at the smartphone screen held by the seated student, sharing visual focus without visible speaking. Directly on the wooden desk sit an unused composition notebook, a pen pouch, and a stack of books and papers.
+
+Number of Visible Students:
+2
+
+Primary Student's Posture:
+Seated upright on a wooden chair at the desk, leaning very slightly forward with elbows close to the sides and both forearms raised above the tabletop to hold a smartphone in front of chest/upper-torso level.
+
+Head Orientation:
+The primary seated student's head is tilted distinctly downward (chin lowered) and rotated slightly toward the viewer's right, aligning directly with the smartphone screen. Distinct from his forward-facing torso, the standing student's head is pitched downward and turned slightly toward his right (viewer's left) to look down onto the seated student's phone.
+
+Body Orientation:
+The primary seated student's torso and shoulders are angled roughly 30 to 45 degrees toward the viewer's right (three-quarter view relative to the camera and desk). The standing student's torso and shoulders face nearly straight forward toward the camera and front of the desk, turned only slightly toward the viewer's left.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+A light-blue smartphone with a visible rear vertical dual-camera cutout is held upright in both hands by the seated student above the desk; her right thumb and left thumb/fingers actively grip and position the device; both the seated student and the adjacent standing student direct their downward eye gaze directly onto the smartphone screen while notebooks and books on the desk remain untouched.
+
+Classroom Environment:
+An indoor desk/study setting featuring a light wooden table/desk holding a composition notebook in front of the seated student, a zippered pen pouch with pens, and a stack of books and papers on the right, with a dark wooden chair behind the seated student. Behind them are a white-painted brick wall, a rectangular window with a window-mounted air-conditioning unit below it, white curtains to the left of the window, and a white slatted folding chair leaning against the left wall. Wider classroom fixtures (such as a board or additional desk rows) are not visible in the tight frame.
+
+Camera Perspective and Angle:
+Medium close-up from across the front of the desk at roughly the seated student's eye level, angled slightly upward toward the standing student's upper body, with shallow depth of field blurring the background.
+
+Lighting Conditions:
+Soft, diffused natural daylight entering primarily from the large backlit window behind the students, paired with gentle frontal illumination that evenly lights both faces, hands, and the rear of the smartphone without harsh shadows.
+
+Image-Specific Characteristics:
+Sharp, high-resolution color photograph with crisp focus on the seated student's face, hands, and smartphone; shallow depth of field softly blurs the background wall and window; tight framing crops below the desk surface; subtle backlighting from the rear window.
+
+Ambiguities or Limitations:
+The smartphone screen faces away from the camera, so exact on-screen content cannot be observed. The standing student's forearms and hands are out of frame behind the seated student and below the desk edge. Tight medium framing excludes wider room context, so it cannot be verified from pixels alone whether the indoor space is a formal school classroom or a tutoring/home study room.
+
+Class-Consistency Assessment:
+Status: Consistent
+Direct, unambiguous visual evidence supports Using_Mobile_Phone: the seated primary student holds a smartphone in both hands above the desk and gazes steadily down at its screen, while the standing student also directs his gaze downward at the same device. Study notebooks and books on the desk remain unused, and neither student shows cues of sleeping, looking back, attending to instruction, or speaking sideways to a peer.
+
+Manual Review Required: No

@@ -1,0 +1,41 @@
+Image Filename: side_talking_009.jpg
+Assigned Class: Side_Talking
+
+Detailed Visual Description:
+Front-facing view of a window-lit college classroom where ~20 background students sit at long rows of tables facing forward taking notes or working on laptops. In the prominent right foreground, two adjacent students turn sideways toward each other in active conversation: the left student (beige knit cardigan and glasses) leans slightly right with her mouth open mid-speech and gestures lightly with a pen held in her right hand over a closed spiral notebook, while the adjacent student (denim jacket) pauses writing in his open notebook and turns his head sharply sideways to listen and look directly at her.
+
+Number of Visible Students:
+Approximately 21 to 23 visible students across the classroom rows (several back-right peers partially occluded); 2 students visibly exhibit Side_Talking.
+
+Primary Student's Posture:
+Both front-right students remain seated upright at their shared desk row while turning away from independent note-taking toward one another.
+
+Head Orientation:
+Cardigan-wearing student turns her head ~65 degrees sideways toward her neighbor while speaking; denim-jacket student turns his head ~75 degrees sideways toward her with direct gaze.
+
+Body Orientation:
+Torsos stay predominantly forward-facing along the shared front desk row while heads rotate laterally toward each other.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Open mouth mid-speech, raised pen conversational hand gesture, mutual lateral head orientation, and direct eye contact between adjacent front-row seatmates contrasting with attending classmates behind.
+
+Classroom Environment:
+Bright indoor college classroom with long grey tables, blue chairs, tall windows along the left wall, wall clock, bulletin board, and coat hooks.
+
+Camera Perspective and Angle:
+Front-of-room eye-level medium-wide shot framing the foreground-right pair cleanly against receding rows of seated classmates.
+
+Lighting Conditions:
+Even overhead rectangular fluorescent lights combined with bright natural daylight through the left-side windows.
+
+Image-Specific Characteristics:
+Synthetic Gemini classroom photograph (1152x864) with natural hand anatomy, crisp facial expressions, and realistic lighting.
+
+Ambiguities or Limitations:
+Minor partial occlusion in rear-right seats prevents exact whole-room integer count.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent: Clear active spoken Side_Talking cues (open mouth, pen gesture, mutual gaze) between adjacent front-row students.
+
+Manual Review Required: No

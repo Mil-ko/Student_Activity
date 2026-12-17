@@ -1,0 +1,51 @@
+filename,current_class,behavior_clarity,visibility,occlusion_level,lighting_quality,perspective_quality,decision,reason
+attending_001.jpg,Attending,High,Clear,Low,Good (evening fluorescent),Good (front-side row),approved,Students oriented toward lecturer and projector taking notes; realistic classroom lighting.
+attending_002.png,Attending,High,Clear,Low,Good (bright daylight),Good (close-medium front),approved,Students attentively facing instructor holding pens and notebooks.
+attending_003.jpeg,Attending,High,Clear,Moderate,Good (overcast daylight),Good (elevated back-right),approved,Whole class oriented toward lecturer at whiteboard writing notes.
+attending_004.jpg,Attending,High,Clear,Moderate,Good (fluorescent + daylight),Good (side-front angle),approved,Students clearly listening and taking notes facing whiteboard.
+attending_005.jpeg,Attending,High,Clear,Moderate,Good (overcast daylight),Good (back-left CCTV),approved,Students seated in rows facing whiteboard and lecturer; strong CCTV perspective.
+attending_006.jpg,Attending,High,Clear,Moderate,Good (warm sunlit blinds),Good (elevated front-right),approved,Diverse students facing front writing notes under warm sunlight.
+attending_007.jpg,Attending,High,Clear,Moderate,Good (dim evening room),Good (back-right angle),approved,Students facing illuminated projector screen taking notes; low-light variation.
+attending_008.jpg,Attending,High,Clear,Moderate,Good (bright lecture hall),Good (elevated rear-diagonal),approved,Replacement: wide rear-diagonal lecture hall showing students oriented toward front screens and podium.
+attending_009.jpg,Attending,High,Clear,Low,Good (bright daylight),Good (close side row),approved,Replacement: side-angle view of four college students actively writing notes at desk.
+attending_010.jpg,Attending,High,Clear,Low,Good (indoor fluorescent),Good (front-side seminar),approved,Replacement: small seminar group listening attentively to instructor writing on whiteboard.
+looking_back_001.jpg,Looking_Back,High,Clear,Moderate,Good (warm fluorescent),Good (side-front lecture),approved,Front-row student clearly turns head and torso backward toward rear classmate.
+looking_back_002.jpg,Looking_Back,High,Clear,Low,Good (warm afternoon sun),Good (close-medium front),approved,Seated student clearly turns head sharply backward away from front.
+looking_back_003.jpg,Looking_Back,High,Clear,Moderate,Good (indoor classroom),Good (mid-row front-side),approved,Student in white shirt turns head backward away from teacher and chalkboard.
+looking_back_004.jpg,Looking_Back,High,Clear,Low,Good (bright daylight),Good (medium front-side),approved,Replacement: foreground student in maroon sweater turned 180 degrees gripping seatback looking backward.
+looking_back_005.jpg,Looking_Back,High,Clear,Low,Good (cool LED lighting),Good (side-aisle medium),approved,Replacement: student in dark knit sweater twisted in chair looking directly backward away from board.
+looking_back_006.jpg,Looking_Back,High,Clear,Moderate,Good (warm afternoon sun),Good (elevated rear-right),approved,Replacement: student in green plaid shirt turned completely backward away from lecturer and board.
+looking_back_007.jpg,Looking_Back,High,Clear,Moderate,Good (dim evening projector),Good (front-left medium),approved,Replacement: foreground student turned sharply backward away from glowing projection screen.
+looking_back_008.jpg,Looking_Back,High,Clear,Moderate,Good (overcast daylight),Good (front podium perspective),approved,Replacement: first-row student in grey hoodie turned backward over seatback toward rear of hall.
+looking_back_009.jpg,Looking_Back,High,Clear,Low,Good (fluorescent classroom),Good (medium close-up front-right),approved,Replacement: student in olive hoodie twisting upper body over chair backrest looking sharply back.
+looking_back_010.jpg,Looking_Back,High,Clear,Moderate,Good (bright fluorescent),Good (elevated rear-corner CCTV),approved,Replacement: middle-row student in grey hoodie turned completely backward toward camera/rear.
+side_talking_001.jpg,Side_Talking,High,Clear,Moderate,Good (bright lecture window),Good (elevated front-side hall),approved,Curated upgrade: front-left student cups hand whispering closely to smiling peer in lecture hall while peers attend.
+side_talking_002.jpg,Side_Talking,High,Clear,Low,Good (indoor fluorescent),Good (medium front),approved,Two students at shared desk clearly turned sideways conversing with hand gesture.
+side_talking_003.jpg,Side_Talking,High,Clear,Low,Good (bright daylight),Good (table level),approved,College students conversing face-to-face across study table with animated expressions.
+side_talking_004.png,Side_Talking,High,Clear,Moderate,Good (indoor + projector),Good (side-front row),approved,Three foreground students turned sideways gesturing and speaking during class.
+side_talking_005.jpg,Side_Talking,High,Clear,Moderate,Good (natural classroom daylight),Good (elevated classroom camera),approved,Curated upgrade: real classroom camera frame showing two front-row students turned sideways conversing face-to-face.
+side_talking_006.jpg,Side_Talking,High,Clear,Low,Good (indoor classroom),Good (medium table angle),approved,Replacement: two students leaning toward each other conversing face-to-face in front of chalkboard.
+side_talking_007.jpg,Side_Talking,High,Clear,Low,Good (bright daylight),Good (close-up desk),approved,Replacement: two seated students turned face-to-face talking animatedly with pen gesture.
+side_talking_008.jpg,Side_Talking,High,Clear,Low,Good (classroom fluorescent + daylight),Good (front-center classroom),approved,Curated upgrade: front-center pair clearly conversing with open hand gesture while classmates face forward.
+side_talking_009.jpg,Side_Talking,High,Clear,Moderate,Good (cool evening indoor),Good (side table angle),approved,Replacement: seated classroom learners turned sideways talking with clear conversational hand gestures.
+side_talking_010.jpg,Side_Talking,High,Clear,Moderate,Good (bright lecture hall),Good (elevated auditorium angle),approved,Curated upgrade: elevated lecture hall showing front-row pair leaning side-by-side talking over notebooks.
+using_mobile_phone_001.jpg,Using_Mobile_Phone,High,Clear,Low,Good (bright window),Good (medium front-side),approved,Student clearly holding smartphone in both hands looking at screen at desk.
+using_mobile_phone_002.jpg,Using_Mobile_Phone,High,Clear,Low,Good (indoor daylight),Good (front-side depth),approved,Foreground student clearly looking down at smartphone held in both hands at desk.
+using_mobile_phone_003.jpg,Using_Mobile_Phone,High,Clear,Low,Good (bright daylight),Good (front classroom),approved,Student clearly holding and viewing open flip phone at desk with classmates behind.
+using_mobile_phone_004.jpg,Using_Mobile_Phone,High,Clear,Low,Good (bright classroom),Good (front desk view),approved,Student seated at classroom desk clearly holding smartphone in both hands.
+using_mobile_phone_005.jpg,Using_Mobile_Phone,High,Clear,Low,Good (indoor lighting),Good (close side profile),approved,Student clearly holding and viewing lit smartphone screen in classroom.
+using_mobile_phone_006.jpg,Using_Mobile_Phone,High,Clear,Low,Good (warm indoor library),Good (front desk view),approved,Replacement: student seated at desk clearly holding and looking at smartphone with peer blurred behind.
+using_mobile_phone_007.jpg,Using_Mobile_Phone,High,Clear,Low,Good (bright window),Good (medium front),approved,Replacement: two students at classroom desk clearly holding and looking at smartphone.
+using_mobile_phone_008.jpg,Using_Mobile_Phone,High,Clear,Low,Good (indoor classroom),Good (elevated side angle),approved,Replacement: seated students visibly holding and interacting with smartphones at desks.
+using_mobile_phone_009.jpg,Using_Mobile_Phone,High,Clear,Low,Good (warm lecture hall),Good (front-side tiered row),approved,Replacement: three foreground lecture-hall students clearly holding mobile phones to ears.
+using_mobile_phone_010.jpg,Using_Mobile_Phone,High,Clear,Low,Good (overcast daylight),Good (over-shoulder classroom),approved,Replacement: seated student holding smartphone with both thumbs texting while lecturer stands at board.
+sleeping_001.jpg,Sleeping,High,Clear,Low,Good (overcast daylight),Good (medium front-left),approved,Student in hoodie asleep with head resting sideways on folded arms beside note-taking peers.
+sleeping_002.jpg,Sleeping,High,Clear,Moderate,Good (warm sunlight),Good (elevated lecture hall),approved,Student slumped forward asleep on arms; clearly visible at lecture-hall distance.
+sleeping_003.jpg,Sleeping,High,Clear,Low,Good (dim evening room),Good (medium side-front),approved,Student leaning head on propped hand with eyes shut asleep beside open notebook.
+sleeping_004.jpg,Sleeping,High,Clear,Low,Good (bright window),Good (close-up desk),approved,Student clearly asleep on folded arms at desk next to laptop and glasses.
+sleeping_005.jpg,Sleeping,High,Clear,Low,Good (indoor lighting),Good (side lecture row),approved,Student slumped asleep with head on folded arms on lecture-hall tablet desk.
+sleeping_006.jpg,Sleeping,Moderate,Face occluded by book,Moderate,Good (bright window),Good (classroom side),approved,Real classroom student slumped asleep sideways on desk; book over face adds occlusion diversity.
+sleeping_007.jpg,Sleeping,High,Clear,Moderate,Good (indoor + window),Good (front-row aisle),approved,Multiple classroom students visibly asleep face-down on folded arms on desks.
+sleeping_008.jpg,Sleeping,High,Clear,Low,Good (indoor lighting),Good (side desk),approved,High-res classroom photo of student sleeping face-down on folded arms on wooden desk.
+sleeping_009.jpg,Sleeping,High,Clear,Low,Good (indoor lighting),Good (high overhead),approved,Student in pink hoodie sleeping on desk over clipboard; useful overhead angle.
+sleeping_010.jpg,Sleeping,High,Clear,Low,Good (indoor fluorescent),Good (close side-front),approved,Replacement: high-res classroom photo of student in red shirt asleep on desk next to classmates.

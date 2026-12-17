@@ -1,0 +1,41 @@
+Image Filename: sleeping_005.jpg
+Assigned Class: Sleeping
+
+Detailed Visual Description:
+The image depicts a single primary student seated in full side profile in the second visible row of a tiered lecture hall, leaning sharply forward over the wooden desk surface attached to the row in front of him. His upper torso is bent nearly horizontal at the waist, his arms are folded horizontally across the bare wooden desk surface, and his head rests face-down onto his forearms with his brow and closed/downcast eye area pressed against his left forearm/wrist. No pen, notebook, book, laptop, or mobile phone is visible in his hands or in front of him on the desk; an unused dark cylindrical container/case sits further along the desk beyond his head, and a dark bag rests beneath the desk near his lap without interaction. The row of seats directly in front of him (to the left) is empty with seat pans folded upright. Underneath the adjacent seat on the raised floor step behind/beside the primary student, a person's foot wearing a dark sandal is partially visible, alongside a small dark curved shape behind the primary student's shoulder and partial dark material near the right frame edge behind the seat backrest, indicating at least one other mostly occluded person nearby.
+
+Number of Visible Students:
+Uncertain (1 clearly visible primary student; a sandal-clad foot beneath the adjacent seat on the raised step and a small dark shape behind his shoulder indicate at least 1 additional mostly occluded person)
+
+Primary Student's Posture:
+Seated with knees bent near the desk's under-basket and feet resting together on the lower floor tier, torso slumped sharply forward from the hips to rest nearly horizontally over the desk, arms folded flat across the desk surface, and head resting down onto the forearms.
+
+Head Orientation:
+Bowed sharply downward and angled slightly inward/away from the camera, resting face-down onto his folded forearms on the desk with the left ear and side of the cheek/brow visible above his forearm.
+
+Body Orientation:
+Seated in profile facing toward the left side of the frame (toward the front of the seating section), with the torso leaning sharply forward from the waist so the upper back and shoulders lie nearly horizontal over the desk edge.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Upper torso collapsed forward over the desk, arms folded horizontally across the desk surface to support the head, head resting face-down onto the forearms with the visible eye/brow region closed or downcast into the arm, and complete absence of visible study materials, mobile phone, or peer interaction.
+
+Classroom Environment:
+Stepped/tiered lecture hall equipped with rows of fixed black-metal-framed seating featuring wooden backrests, fold-up wooden seat pans, under-seat wire storage baskets, and wooden desk surfaces attached to the backs of preceding rows. The foreground row seats are folded up and empty, and the background wall consists of tall vertical wood-paneled columns alternating with light-colored full-height curtains.
+
+Camera Perspective and Angle:
+Side-profile medium shot captured from the primary student's left at roughly seated torso/desk height, slightly angled across the tiered seating rows toward the wood-and-curtain wall in the background.
+
+Lighting Conditions:
+Direct indoor flash illumination combined with ambient artificial lighting, producing bright specular highlights on the metal chair frames, floor, skin, and curtains, and soft shadows cast onto the step and background.
+
+Image-Specific Characteristics:
+Vertical/portrait orientation snapshot with moderate resolution, slight digital compression softness in shadowed under-desk areas, and pronounced flash glare/specular highlights on reflective surfaces.
+
+Ambiguities or Limitations:
+The primary student's lower face and mouth are occluded by his folded forearms, leaving only his left ear, jaw/cheek edge, and brow/closed-eye area above his forearm visible. Additionally, a foot in a dark sandal beneath the adjacent seat and a small dark shape behind the primary student's upper back indicate at least one additional mostly occluded person whose posture and activity cannot be determined, and the foreground row is empty while the front of the lecture hall is out of frame, so whether a class is actively in session cannot be confirmed from the image alone.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent: Direct, unambiguous visual evidence supports Sleeping. The primary student is slumped horizontally forward over the lecture-hall desk with both arms folded on the bare desk surface as a pillow and his head resting face-down onto his forearms, with his eye/brow region downcast and closed against his arm and zero engagement with books, writing implements, electronic devices, or peers. No cues suggest Attending, Looking_Back, Side_Talking, or Using_Mobile_Phone.
+
+Manual Review Required: No

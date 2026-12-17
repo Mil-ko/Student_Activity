@@ -1,0 +1,41 @@
+Image Filename: sleeping_003.jpg
+Assigned Class: Sleeping
+
+Detailed Visual Description:
+A foreground student seated at a tablet-arm desk chair next to the left cinderblock wall is sleeping with her head propped on her left hand. Her torso leans slightly forward in the chair with legs crossed beneath the desk, her left elbow braced on the desktop behind an open notebook to support her tilted head against her left cheek and temple, and her right forearm resting idly along the inner desk edge. Her facial muscles are relaxed, lips closed neutrally, and both eyes are clearly shut. Directly in front of her lies an open, blank lined spiral notebook and an untouched black pen resting several inches away; neither hand holds a writing utensil or mobile phone, and there is no peer interaction. Directly behind the foreground student's head and left arm, a partially occluded student in dark clothing is seated at a desk with papers visible, though their face and specific activity are hidden. Further back toward the center-right windows, another student with a blurred face leans forward over a desk facing right, holding a writing utensil over the desktop in an attentive posture. Most nearby desks in the right foreground and mid-ground are empty, with one dark, heavily cropped torso visible at the far-right frame edge.
+
+Number of Visible Students:
+Uncertain (3–4 partially or fully visible students; rear/background occlusion, cropping, and deep shadows prevent an unambiguous exact count: 1 clear foreground student, 1 heavily occluded student directly behind the foreground student's head/arm, 1 blurred mid-ground student near the window, and 1 dark cropped torso at the far-right edge, plus faint silhouettes reflected in the dark windowpanes).
+
+Primary Student's Posture:
+Seated in a tablet-arm desk chair with crossed legs and a slightly slouched forward-leaning torso; left elbow anchored on the desktop supporting her tilted head against her left hand, and right forearm resting passively on the desk edge beside an unused notebook.
+
+Head Orientation:
+Head is tilted downward and to her left, resting sideways on her propped left hand at a 3/4 view toward camera-right with eyes closed, contrasting with her forward-aligned torso.
+
+Body Orientation:
+Torso and hips remain angled forward along the classroom row toward the right side of the frame (roughly a 3/4 side-front view relative to the camera), slightly slouched forward without twisting sideways or backward toward peers.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+1) Both eyelids are smoothly closed with relaxed facial expression; 2) Head tilts sideways and rests its weight heavily on the propped left hand; 3) Right arm rests idly along the desk cutout without engaging workspace materials; 4) Open spiral notebook pages are completely blank and the black pen lies untouched on the desktop; 5) No phone or peer interaction is present; 6) Overhead classroom lights are turned off.
+
+Classroom Environment:
+Dimly lit indoor classroom with a painted concrete cinderblock wall along the left, an acoustic drop-ceiling with recessed fluorescent light panels turned off, and three large back-wall windows showing dark twilight sky and tree silhouettes outside under rolled blinds. Furnished with rows of beige plastic and light-brown wood-grain tablet-arm desk chairs on dark carpeting facing right toward the front of the room; most surrounding desks are unoccupied.
+
+Camera Perspective and Angle:
+Close-to-medium seated/eye-level shot from an adjacent front-left 3/4 perspective looking diagonally across the foreground student toward the rear windows, with sharp foreground focus and shallow depth-of-field blur toward the background.
+
+Lighting Conditions:
+Dim, subdued indoor lighting; the recessed ceiling fluorescent lights are switched off and the windows reveal dark twilight outside. Warm ambient light illuminates the foreground student, her desk, and the left wall from off-camera left/front-left, leaving the back and right side of the classroom in deep shadow.
+
+Image-Specific Characteristics:
+The foreground student, wooden desktop, blank spiral notebook, and pen are in sharp focus, whereas the mid-ground student near the window appears visibly blurred/out of focus, the far-right area falls into heavy shadow, and faint interior silhouettes and light-fixture reflections appear in the dark window glass.
+
+Ambiguities or Limitations:
+While the primary foreground student's posture and closed eyes are unobstructed and sharp, the student seated directly behind her is largely occluded by her head and left arm (preventing activity identification), the mid-ground student near the window has a blurred face, and deep shadows at the far-right border along with faint interior reflections in the rear windows obscure exact background occupancy. One distant mid-ground student near the window appears upright and attending/writing rather than sleeping, though she is secondary to the prominent foreground subject.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent with Sleeping. The visually dominant foreground student provides direct, unobstructed evidence of sleeping/dozing at a desk: both visible eyes are cleanly closed, facial muscles are slack, her head tilts heavily sideways onto her propped left hand, her right arm lies passive along the desk edge, and her open spiral notebook is blank with the pen lying untouched beside it. The small, blurred student working in the distant mid-ground is clearly secondary and does not create ambiguity around the primary subject's activity.
+
+Manual Review Required: No

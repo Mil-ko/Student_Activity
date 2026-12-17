@@ -1,0 +1,41 @@
+Image Filename: using_mobile_phone_003.jpg
+Assigned Class: Using_Mobile_Phone
+
+Detailed Visual Description:
+In the right foreground, the primary student sits upright at a desk looking downward with a slight smile at an open clamshell/flip mobile phone held upright in her right hand in front of her upper torso. Her right hand grasps the lower half of the phone while the hinged upper lid is flipped open, showing the outer shell and small exterior display toward the camera while the inner screen and keypad face directly toward her. Beneath her on the desk surface, an open notebook and a pencil/pen lie untouched near the bottom edge of the frame, and her left arm lowers out of view. Behind her, three additional students sit at individual desks receding diagonally toward the left and become progressively out of focus: the second student immediately behind her leans slightly forward while looking down and holding a yellow pencil in his right hand to write in a notebook; the third student sits behind an open laptop, looking downward toward the laptop; and the fourth student at the far rear left looks downward toward a desk surface. No students are talking or interacting with one another.
+
+Number of Visible Students:
+4 (1 sharp foreground primary student on the right and 3 out-of-focus background students seated behind her toward the left)
+
+Primary Student's Posture:
+Seated upright behind a desk with shoulders level, right elbow down and right forearm raised to position an open flip phone at upper-chest height in front of her, head tilted slightly downward toward the device, and left arm extending downward out of the bottom frame edge.
+
+Head Orientation:
+The primary foreground student's head faces forward toward the front of the frame and tilts downward (angled very slightly toward her right / the viewer's left) so her eyes gaze directly onto the open mobile phone held in front of her chest. The three background students all have their heads tilted downward toward their respective notebook, laptop, and desk work areas.
+
+Body Orientation:
+The primary foreground student's torso and shoulders remain upright and oriented largely forward toward the front of the frame behind her desk (with only a very slight turn toward the viewer's left), without twisting sideways or turning backward. The three background students' torsos are likewise oriented forward behind their individual desks.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+(1) An open clamshell/flip mobile phone is directly visible grasped upright in the foreground student's right hand, with its hinged lid open and its inner display/keypad oriented toward her face; (2) her downward eye gaze and slight smile are aimed directly at the open phone; (3) an open notebook and pencil rest flat and unused on her desk below, indicating her attention is diverted from paper materials to the phone; (4) no peer interaction or backward-looking posture is present.
+
+Classroom Environment:
+Indoor classroom or study-room setting featuring four individual student desks arranged in a row receding toward large, brightly backlit rear/left windows. Visible learning materials include an open notebook and pencil on the foreground desk, an open notebook and yellow pencil in use on the second desk, and an open laptop computer on the third desk. No chalkboard, projection screen, or instructor is visible within the tight framing.
+
+Camera Perspective and Angle:
+Front-facing eye-level medium close-up view angled slightly along a receding diagonal line of desks, tightly framing the foreground student from the waist/desk edge upward on the right while capturing three additional seated students receding diagonally to the left.
+
+Lighting Conditions:
+High-key natural daylight entering from large rear and left windows strongly backlights the room, producing overexposed bright background highlights while softly and evenly illuminating the foreground student's face, torso, and hands.
+
+Image-Specific Characteristics:
+Very shallow depth of field keeps the primary foreground student, her right hand, and the exterior of the open flip phone in sharp focus while progressively blurring the foreground desk edge and all three background students toward the rear left. Tight lower cropping cuts off the primary student's left hand and most of her desk surface.
+
+Ambiguities or Limitations:
+The inner screen and keypad of the open flip mobile phone face away from the camera toward the foreground student, so on-screen content, display illumination, and any thumb/finger input on the keypad cannot be directly observed. The student's left hand and lower arm are cropped below the bottom edge of the frame. Additionally, shallow depth of field and bright backlighting blur the background students, leaving the fourth student at the far rear left too out of focus to verify specific desk objects. The polished framing and shallow focus give the image a posed, stock-like composition without broader classroom cues such as a teacher or board.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent: Clear, direct visual evidence supports Using_Mobile_Phone for the focal student. The foreground right student is in sharp focus holding an open clamshell/flip mobile phone upright in her right hand at chest height, with the open inner side facing her and her eyes directed downward onto the device while smiling slightly. Her open notebook and pencil rest untouched on the desk below, and there is no visible peer interaction or conflicting posture. Although the phone screen faces away from the camera and the three blurred background students are engaged in separate individual desk activities (writing, viewing a laptop, looking down at a desk), the primary student's phone-use behavior is unambiguous.
+
+Manual Review Required: No

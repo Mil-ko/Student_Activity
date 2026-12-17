@@ -1,0 +1,41 @@
+Image Filename: looking_back_005.jpg
+Assigned Class: Looking_Back
+
+Detailed Visual Description:
+Medium-wide classroom view looking from the front-right corner across aligned rows of wooden tablet-arm desks where surrounding students face forward-right toward the off-frame front podium taking notes and listening. In the foreground-center row, a male student in a navy zip hoodie twists his upper torso and rotates his head ~140 degrees backward-left away from his open spiral notebook, pen, and open textbook on his desk, gripping the outer corner of his tablet-arm desk with his right hand while looking back toward the rear-left rows.
+
+Number of Visible Students:
+Approximately 18 to 20 visible students across aligned desk rows (several midground/rear peers are partially occluded behind the central student and front neighbors); 1 student visibly exhibits Looking_Back.
+
+Primary Student's Posture:
+Target student sits in a wooden tablet-arm desk with knees aligned forward-right under the desk, right hand resting on the rear desk edge, left arm near his open textbook, and upper torso twisted sharply backward-left.
+
+Head Orientation:
+Target student's head is rotated ~140 degrees backward-left over his shoulder away from his desk materials and the front-right classroom direction.
+
+Body Orientation:
+Target student's lower body stays oriented forward-right with the row while his shoulders and torso twist backward toward the left-rear.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Pronounced backward head and upper-body turn away from his open textbook, unused pen/notebook, and the uniform forward-right alignment of ~18 classmates.
+
+Classroom Environment:
+Standard college classroom with rows of wooden tablet-arm desks, ceiling fluorescent panels, large windows along the rear-left wall, backpacks, and coffee cups.
+
+Camera Perspective and Angle:
+Slightly elevated front-right perspective looking diagonally back across the seated classroom rows.
+
+Lighting Conditions:
+Even indoor overhead fluorescent ceiling lights balanced with bright natural daylight through the left/rear windows.
+
+Image-Specific Characteristics:
+Synthetic classroom photograph (1152x864) with normal tablet-arm chair geometry, coherent desk rows, and natural hand/face rendering.
+
+Ambiguities or Limitations:
+Minor partial occlusion affects a couple of students seated directly behind the target student's head and torso.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent: Clear backward turn away from the forward-right teaching direction and open study materials.
+
+Manual Review Required: No

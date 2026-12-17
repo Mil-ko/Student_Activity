@@ -1,0 +1,41 @@
+Image Filename: side_talking_001.jpg
+Assigned Class: Side_Talking
+
+Detailed Visual Description:
+In the front-most occupied desk row on the left aisle side, two adjacent students are engaged in a side-by-side conversation. The aisle-end student (in an olive hoodie) leans forward and laterally toward their immediate neighbor to the viewer's right, holding their left hand raised vertically beside their mouth and cheek as if whispering or speaking closely, while their right forearm rests on the desk beside an open spiral notebook with a pen lying idle on top. The adjacent neighbor (in a denim jacket) sits behind an open laptop with hands resting idle near the keyboard and desk edge, turning their head sharply toward the aisle-end student with direct eye contact and a smile rather than looking at the laptop screen or the front of the room. An unoccupied chair separates this pair from three other students seated farther right in the same row, who are either holding a pen over an open notebook while looking forward or looking down at open laptops. Across the tiered rows behind them, visible students generally face forward toward the front of the room or gaze downward at laptops and notebooks.
+
+Number of Visible Students:
+Uncertain (approximately 40-45 visible students; exact count cannot be confirmed because several students in the middle and rear rows are partially occluded behind peers seated in front of them)
+
+Primary Student's Posture:
+The primary aisle-side student sits leaning strongly forward and sideways over the desk toward the neighboring student, with their right forearm resting near an open notebook and their left arm bent with the hand raised beside their mouth. The adjacent partner sits upright behind an open laptop with hands resting near the keyboard/palm-rest area, leaning slightly sideways at the neck/shoulders to listen and respond.
+
+Head Orientation:
+The aisle-side speaker's head is rotated sharply to their left (viewer's right, roughly 75-90 degrees off the forward lecture axis) and tilted slightly downward/inward toward the neighbor's face. The adjacent partner's head is rotated sharply to their right (viewer's left, roughly 60-80 degrees away from their forward-facing torso and laptop) to face the speaker directly. Surrounding peers maintain forward-facing or downward-tilted head orientations toward the lecture front, notebooks, or laptops.
+
+Body Orientation:
+The aisle-side speaker's torso faces forward toward the desk while angled and leaned approximately 30-45 degrees rightward toward the adjacent peer. The adjacent partner's torso remains oriented forward toward the desk and open laptop, aligned with the row. Nearly all surrounding students in the same and rear rows have torsos facing forward toward the front of the lecture hall.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+1) Aisle-side student's marked lateral lean and sharp sideways head turn toward a same-row peer; 2) Left hand raised and cupped beside the speaker's mouth/cheek in a whispering posture; 3) Open notebook and pen left unused beside the speaker's right arm; 4) Adjacent student turning their head sharply away from an open laptop toward the speaker; 5) Direct mutual eye contact and a smiling facial expression on the listening/responding student; 6) Adjacent student's hands resting idle near the laptop rather than typing.
+
+Classroom Environment:
+A tiered, amphitheater-style university lecture hall with long wooden desk rows, dark gray padded chairs, a stepped carpeted aisle on the left, a plain paneled rear wall, and tall windows along the right wall. The very front row closest to the camera is empty, while the remaining rows are moderately to densely occupied by students with open laptops and notebooks.
+
+Camera Perspective and Angle:
+Elevated standing eye-level wide-angle perspective positioned toward the front-right of the lecture hall, looking diagonally backward and leftward across the stepped rows of wooden desks toward the rear wall.
+
+Lighting Conditions:
+Bright, even indoor lighting combining overhead ceiling fixtures with strong natural daylight entering from the large windows on the right wall, providing clear visibility across faces and desks without harsh shadows.
+
+Image-Specific Characteristics:
+Sharp focus and high detail across the foreground and mid-ground, with the primary conversing pair prominently positioned off-center left in the first occupied row and separated from the rest of the row by an empty seat to their right. Facial expressions, gaze directions, and hand placement of the foreground pair are unobstructed and clearly resolved, with slight natural softening in the farthest rear rows.
+
+Ambiguities or Limitations:
+Audible speech cannot be verified directly from a still frame, though the raised hand shielding the mouth, close lateral lean, and reciprocal smile/eye contact provide strong visual evidence of active conversation. Several students in the middle and rear rows are partially occluded by peers seated in front of them, preventing an exact headcount. Most surrounding students elsewhere in the lecture hall appear to be Attending, which serves as normal scene context rather than conflicting with the prominent foreground target pair. Neither foreground participant interacts with any phone; a small dark rectangular object resting flat near the front edge of the desk between them is untouched and ignored.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent: Both students in the unobstructed foreground left pair display direct, unmistakable cues of Side_Talking. The aisle-side student leans sideways toward a same-row neighbor with their head turned sharply laterally and one hand raised beside the mouth in a whispering/speaking gesture, while the adjacent student disengages from their open laptop and turns their head sharply sideways to make direct mutual eye contact and smile. These cues clearly distinguish the behavior from Looking_Back (no backward turn toward a rear row), Attending (both have abandoned their notebook/laptop focus to face each other), Using_Mobile_Phone (no phone handling or gaze), and Sleeping.
+
+Manual Review Required: No

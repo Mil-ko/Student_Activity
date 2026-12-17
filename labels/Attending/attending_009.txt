@@ -1,0 +1,41 @@
+Image Filename: attending_009.jpg
+Assigned Class: Attending
+
+Detailed Visual Description:
+Four students sit side-by-side along one side of a long light-brown wooden table, viewed from a close-up diagonal side-profile angle looking down the row from left to right. The primary focal subject—the second student from the left, rendered in crisp focus—leans slightly forward over the table with her head pitched downward and her eyes open and fixed directly onto a white sheet of paper in front of her. Her right forearm rests on the desk with her right hand gripping a pen pressed onto the paper in an active writing posture, while her left hand rests behind her right hand on the paper to steady the workspace. Further along the table to the right, the third and fourth students (progressively blurred by shallow depth of field) similarly lean forward with heads angled downward toward their own papers and notebooks, each holding a pen against their paper with their right hand. At the far left foreground (out of focus and partially cropped at the bottom-left edge), the first student leans slightly forward with head angled down toward a white sheet of paper near the bottom margin and right fingers poised near the paper, with no pen clearly visible in that hand due to blur and framing. A thick bound textbook rests atop a small stack of papers in the right foreground on the table. All four students remain focused individually on their desk materials, with no peer conversation, backward glances, sleeping posture, or mobile phones visible.
+
+Number of Visible Students:
+4
+
+Primary Student's Posture:
+Seated upright and leaning slightly forward over the wooden desk with both forearms near the tabletop; right hand grips a pen pressing onto a white sheet of paper while left hand rests behind it on the paper/desk.
+
+Head Orientation:
+For the primary center-left student, her head is aligned forward with her torso (not turned sideways or backward) and pitched strongly downward in roughly a three-quarter right-side profile toward the camera, with open eyes directed straight down at the paper beneath her pen. The other three students likewise pitch their heads forward and downward in line with their torsos toward their respective desk materials.
+
+Body Orientation:
+The primary center-left student sits upright and leans slightly forward with her torso facing squarely toward her workspace on the wooden table (oriented toward the right side of the frame, with no lateral or backward twist). The three other visible students exhibit the same forward-leaning torso orientation aligned toward the desk.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Direct visual cues supporting Attending include: (1) the primary in-focus student's upright, forward-leaning posture and open eyes directed straight down at her paper; (2) active pen-on-paper writing grip and contact by the primary student and the two students to her right; (3) the foreground-left student's downward head/gaze alignment toward a sheet of paper at the bottom of the frame; (4) academic desk materials (sheets of paper, notebooks, and a bound textbook) across the workspace; and (5) complete absence of off-task cues such as backward turning, peer-to-peer talking, phone interaction, or sleeping.
+
+Classroom Environment:
+A tightly framed indoor classroom or study table setting showing a single long light-brown wooden table with sheets of paper, notebooks, and a bound textbook, backed by a plain light-colored wall and a blurred dark vertical stand or fixture in the upper-left background. No teacher, whiteboard content, chairs, or additional rows of desks are visible.
+
+Camera Perspective and Angle:
+Close-up, approximately seated eye-level to slightly above desk height, captured from a diagonal side-profile perspective looking along a single row of students from left to right (showing the right side of each student).
+
+Lighting Conditions:
+Bright, soft, diffused indoor/daylight illumination coming mainly from the upper left, creating soft highlights on faces, hands, and the wooden table surface, gentle shadows beneath forearms, and a brightly lit light-colored background wall.
+
+Image-Specific Characteristics:
+Very shallow depth of field places only the second student from the left and the foreground textbook in crisp focus while leaving the foreground-left student, the two students on the right, and the background wall softly blurred. Partial edge cropping cuts across the foreground-left student's lower arms/paper and the background-right student's hand/paper at the frame borders.
+
+Ambiguities or Limitations:
+Because the framing is a tight close-up along a single table row with no instructor or whiteboard content visible, the image does not distinguish between note-taking during a lecture, completing an in-class worksheet, or taking a quiz/exam. Additionally, shallow depth of field and bottom-left edge cropping obscure the foreground-left student's right hand and paper enough that no writing utensil is clearly discernible in that student's hand.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent with Attending. The sharply focused primary student and the two students seated to her right exhibit clear, direct visual evidence of on-task academic work—upright forward-leaning posture, downward gaze onto desk materials, and active pen-to-paper writing—while the foreground-left student also faces downward toward a paper on the table. There is no visual evidence of Looking_Back, Side_Talking, Using_Mobile_Phone, or Sleeping.
+
+Manual Review Required: No

@@ -1,0 +1,41 @@
+Image Filename: looking_back_002.jpg
+Assigned Class: Looking_Back
+
+Detailed Visual Description:
+A male student seated in the right-center foreground at a wooden tablet-arm desk has his torso and knees angled toward the bottom-right of the frame, facing an open lined spiral notebook with a black pen lying untouched on it. His right upper arm rests along his side with the right forearm lying on the wooden surface just left of the notebook (no fingers or hand are visible at the forearm's end against the notebook edge), and his left arm extends downward with the left hand concealed behind the notebook. He is not writing, holding the pen, or interacting with any mobile phone. With his mouth closed, his head is turned sharply to his right (viewer's left) over his right shoulder in a front three-quarter view, with both eyes open and looking horizontally toward the far-left edge of the frame. Adjacent desks to his right and directly behind him are empty, and another empty desk with a backpack sits in the left midground. In the left-to-center background, four additional students sit at desks facing forward toward the camera, all with heads tilted downward looking at their desk surfaces; the third student from the left visibly holds a pen and writes on a notebook or paper.
+
+Number of Visible Students:
+5
+
+Primary Student's Posture:
+Seated upright in a wooden tablet-arm chair-desk, torso angled toward the bottom-right desk surface, right elbow and forearm resting flat on the desk beside an open spiral notebook, left arm lowered behind the notebook, and legs oriented toward the bottom-right corner.
+
+Head Orientation:
+Head is level and turned sharply to his right (toward the viewer's left, roughly 90-115 degrees away from his bottom-right-facing torso), presenting a front three-quarter facial view with both eyes visible and gaze directed horizontally toward the far-left edge of the frame rather than straight backward toward the rear seats.
+
+Body Orientation:
+Torso, shoulders, hips, and legs are oriented forward and diagonally toward the bottom-right of the frame (roughly 35-45 degrees right of the camera axis), aligned with the wooden tablet-arm desk and open spiral notebook, with the chair backrest behind his left-rear side.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Foreground student's open spiral notebook and black pen sit untouched on his desk while his head and eyes are turned sharply away toward the far-left edge of the frame over his right shoulder; mouth is closed with no adjacent peer or mobile phone visible; four background students face toward the camera with heads bowed over their desks (at least one actively writing with a pen).
+
+Classroom Environment:
+Daylit classroom with wooden tablet-arm chair-desks, empty desks in the left midground (holding a backpack) and right midground/foreground, a white radiator along the right wall beneath tall multi-pane windows overlooking trees and an exterior building, and a plain light-colored wall in the left background.
+
+Camera Perspective and Angle:
+Eye-level medium shot positioned in front-left of the primary foreground student, angled diagonally across the classroom toward the back-right windows, capturing the foreground student from mid-thigh up and a row of four students in the left-to-center background.
+
+Lighting Conditions:
+Bright natural daylight entering through the tall windows on the right, strongly illuminating the right and back-left side of the foreground student's face, neck, and shoulders while casting soft shadows toward the left side of the room.
+
+Image-Specific Characteristics:
+Sharp focus on the foreground student with softer focus on the background row; noticeable spatial and anatomical irregularities, including mismatched desk facing directions between left/background and right/foreground rows and a right forearm that appears to end smoothly at the notebook edge without visible hand anatomy.
+
+Ambiguities or Limitations:
+1) Directional ambiguity: Relative to the room axis suggested by the four background students (who face toward the camera), the foreground student's front three-quarter head turn toward the left edge of the frame appears more like a sideways/lateral look than a clear turn backward toward the rear rows; relative to his own angled torso (facing bottom-right), his gaze is roughly 100-120 degrees to his right over his right shoulder toward an off-frame target on the left. 2) Conflicting desk orientations: Background/left desks face toward the camera while foreground/right desks face toward the bottom-right, making the room's true front-to-back axis ambiguous. 3) Mixed activities: All four background students are attending to their desks while the single foreground student looks off to the left. 4) Hand/arm anomaly: The foreground student's right forearm tapers/ends at the left edge of the notebook without visible fingers or hand, and his left hand is obscured behind the notebook.
+
+Class-Consistency Assessment:
+Status: Contradictory / Ambiguous
+Although the foreground student is clearly turned away from his open notebook and forward-right desk orientation, the visible evidence for Looking_Back is contradictory and ambiguous. In classroom coordinates established by the four background students facing toward the camera, the foreground student's head remains in a front three-quarter view looking horizontally toward the left edge of the frame—resembling a lateral glance rather than turning backward toward the rear rows or peers behind him—and his gaze has no visible target. Combined with conflicting desk orientations between the foreground and background rows and the four background students displaying Attending behavior, the primary visual cues do not cleanly or unambiguously support Looking_Back.
+
+Manual Review Required: Yes — Ambiguous gaze direction (front three-quarter head turn toward the left edge of the frame resembling a lateral glance rather than clearly looking backward toward rear seats), conflicting desk orientations across foreground and background rows, mixed classroom activities (four background students Attending), and a missing/unrendered right hand anomaly at the edge of the notebook.

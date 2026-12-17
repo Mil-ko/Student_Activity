@@ -1,0 +1,41 @@
+Image Filename: sleeping_004.jpg
+Assigned Class: Sleeping
+
+Detailed Visual Description:
+A single college student wearing a navy hooded sweatshirt is seated at a yellow-oak academic desk with a green institutional background wall, asleep with their head resting face-down onto a folded arm atop a thick 'Pathology' textbook and blue three-ring binder. A grey fedora hat is held lightly over the back of the student's head by one hand while the other hand rests limp across the textbook spine, and an untouched black flip phone lies flat on the wooden desk in the foreground.
+
+Number of Visible Students:
+1
+
+Primary Student's Posture:
+Student is slumped forward heavily over the desk with upper torso bent down, head buried face-down onto folded forearm atop the textbook, and right fingers relaxed limply across the book.
+
+Head Orientation:
+Head is lowered completely face-down onto the folded arm/textbook, face concealed beneath hair and hat brim, oriented downward rather than upright.
+
+Body Orientation:
+Torso is collapsed forward at the waist over the academic desk surface.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Unmistakable slumped sleeping posture face-down across textbook and binder, limp hand resting over the book, and an untouched black mobile phone lying flat on the desk without interaction.
+
+Classroom Environment:
+Academic study/classroom desk setting with yellow-oak tabletop, blue three-ring binder, 'Pathology' college textbook, and plain olive-green institutional wall.
+
+Camera Perspective and Angle:
+Eye-level to slightly elevated close-up side-profile shot focusing tightly on the sleeping student and textbook.
+
+Lighting Conditions:
+Bright, even indoor overhead lighting producing clean contrast and soft shadows beneath the arms and textbook.
+
+Image-Specific Characteristics:
+Real high-resolution photograph (1280x853, Wikimedia Commons, CC BY 2.0) replacing the previous residential home-desk image.
+
+Ambiguities or Limitations:
+Fedora hat held lightly over the head suggests mild staging for photography, though the sleeping posture and academic textbook setting are unambiguous.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent: Clear Sleeping posture at an academic desk with untouched study textbook and mobile phone.
+
+Manual Review Required: No

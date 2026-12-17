@@ -1,0 +1,41 @@
+Image Filename: sleeping_001.jpg
+Assigned Class: Sleeping
+
+Detailed Visual Description:
+In the left foreground, the primary student sits at the foremost occupied wooden desk in the middle-left row, slumped heavily forward with both forearms folded horizontally across the desktop to form a cushion. The student's head rests sideways directly on the folded arms with both eyes visibly closed and a relaxed facial expression. Immediately ahead of the student's folded arms lies a closed spiral notebook with a pen resting untouched on top of its cover, showing no active interaction with study materials. Ahead of this student in the same row, two peers sit facing forward: the closer one sits upright looking ahead while holding a pen over an open notebook, and the farther one leans down writing in an open notebook with a pen in their right hand. In the window-side row behind them, two background students sit facing forward with heads angled downward toward their desks. Near the front-right area by the chalkboard, one student rests their chin on one hand while looking toward the front/desk, and another student sits facing an open laptop. At the far right frame edge, a cropped student is partially visible from the back, arm, and legs, facing toward the front-right with their head out of view. No peer-to-peer interaction is occurring.
+
+Number of Visible Students:
+8 (7 with heads clearly visible across the foreground, middle, and front-area desks, plus 1 partially cropped student visible only from the upper back, arm, and legs at the far right edge)
+
+Primary Student's Posture:
+Seated and slumped steeply forward over the foreground wooden desk with chest lowered toward the desk edge and both forearms folded across the desk surface to cushion the head.
+
+Head Orientation:
+Lowered directly onto the folded forearms on the desk surface and turned sideways toward the right/camera side (resting on the left cheek/side of the face), with eyes completely closed and no active gaze direction.
+
+Body Orientation:
+Seated facing forward and slightly right along the desk row toward the front wall/chalkboard, with the upper torso slumped steeply forward over the wooden desk edge rather than upright.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+1) Head rests directly down on folded forearms on the desk; 2) both eyes are clearly closed with relaxed facial muscles; 3) torso is slumped steeply forward; 4) a closed spiral notebook with a pen resting on its cover sits untouched directly in front of the folded arms; 5) adjacent peers sit upright attending, writing, or using a laptop, providing clear contrast against the sleeping foreground subject.
+
+Classroom Environment:
+Indoor classroom furnished with rows of long wooden desks and wooden-backed metal-frame chairs facing toward a dark chalkboard and wooden lectern at the front-right wall, with large multi-pane windows and radiators lining the left wall.
+
+Camera Perspective and Angle:
+Eye-level to slightly elevated medium-wide view taken from a rear-left side position, looking diagonally forward and rightward across the classroom desk rows toward the front chalkboard, framing the primary student prominently in the left foreground.
+
+Lighting Conditions:
+Bright, even natural daylight entering through the large windows on the left wall, supplemented by overhead ceiling lighting toward the front of the room, producing soft shadows and clear facial visibility without harsh glare.
+
+Image-Specific Characteristics:
+Crisp, sharp focus on the foreground sleeping student, folded forearms, closed eyes, and idle notebook/pen, with mild natural depth-of-field softening toward the background front corner and no motion blur.
+
+Ambiguities or Limitations:
+The primary foreground student's sleeping posture is fully visible and unobstructed. Minor scene-level limitations apply only to secondary subjects: the student at the far right edge is cropped above the shoulder/upper back with their head outside the frame, and the two students in the window-side background row have their hands and desk surfaces partially occluded below desk level by adjacent desks and foreground students.
+
+Class-Consistency Assessment:
+Status: Consistent
+Clear, direct visual evidence supports the assigned Sleeping label: the focal foreground-left student is slumped forward over the desk with their head resting sideways directly on folded forearms, both eyes visibly closed, and complete disengagement from the closed spiral notebook and idle pen lying directly in front of them.
+
+Manual Review Required: No

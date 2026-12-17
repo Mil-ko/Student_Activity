@@ -1,0 +1,41 @@
+Image Filename: side_talking_008.jpg
+Assigned Class: Side_Talking
+
+Detailed Visual Description:
+In the center of the second desk row from the camera (behind an empty front row), two adjacent students—a center-left student (wearing a yellow hoodie and glasses) and a center-right student (wearing a blue plaid shirt)—are actively engaged in face-to-face side conversation. Both keep their torsos angled generally forward with a slight inward turn toward each other while turning their heads sharply sideways to maintain direct eye contact. The center-right student has his mouth slightly open as if speaking and raises his right hand in an open-palm gesture directed toward his neighbor, while his left hand rests on an open spiral notebook next to a closed laptop. The center-left student smiles attentively at him while pausing with a pen held in her right hand over an open spiral notebook. At the far-right edge of the same row, a partially cropped student looks downward while writing in a notebook with a pen. Behind them across the middle and rear rows, other visible students are largely facing forward or looking downward—either working behind open laptops, writing in notebooks, or looking toward the front of the room—with no visible mobile phone interaction anywhere in the frame.
+
+Number of Visible Students:
+Uncertain (approximately 26-28 visible students; exact count prevented because a middle-row student directly behind the center-right foreground student is almost completely head-occluded, a rear center-left student is heavily occluded behind a classmate ahead of them, and far-right students are partially cropped at the frame edge)
+
+Primary Student's Posture:
+Both primary targets sit upright side-by-side at a shared forward-facing desk in the center foreground row. The center-left student sits with her right hand holding a pen resting over an open spiral notebook and her left arm near the desk edge, pausing writing while interacting with her peer. The center-right student sits upright with his right forearm lifted off the desk in an open-palm conversational gesture and his left hand resting on an open notebook beside a closed laptop.
+
+Head Orientation:
+Both primary students turn their heads sharply sideways (roughly 75-85 degrees laterally toward each other along the same desk row): the center-left student turns her head toward camera-right to look directly at her peer, and the center-right student turns his head toward camera-left to look directly back at her face.
+
+Body Orientation:
+Both primary students' torsos and shoulders remain generally oriented forward toward the front of the classroom (facing the camera) with only a slight inward angle (approximately 15-20 degrees) toward one another beneath the shared desk, clearly separating their forward torso alignment from their sideways head turns.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Clear mutual face-to-face gaze between two adjacent foreground students, sharp lateral head turns toward one another along the same row while torsos stay generally forward-facing, the center-right student's slightly open mouth and raised right-hand open-palm gesture directed at his neighbor, the center-left student's smiling response and paused pen-over-notebook posture, and a closed laptop beside the notebook rather than shared screen viewing.
+
+Classroom Environment:
+Indoor college or seminar-style classroom with sequential rows of light-toned rectangular desks and dark chairs facing the front of the room, an empty front-most desk row nearest the camera, a wide rear bulletin board, an exit door with an illuminated sign and partial whiteboard on the left, tall windows with partly lowered blinds on the right, and recessed lighting in a drop-tile ceiling.
+
+Camera Perspective and Angle:
+Front-of-room perspective looking straight back across the rows of seated students at a slightly elevated eye-level angle, showing desk surfaces and hand/object interactions in the foreground and midground while centering the two conversing foreground students in the lower-middle focal zone.
+
+Lighting Conditions:
+Bright, even indoor illumination from recessed ceiling light panels supplemented by natural daylight entering through the right-side windows, providing clear visibility of facial expressions, gaze direction, and hand actions with soft shadows.
+
+Image-Specific Characteristics:
+High-resolution horizontal color image with sharp focus on the foreground conversing pair and surrounding desk materials (notebooks, pens, open and closed laptops), natural facial-expression detail in the foreground, mild softness across distant rear-row faces, and minor framing crop along the far-right edge.
+
+Ambiguities or Limitations:
+Because this is a single still frame, ongoing verbal exchange is inferred visually from the center-right student's slightly open mouth, raised hand gesture, and mutual gaze rather than observed across time. Additionally, surrounding background students predominantly display forward-facing attending behaviors (writing or looking at laptops/front of room), and exact total headcount is uncertain due to heavy occlusion behind the center-right primary student and in the rear center-left, plus edge cropping on the far right.
+
+Class-Consistency Assessment:
+Status: Consistent
+Direct, unobstructed visual evidence strongly supports Side_Talking as the primary behavior. Two adjacent students centered prominently in the foreground row sit side-by-side with forward-oriented torsos and sharp lateral head turns toward each other, engaging in mutual face-to-face eye contact accompanied by an open-palm speaking gesture and slightly open mouth from one student and an attentive, smiling gaze with paused writing from the other. The adjacent laptop is closed, ruling out shared-screen collaboration, and neither student turns backward toward rear rows, ruling out Looking_Back.
+
+Manual Review Required: No

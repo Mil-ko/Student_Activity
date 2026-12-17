@@ -1,0 +1,41 @@
+Image Filename: side_talking_005.jpg
+Assigned Class: Side_Talking
+
+Detailed Visual Description:
+In the foreground bench, two adjacent male students form the primary focus of peer interaction: the front-center student (light-blue polo) leans his left elbow on the desk with his left hand resting under his chin while turning his head sharply to his left (viewer's right) to look directly at his neighbor, even as his extended right hand holds a pen over an open spiral notebook beside a wired circuit board on the desk. Seated immediately to his left (viewer's right), the front-right student (black-and-white plaid shirt) leans slightly forward over an untouched, blank open notebook with his left forearm across the desk and his right hand raised against his chin/lower cheek, turning his head sharply to his right (viewer's left) in direct mutual eye contact with the front-center student. To the far left of the same front bench, the front-left student (dark brown shirt, glasses) holds a pen over an open notebook while looking forward-left, with a dark smartphone resting untouched on the desk edge. Behind them in the second row, three students sit facing forward: the left student (white shirt) rests his right hand on the desk edge while looking forward-left; the center student (maroon shirt, glasses) leans forward holding a pen over an open notebook beside an untouched phone, looking down/forward-left; and the right student (black shirt) rests both arms on the desk while looking forward-left. Further back, a female student at a far-left window desk looks downward at her desk/lap; a third-row left-center student (pale-yellow polo) tilts his head down to look at a smartphone held in both hands above an open notebook; a third-row right student (tan cap) sits mostly occluded with bowed head behind the second-row right student; a fourth-row center student (blue checkered shirt) sits facing forward with his head turned sideways toward the left side of the room; and a back-center student (grey shirt) holds printed sheets in both hands and looks down to read them.
+
+Number of Visible Students:
+11
+
+Primary Student's Posture:
+Seated side-by-side at the foreground bench with upper bodies upright or leaning slightly over the desk: the front-center student props his left hand under his chin while keeping his right hand with a pen on his notebook, and the front-right student rests his left forearm on the desk with his right hand propped against his chin/lower cheek next to an open blank notebook.
+
+Head Orientation:
+The two primary foreground students exhibit pronounced sideways head rotation toward each other: the front-center student's head is rotated roughly 70 degrees to his left (viewer's right) and the front-right student's head is rotated roughly 75–80 degrees to his right (viewer's left), establishing direct horizontal eye-to-eye alignment across the front bench. In contrast, the front-left and second-row students angle their heads forward-left or downward toward their desks, the third-row pale-yellow polo and far-left students bow their heads downward, the fourth-row checkered-shirt student turns his head toward the left wall/window, and the back-center student tilts his head down toward his papers.
+
+Body Orientation:
+Both primary foreground students keep their torsos oriented predominantly forward toward the front desk: the front-center student's shoulders are square to the desk as his right arm reaches toward his open notebook, and the front-right student leans slightly forward and inward over his desk with his left forearm resting across it. Surrounding students also keep forward-facing torsos at their respective benches.
+
+Visible Behavior and Evidence Supporting Assigned Class:
+Clear mutual sideways head rotation (~70–80 degrees) by two adjacent front-row students directly facing each other at eye level; active eye-to-eye gaze alignment across the desk space separating them; disengagement from both the front of the room and their own desk materials (untouched blank notebook in front of the front-right student, stationary pen and ignored circuit board by the front-center student); and conversational chin-resting hand postures.
+
+Classroom Environment:
+Indoor university-style classroom furnished with tiered dark-wood benches and desks facing toward the front-left, plain off-white rear and right walls, a framed blank/dark board high on the back wall, a closed door along the back-right wall, and windows along the left wall. Desk materials include open spiral notebooks, pens, loose printed sheets in the rear, untouched smartphones on the front-left and second-row center desks, and a small microcontroller/circuit board setup on a mat between the foreground pair. No instructor or front projection screen is visible.
+
+Camera Perspective and Angle:
+Slightly elevated front-right oblique/diagonal perspective, positioned in front of the right side of the first bench and angled gently downward and toward the back-left across the classroom benches.
+
+Lighting Conditions:
+Diffused ambient indoor lighting combined with natural daylight entering from the left-side windows, creating a brighter left side and casting soft shadows onto the right wall while keeping all foreground and mid-ground subjects clearly visible.
+
+Image-Specific Characteristics:
+Widescreen classroom photograph with sharpest focus on the front bench and its two interacting foreground students, notebooks, and electronics assembly; slight softness and lower detail in the rear rows; and mild ambient glare/haze near the upper-left wall and window side.
+
+Ambiguities or Limitations:
+Because this is a single static frame without audio, active vocalization cannot be directly confirmed: the front-center student's lips appear closed (as if listening or pausing), and the front-right student's chin and lower mouth edge are partially covered by his raised right hand. Additionally, while the foreground pair clearly exhibits Side_Talking, other students elsewhere in the room display different activities—most notably the front-left and back-center students reading or writing (Attending) and a third-row student (pale-yellow polo) looking down at a smartphone (Using_Mobile_Phone)—and the third-row right student (tan cap) is partially occluded behind the second-row right student.
+
+Class-Consistency Assessment:
+Status: Consistent
+Consistent. The two most prominent, unoccluded foreground subjects—seated adjacent to each other at the front-center and front-right positions—have turned their heads sharply sideways toward one another in direct eye-level face-to-face engagement while disengaging from their notebooks and the desk circuit board. This directly matches Side_Talking rather than Looking_Back (they turn horizontally along the same front bench, not backward toward rear rows), Attending, Sleeping, or Using_Mobile_Phone. Although static-frame closed/hand-resting mouths prevent direct confirmation of speech and background students exhibit secondary Attending and Using_Mobile_Phone behaviors, the foreground visual evidence clearly supports the assigned Side_Talking label.
+
+Manual Review Required: No

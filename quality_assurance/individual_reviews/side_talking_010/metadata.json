@@ -1,0 +1,46 @@
+{
+  "review_queue_index": 10,
+  "image_id": "side_talking_010",
+  "image_filename": "side_talking_010.jpg",
+  "activity_class": "Side_Talking",
+  "canonical_original_files": {
+    "image_path": "Student_Activity_Corpus/Side_Talking/side_talking_010.jpg",
+    "image_sha256": "da42397b0222d7a179c0efed789b88ac6f80ce2db2dc14b6eb480435d3974bf9",
+    "annotation_file": "labels/Side_Talking/side_talking_010.txt",
+    "annotation_sha256": "de3d0c11f8270c5b00db47b55a48e3ade949ee7f040bfb71bbe2e553398e7b15"
+  },
+  "package_local_copies": {
+    "image": "side_talking_010.jpg",
+    "annotation": "side_talking_010.txt"
+  },
+  "consolidated_csv_metadata": {
+    "image_width": 1152,
+    "image_height": 864,
+    "image_format": "JPG",
+    "source_type": "AI-generated photograph",
+    "source": "AI-generated classroom dataset (Gemini)",
+    "creator": "Gemini (AI generator)",
+    "license_code": "none (AI-generated)",
+    "session_id": "user_curated_batch_03",
+    "number_of_visible_students": "needs_manual_review",
+    "number_of_students_showing_target_activity": "2",
+    "review_status": "needs_manual_review",
+    "class_consistency": "Weak Evidence",
+    "camera_perspective": "Front-facing view positioned slightly above seated eye level in front of the first row and angled slightly from front-right toward front-left/center, framing the two front-row students closely in the lower-left/center foreground with ascending tiers of students receding toward the rear wall.",
+    "lighting_conditions": "Bright, even indoor overhead lighting from rectangular ceiling fluorescent panels and circular ceiling light fixtures, providing clear visibility of foreground faces, hands, pens, notebooks, and background rows with minimal shadows.",
+    "manual_review_required": "true",
+    "manual_review_reason_csv": "[KEEP] Weak Evidence for active talking in a still frame (front-row left student's mouth is closed and both foreground students look downward at a shared notebook without face-to-face eye contact, leaving silent note-checking vs. Side_Talking ambiguous) combined with strong multi-class interference (nearly all ~50–65+ visible background students are Attending while only 2 front-row students interact side-by-side)."
+  },
+  "original_metadata_csv_baseline": {
+    "review_status": "approved",
+    "number_of_visible_students": "needs_manual_review",
+    "number_of_students_showing_target_activity": "2",
+    "source": "AI-generated classroom dataset (Gemini)",
+    "session_id": "user_curated_batch_03"
+  },
+  "original_manual_review_reason": "Weak Evidence for active talking in a still frame (front-row left student's mouth is closed and both foreground students look downward at a shared notebook without face-to-face eye contact, leaving silent note-checking vs. Side_Talking ambiguous) combined with strong multi-class interference (nearly all ~50–65+ visible background students are Attending while only 2 front-row students interact side-by-side).",
+  "tracker_status": {
+    "original_review_status": "needs_manual_review",
+    "final_decision": ""
+  }
+}
