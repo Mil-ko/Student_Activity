@@ -136,12 +136,17 @@ def main() -> None:
     split_rows = []
     for r in rows:
         iid = r["image_id"]
+        vis_n = int(r["number_of_visible_students"])
+        tgt_n = int(r["number_of_students_showing_target_activity"])
+        assert 1 <= tgt_n <= vis_n, f"Invalid owner-verified counts in {iid}: vis={vis_n}, tgt={tgt_n}"
         split_rows.append({
             "image_id": iid,
             "image_filename": r["image_filename"],
             "activity_class": r["activity_class"],
             "image_path": r["image_path"],
             "source_type": r["source_type"],
+            "number_of_visible_students": vis_n,
+            "number_of_students_showing_target_activity": tgt_n,
             "leakage_group": LEAKAGE_GROUPS.get(iid, iid),
             "split": STATIC_SPLIT_MAP[iid],
             "cv_val_fold": CV_VAL_FOLDS[iid],
@@ -149,7 +154,9 @@ def main() -> None:
 
     split_fields = [
         "image_id", "image_filename", "activity_class", "image_path",
-        "source_type", "leakage_group", "split", "cv_val_fold",
+        "source_type", "number_of_visible_students",
+        "number_of_students_showing_target_activity",
+        "leakage_group", "split", "cv_val_fold",
     ]
     with open(SPLITS_DIR / "split_manifest.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=split_fields, lineterminator="\n")

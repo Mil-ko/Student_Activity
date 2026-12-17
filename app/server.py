@@ -58,8 +58,15 @@ def infer_image(img: Image.Image) -> dict:
     sess = get_session()
     tensor, orig_size = preprocess_pil(img)
     t0 = time.perf_counter()
-    logits = sess.run(None, {"input": tensor})[0][0]
+    ort_outs = sess.run(None, {"input": tensor})
     latency_ms = (time.perf_counter() - t0) * 1000.0
+    logits = ort_outs[0][0]
+    est_vis = None
+    est_tgt = None
+    if len(ort_outs) > 1:
+        cnt_raw = np.expm1(ort_outs[1][0])
+        est_vis = max(1, int(round(float(cnt_raw[0]))))
+        est_tgt = max(1, min(est_vis, int(round(float(cnt_raw[1])))))
 
     exp = np.exp(logits - np.max(logits))
     probs = exp / np.sum(exp)
@@ -75,6 +82,8 @@ def infer_image(img: Image.Image) -> dict:
         "confidence": round(float(probs[pred_idx]), 4),
         "probabilities": {c: round(float(probs[i]), 4) for i, c in enumerate(CLASSES)},
         "ranked": ranked,
+        "estimated_visible_students": est_vis,
+        "estimated_target_students": est_tgt,
         "inference_ms": round(latency_ms, 2),
         "original_dimensions": f"{orig_size[0]}x{orig_size[1]}",
         "preprocessed_input": f"1x3x{IMG_SIZE}x{IMG_SIZE}",
@@ -146,6 +155,8 @@ def predict_sample(image_id: str) -> dict:
     res["true_class"] = row["activity_class"]
     res["split"] = row["split"]
     res["source_type"] = row["source_type"]
+    res["true_visible_students"] = int(row["number_of_visible_students"]) if row.get("number_of_visible_students") else None
+    res["true_target_students"] = int(row["number_of_students_showing_target_activity"]) if row.get("number_of_students_showing_target_activity") else None
     res["correct"] = res["predicted_class"] == row["activity_class"]
     res["image_url"] = f"/corpus-image/{row['activity_class']}/{row['image_filename']}"
     return res

@@ -300,6 +300,13 @@
         `;
       }).join("");
 
+      const countStat = data.true_visible_students != null
+        ? `<div class="meta-stat"><span>Owner Counts (Vis / Tgt)</span><strong>${data.true_visible_students} / ${data.true_target_students}</strong></div>`
+        : `<div class="meta-stat"><span>Est. Scene Counts (Vis / Tgt)</span><strong>${data.estimated_visible_students ?? "-"} / ${data.estimated_target_students ?? "-"}</strong></div>`;
+      const estStat = data.true_visible_students != null && data.estimated_visible_students != null
+        ? `<div class="meta-stat"><span>Model Count Est. (Vis / Tgt)</span><strong>~${data.estimated_visible_students} / ~${data.estimated_target_students}</strong></div>`
+        : `<div class="meta-stat"><span>Model Input</span><strong>${data.preprocessed_input}</strong></div>`;
+
       document.getElementById("resultArea").innerHTML = `
         <div class="pred-banner">
           <div>
@@ -309,10 +316,11 @@
           <div class="pred-conf">${(data.confidence * 100).toFixed(1)}% confidence</div>
         </div>
         <div class="prob-list">${bars}</div>
-        <div class="meta-grid">
+        <div class="meta-grid" style="grid-template-columns: repeat(2, 1fr);">
           <div class="meta-stat"><span>CPU Latency</span><strong>${data.inference_ms} ms</strong></div>
           <div class="meta-stat"><span>Original Size</span><strong>${data.original_dimensions}</strong></div>
-          <div class="meta-stat"><span>Model Input</span><strong>${data.preprocessed_input}</strong></div>
+          ${countStat}
+          ${estStat}
         </div>
         <div class="notice">${data.disclaimer}</div>
       `;
@@ -351,6 +359,7 @@
           <img src="/corpus-image/${s.activity_class}/${s.image_filename}" loading="lazy" alt="${s.image_filename}" />
           <div style="margin-top:6px;font-weight:600;">${s.image_filename}</div>
           <div class="pill">${s.activity_class}</div>
+          <div style="font-size:0.72rem;color:var(--muted);margin-top:2px;">Vis: ${s.number_of_visible_students || "-"} &bull; Target: ${s.number_of_students_showing_target_activity || "-"}</div>
           <div style="font-size:0.72rem;color:var(--muted);margin-top:2px;">${s.source_type}</div>
         </div>
       `).join("");
@@ -376,13 +385,15 @@
           <td>${rep.support || 0}</td>
         </tr>`;
       }).join("");
+      const ce = cv.count_estimation || {};
       document.getElementById("metricsArea").innerHTML = `
-        <div class="meta-grid" style="grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));">
+        <div class="meta-grid" style="grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));">
           <div class="meta-stat"><span>Model Parameters</span><strong>${m.total_parameters.toLocaleString()}</strong></div>
           <div class="meta-stat"><span>ONNX Footprint</span><strong>${m.onnx_size_mb} MB</strong></div>
           <div class="meta-stat"><span>Mean CPU Inference</span><strong>${m.cpu_latency_mean_ms} ms (p95: ${m.cpu_latency_p95_ms} ms)</strong></div>
           <div class="meta-stat"><span>5-Fold Grouped CV</span><strong>${(cv.oof_accuracy*100).toFixed(1)}% (${cv.oof_correct}/${cv.oof_total})</strong></div>
           <div class="meta-stat"><span>Static Val / Test (10/10)</span><strong>${(st.val_accuracy*100).toFixed(1)}% / ${(st.test_accuracy*100).toFixed(1)}%</strong></div>
+          <div class="meta-stat"><span>Count Est. MAE (5-Fold)</span><strong>${ce.visible_mae ?? "-"} vis (r=${ce.visible_pearson_r ?? "-"})</strong></div>
         </div>
         <table>
           <thead><tr><th>Class (5-Fold OOF)</th><th>Precision</th><th>Recall</th><th>F1-Score</th><th>Support</th></tr></thead>

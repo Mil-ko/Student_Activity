@@ -1,51 +1,51 @@
-image_id,image_filename,activity_class,image_path,source_type,leakage_group,split,cv_val_fold
-attending_001,attending_001.jpg,Attending,Student_Activity_Corpus/Attending/attending_001.jpg,AI-generated photograph,grp_att_dim_b,train,1
-attending_002,attending_002.png,Attending,Student_Activity_Corpus/Attending/attending_002.png,AI-generated photograph,attending_002,train,2
-attending_003,attending_003.jpeg,Attending,Student_Activity_Corpus/Attending/attending_003.jpeg,AI-generated photograph,grp_att_room_a,train,0
-attending_004,attending_004.jpg,Attending,Student_Activity_Corpus/Attending/attending_004.jpg,AI-generated photograph,attending_004,train,3
-attending_005,attending_005.jpeg,Attending,Student_Activity_Corpus/Attending/attending_005.jpeg,AI-generated photograph,grp_att_room_a,train,0
-attending_006,attending_006.jpg,Attending,Student_Activity_Corpus/Attending/attending_006.jpg,AI-generated photograph,attending_006,val,4
-attending_007,attending_007.jpg,Attending,Student_Activity_Corpus/Attending/attending_007.jpg,AI-generated photograph,grp_att_dim_b,train,1
-attending_008,attending_008.jpg,Attending,Student_Activity_Corpus/Attending/attending_008.jpg,Real photograph (Public web),attending_008,test,3
-attending_009,attending_009.jpg,Attending,Student_Activity_Corpus/Attending/attending_009.jpg,Real photograph (Public web),attending_009,val,2
-attending_010,attending_010.jpg,Attending,Student_Activity_Corpus/Attending/attending_010.jpg,Real photograph (Public web),attending_010,test,4
-looking_back_001,looking_back_001.jpg,Looking_Back,Student_Activity_Corpus/Looking_Back/looking_back_001.jpg,AI-generated photograph,looking_back_001,train,2
-looking_back_002,looking_back_002.jpg,Looking_Back,Student_Activity_Corpus/Looking_Back/looking_back_002.jpg,AI-generated photograph,grp_lb_model_a,train,0
-looking_back_003,looking_back_003.jpg,Looking_Back,Student_Activity_Corpus/Looking_Back/looking_back_003.jpg,AI-generated photograph,looking_back_003,test,2
-looking_back_004,looking_back_004.jpg,Looking_Back,Student_Activity_Corpus/Looking_Back/looking_back_004.jpg,AI-generated photograph,grp_lb_model_a,train,0
-looking_back_005,looking_back_005.jpg,Looking_Back,Student_Activity_Corpus/Looking_Back/looking_back_005.jpg,AI-generated photograph,looking_back_005,val,3
-looking_back_006,looking_back_006.jpg,Looking_Back,Student_Activity_Corpus/Looking_Back/looking_back_006.jpg,AI-generated photograph,grp_lb_hall_b,train,1
-looking_back_007,looking_back_007.jpg,Looking_Back,Student_Activity_Corpus/Looking_Back/looking_back_007.jpg,AI-generated photograph,looking_back_007,train,3
-looking_back_008,looking_back_008.jpg,Looking_Back,Student_Activity_Corpus/Looking_Back/looking_back_008.jpg,AI-generated photograph,grp_lb_hall_b,train,1
-looking_back_009,looking_back_009.jpg,Looking_Back,Student_Activity_Corpus/Looking_Back/looking_back_009.jpg,AI-generated photograph,looking_back_009,val,4
-looking_back_010,looking_back_010.jpg,Looking_Back,Student_Activity_Corpus/Looking_Back/looking_back_010.jpg,AI-generated photograph,looking_back_010,test,4
-side_talking_001,side_talking_001.jpg,Side_Talking,Student_Activity_Corpus/Side_Talking/side_talking_001.jpg,AI-generated photograph,side_talking_001,train,1
-side_talking_002,side_talking_002.jpg,Side_Talking,Student_Activity_Corpus/Side_Talking/side_talking_002.jpg,AI-generated photograph,side_talking_002,train,2
-side_talking_003,side_talking_003.jpg,Side_Talking,Student_Activity_Corpus/Side_Talking/side_talking_003.jpg,Real photograph (Public web),side_talking_003,test,1
-side_talking_004,side_talking_004.png,Side_Talking,Student_Activity_Corpus/Side_Talking/side_talking_004.png,Real photograph (Public web),side_talking_004,train,3
-side_talking_005,side_talking_005.jpg,Side_Talking,Student_Activity_Corpus/Side_Talking/side_talking_005.jpg,Real photograph (User classroom video frame),side_talking_005,test,2
-side_talking_006,side_talking_006.jpg,Side_Talking,Student_Activity_Corpus/Side_Talking/side_talking_006.jpg,AI-generated photograph,grp_st_gem_a,train,0
-side_talking_007,side_talking_007.jpg,Side_Talking,Student_Activity_Corpus/Side_Talking/side_talking_007.jpg,Real photograph (Public web),side_talking_007,val,4
-side_talking_008,side_talking_008.jpg,Side_Talking,Student_Activity_Corpus/Side_Talking/side_talking_008.jpg,AI-generated photograph,side_talking_008,train,3
-side_talking_009,side_talking_009.jpg,Side_Talking,Student_Activity_Corpus/Side_Talking/side_talking_009.jpg,AI-generated photograph,grp_st_gem_a,train,0
-side_talking_010,side_talking_010.jpg,Side_Talking,Student_Activity_Corpus/Side_Talking/side_talking_010.jpg,AI-generated photograph,side_talking_010,val,4
-using_mobile_phone_001,using_mobile_phone_001.jpg,Using_Mobile_Phone,Student_Activity_Corpus/Using_Mobile_Phone/using_mobile_phone_001.jpg,AI-generated photograph,grp_ump_room_a,train,0
-using_mobile_phone_002,using_mobile_phone_002.jpg,Using_Mobile_Phone,Student_Activity_Corpus/Using_Mobile_Phone/using_mobile_phone_002.jpg,Real photograph (Public web),using_mobile_phone_002,train,1
-using_mobile_phone_003,using_mobile_phone_003.jpg,Using_Mobile_Phone,Student_Activity_Corpus/Using_Mobile_Phone/using_mobile_phone_003.jpg,Real photograph (Public web),using_mobile_phone_003,train,2
-using_mobile_phone_004,using_mobile_phone_004.jpg,Using_Mobile_Phone,Student_Activity_Corpus/Using_Mobile_Phone/using_mobile_phone_004.jpg,Real photograph (Public web),using_mobile_phone_004,val,1
-using_mobile_phone_005,using_mobile_phone_005.jpg,Using_Mobile_Phone,Student_Activity_Corpus/Using_Mobile_Phone/using_mobile_phone_005.jpg,Real photograph (Public web),using_mobile_phone_005,test,2
-using_mobile_phone_006,using_mobile_phone_006.jpg,Using_Mobile_Phone,Student_Activity_Corpus/Using_Mobile_Phone/using_mobile_phone_006.jpg,Real photograph (Public web),using_mobile_phone_006,train,3
-using_mobile_phone_007,using_mobile_phone_007.jpg,Using_Mobile_Phone,Student_Activity_Corpus/Using_Mobile_Phone/using_mobile_phone_007.jpg,Real photograph (Public web),using_mobile_phone_007,test,3
-using_mobile_phone_008,using_mobile_phone_008.jpg,Using_Mobile_Phone,Student_Activity_Corpus/Using_Mobile_Phone/using_mobile_phone_008.jpg,Real photograph (Public web),using_mobile_phone_008,train,4
-using_mobile_phone_009,using_mobile_phone_009.jpg,Using_Mobile_Phone,Student_Activity_Corpus/Using_Mobile_Phone/using_mobile_phone_009.jpg,Real photograph (Public web),using_mobile_phone_009,val,4
-using_mobile_phone_010,using_mobile_phone_010.jpg,Using_Mobile_Phone,Student_Activity_Corpus/Using_Mobile_Phone/using_mobile_phone_010.jpg,AI-generated photograph,grp_ump_room_a,train,0
-sleeping_001,sleeping_001.jpg,Sleeping,Student_Activity_Corpus/Sleeping/sleeping_001.jpg,AI-generated photograph,sleeping_001,train,0
-sleeping_002,sleeping_002.jpg,Sleeping,Student_Activity_Corpus/Sleeping/sleeping_002.jpg,AI-generated photograph,sleeping_002,train,1
-sleeping_003,sleeping_003.jpg,Sleeping,Student_Activity_Corpus/Sleeping/sleeping_003.jpg,AI-generated photograph,sleeping_003,train,2
-sleeping_004,sleeping_004.jpg,Sleeping,Student_Activity_Corpus/Sleeping/sleeping_004.jpg,Real photograph (Public web),sleeping_004,test,0
-sleeping_005,sleeping_005.jpg,Sleeping,Student_Activity_Corpus/Sleeping/sleeping_005.jpg,Real photograph (Public web),sleeping_005,val,1
-sleeping_006,sleeping_006.jpg,Sleeping,Student_Activity_Corpus/Sleeping/sleeping_006.jpg,Real photograph (Public web),sleeping_006,train,3
-sleeping_007,sleeping_007.jpg,Sleeping,Student_Activity_Corpus/Sleeping/sleeping_007.jpg,Real photograph (Public web),sleeping_007,train,3
-sleeping_008,sleeping_008.jpg,Sleeping,Student_Activity_Corpus/Sleeping/sleeping_008.jpg,Real photograph (Public web),sleeping_008,val,2
-sleeping_009,sleeping_009.jpg,Sleeping,Student_Activity_Corpus/Sleeping/sleeping_009.jpg,Real photograph (Public web),sleeping_009,train,4
-sleeping_010,sleeping_010.jpg,Sleeping,Student_Activity_Corpus/Sleeping/sleeping_010.jpg,Real photograph (Public web),sleeping_010,test,4
+image_id,image_filename,activity_class,image_path,source_type,number_of_visible_students,number_of_students_showing_target_activity,leakage_group,split,cv_val_fold
+attending_001,attending_001.jpg,Attending,Student_Activity_Corpus/Attending/attending_001.jpg,AI-generated photograph,10,10,grp_att_dim_b,train,1
+attending_002,attending_002.png,Attending,Student_Activity_Corpus/Attending/attending_002.png,AI-generated photograph,6,6,attending_002,train,2
+attending_003,attending_003.jpeg,Attending,Student_Activity_Corpus/Attending/attending_003.jpeg,AI-generated photograph,10,10,grp_att_room_a,train,0
+attending_004,attending_004.jpg,Attending,Student_Activity_Corpus/Attending/attending_004.jpg,AI-generated photograph,17,17,attending_004,train,3
+attending_005,attending_005.jpeg,Attending,Student_Activity_Corpus/Attending/attending_005.jpeg,AI-generated photograph,9,9,grp_att_room_a,train,0
+attending_006,attending_006.jpg,Attending,Student_Activity_Corpus/Attending/attending_006.jpg,AI-generated photograph,12,12,attending_006,val,4
+attending_007,attending_007.jpg,Attending,Student_Activity_Corpus/Attending/attending_007.jpg,AI-generated photograph,42,42,grp_att_dim_b,train,1
+attending_008,attending_008.jpg,Attending,Student_Activity_Corpus/Attending/attending_008.jpg,Real photograph (Public web),18,18,attending_008,test,3
+attending_009,attending_009.jpg,Attending,Student_Activity_Corpus/Attending/attending_009.jpg,Real photograph (Public web),4,4,attending_009,val,2
+attending_010,attending_010.jpg,Attending,Student_Activity_Corpus/Attending/attending_010.jpg,Real photograph (Public web),15,2,attending_010,test,4
+looking_back_001,looking_back_001.jpg,Looking_Back,Student_Activity_Corpus/Looking_Back/looking_back_001.jpg,AI-generated photograph,15,4,looking_back_001,train,2
+looking_back_002,looking_back_002.jpg,Looking_Back,Student_Activity_Corpus/Looking_Back/looking_back_002.jpg,AI-generated photograph,15,1,grp_lb_model_a,train,0
+looking_back_003,looking_back_003.jpg,Looking_Back,Student_Activity_Corpus/Looking_Back/looking_back_003.jpg,AI-generated photograph,24,1,looking_back_003,test,2
+looking_back_004,looking_back_004.jpg,Looking_Back,Student_Activity_Corpus/Looking_Back/looking_back_004.jpg,AI-generated photograph,15,1,grp_lb_model_a,train,0
+looking_back_005,looking_back_005.jpg,Looking_Back,Student_Activity_Corpus/Looking_Back/looking_back_005.jpg,AI-generated photograph,16,1,looking_back_005,val,3
+looking_back_006,looking_back_006.jpg,Looking_Back,Student_Activity_Corpus/Looking_Back/looking_back_006.jpg,AI-generated photograph,25,1,grp_lb_hall_b,train,1
+looking_back_007,looking_back_007.jpg,Looking_Back,Student_Activity_Corpus/Looking_Back/looking_back_007.jpg,AI-generated photograph,13,1,looking_back_007,train,3
+looking_back_008,looking_back_008.jpg,Looking_Back,Student_Activity_Corpus/Looking_Back/looking_back_008.jpg,AI-generated photograph,21,1,grp_lb_hall_b,train,1
+looking_back_009,looking_back_009.jpg,Looking_Back,Student_Activity_Corpus/Looking_Back/looking_back_009.jpg,AI-generated photograph,6,1,looking_back_009,val,4
+looking_back_010,looking_back_010.jpg,Looking_Back,Student_Activity_Corpus/Looking_Back/looking_back_010.jpg,AI-generated photograph,18,1,looking_back_010,test,4
+side_talking_001,side_talking_001.jpg,Side_Talking,Student_Activity_Corpus/Side_Talking/side_talking_001.jpg,AI-generated photograph,32,2,side_talking_001,train,1
+side_talking_002,side_talking_002.jpg,Side_Talking,Student_Activity_Corpus/Side_Talking/side_talking_002.jpg,AI-generated photograph,8,2,side_talking_002,train,2
+side_talking_003,side_talking_003.jpg,Side_Talking,Student_Activity_Corpus/Side_Talking/side_talking_003.jpg,Real photograph (Public web),7,2,side_talking_003,test,1
+side_talking_004,side_talking_004.png,Side_Talking,Student_Activity_Corpus/Side_Talking/side_talking_004.png,Real photograph (Public web),8,3,side_talking_004,train,3
+side_talking_005,side_talking_005.jpg,Side_Talking,Student_Activity_Corpus/Side_Talking/side_talking_005.jpg,Real photograph (User classroom video frame),11,2,side_talking_005,test,2
+side_talking_006,side_talking_006.jpg,Side_Talking,Student_Activity_Corpus/Side_Talking/side_talking_006.jpg,AI-generated photograph,28,2,grp_st_gem_a,train,0
+side_talking_007,side_talking_007.jpg,Side_Talking,Student_Activity_Corpus/Side_Talking/side_talking_007.jpg,Real photograph (Public web),2,2,side_talking_007,val,4
+side_talking_008,side_talking_008.jpg,Side_Talking,Student_Activity_Corpus/Side_Talking/side_talking_008.jpg,AI-generated photograph,27,2,side_talking_008,train,3
+side_talking_009,side_talking_009.jpg,Side_Talking,Student_Activity_Corpus/Side_Talking/side_talking_009.jpg,AI-generated photograph,32,2,grp_st_gem_a,train,0
+side_talking_010,side_talking_010.jpg,Side_Talking,Student_Activity_Corpus/Side_Talking/side_talking_010.jpg,AI-generated photograph,42,2,side_talking_010,val,4
+using_mobile_phone_001,using_mobile_phone_001.jpg,Using_Mobile_Phone,Student_Activity_Corpus/Using_Mobile_Phone/using_mobile_phone_001.jpg,AI-generated photograph,8,1,grp_ump_room_a,train,0
+using_mobile_phone_002,using_mobile_phone_002.jpg,Using_Mobile_Phone,Student_Activity_Corpus/Using_Mobile_Phone/using_mobile_phone_002.jpg,Real photograph (Public web),7,1,using_mobile_phone_002,train,1
+using_mobile_phone_003,using_mobile_phone_003.jpg,Using_Mobile_Phone,Student_Activity_Corpus/Using_Mobile_Phone/using_mobile_phone_003.jpg,Real photograph (Public web),4,1,using_mobile_phone_003,train,2
+using_mobile_phone_004,using_mobile_phone_004.jpg,Using_Mobile_Phone,Student_Activity_Corpus/Using_Mobile_Phone/using_mobile_phone_004.jpg,Real photograph (Public web),2,1,using_mobile_phone_004,val,1
+using_mobile_phone_005,using_mobile_phone_005.jpg,Using_Mobile_Phone,Student_Activity_Corpus/Using_Mobile_Phone/using_mobile_phone_005.jpg,Real photograph (Public web),3,1,using_mobile_phone_005,test,2
+using_mobile_phone_006,using_mobile_phone_006.jpg,Using_Mobile_Phone,Student_Activity_Corpus/Using_Mobile_Phone/using_mobile_phone_006.jpg,Real photograph (Public web),2,1,using_mobile_phone_006,train,3
+using_mobile_phone_007,using_mobile_phone_007.jpg,Using_Mobile_Phone,Student_Activity_Corpus/Using_Mobile_Phone/using_mobile_phone_007.jpg,Real photograph (Public web),2,2,using_mobile_phone_007,test,3
+using_mobile_phone_008,using_mobile_phone_008.jpg,Using_Mobile_Phone,Student_Activity_Corpus/Using_Mobile_Phone/using_mobile_phone_008.jpg,Real photograph (Public web),3,3,using_mobile_phone_008,train,4
+using_mobile_phone_009,using_mobile_phone_009.jpg,Using_Mobile_Phone,Student_Activity_Corpus/Using_Mobile_Phone/using_mobile_phone_009.jpg,Real photograph (Public web),14,4,using_mobile_phone_009,val,4
+using_mobile_phone_010,using_mobile_phone_010.jpg,Using_Mobile_Phone,Student_Activity_Corpus/Using_Mobile_Phone/using_mobile_phone_010.jpg,AI-generated photograph,15,1,grp_ump_room_a,train,0
+sleeping_001,sleeping_001.jpg,Sleeping,Student_Activity_Corpus/Sleeping/sleeping_001.jpg,AI-generated photograph,8,1,sleeping_001,train,0
+sleeping_002,sleeping_002.jpg,Sleeping,Student_Activity_Corpus/Sleeping/sleeping_002.jpg,AI-generated photograph,31,1,sleeping_002,train,1
+sleeping_003,sleeping_003.jpg,Sleeping,Student_Activity_Corpus/Sleeping/sleeping_003.jpg,AI-generated photograph,2,1,sleeping_003,train,2
+sleeping_004,sleeping_004.jpg,Sleeping,Student_Activity_Corpus/Sleeping/sleeping_004.jpg,Real photograph (Public web),1,1,sleeping_004,test,0
+sleeping_005,sleeping_005.jpg,Sleeping,Student_Activity_Corpus/Sleeping/sleeping_005.jpg,Real photograph (Public web),2,1,sleeping_005,val,1
+sleeping_006,sleeping_006.jpg,Sleeping,Student_Activity_Corpus/Sleeping/sleeping_006.jpg,Real photograph (Public web),3,2,sleeping_006,train,3
+sleeping_007,sleeping_007.jpg,Sleeping,Student_Activity_Corpus/Sleeping/sleeping_007.jpg,Real photograph (Public web),7,3,sleeping_007,train,3
+sleeping_008,sleeping_008.jpg,Sleeping,Student_Activity_Corpus/Sleeping/sleeping_008.jpg,Real photograph (Public web),2,1,sleeping_008,val,2
+sleeping_009,sleeping_009.jpg,Sleeping,Student_Activity_Corpus/Sleeping/sleeping_009.jpg,Real photograph (Public web),1,1,sleeping_009,train,4
+sleeping_010,sleeping_010.jpg,Sleeping,Student_Activity_Corpus/Sleeping/sleeping_010.jpg,Real photograph (Public web),3,1,sleeping_010,test,4

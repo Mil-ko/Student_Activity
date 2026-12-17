@@ -106,7 +106,7 @@ CRITICAL ACCURACY & EVIDENCE RULES:
   * "Weak Evidence": Assigned activity is plausible but evidence is indirect, low-resolution, partially occluded, passive, or overly subtle.
   * "Contradictory / Ambiguous": Primary visual cues conflict with `{cls}`, depict an unrelated setting, look closer to another class (e.g. `Looking_Back` vs. `Side_Talking` or students passively looking at a shared laptop rather than talking), or contain mixed dominant activities.
 - If `class_consistency_status` is "Weak Evidence" or "Contradictory / Ambiguous", or if the target activity has notable occlusion, multi-class interference, or ambiguity, you MUST set `needs_manual_review: true` and explain the exact reason concisely in `ambiguities_or_limitations`, `class_consistency_assessment`, and `manual_review_reason`.
-- Do NOT modify any image file or `metadata.csv`. Do NOT invent bounding boxes.
+- Do NOT modify any image file, `metadata.csv`, or `Student_Activity_Corpus/student_activity_dataset.csv` (the owner-corrected `number_of_visible_students` and `number_of_students_showing_target_activity` CSV columns are authoritative and must never be overwritten). Do NOT invent bounding boxes.
 - Set `image_filename` to `{image_path.name}` and `assigned_class` to `{cls}`.
 - Set `manual_review_reason` to "" (empty string) when `needs_manual_review` is `false`.
 """

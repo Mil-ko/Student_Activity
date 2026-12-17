@@ -1,5 +1,8 @@
 # Dataset Limitations and Uncertainties
 
+> [!NOTE]
+> **Post-v3 & Owner Count Update (`50/50` Approved & Authoritative Integer Counts):** Since this Phase-1 limitation baseline was compiled, all `9` problematic images were replaced (`50/50 approved`, `0` flagged for visual review) and the dataset owner manually reviewed all `50` images and replaced every uncertain student count in [student_activity_dataset.csv](../Student_Activity_Corpus/student_activity_dataset.csv) with exact integer counts (`628` visible students, `193` target-activity students; **`0` remaining uncertain count cells in CSV**). Historical Phase-1 counts are preserved below for audit traceability; remaining active limitations (small sample `n = 50`, `16` unknown-license web images, and `1` `Weak Evidence` record) are summarized in [README.md](../README.md) and [Dataset_Report.pdf](../Student_Activity_Corpus/Dataset_Report.pdf).
+
 This document consolidates every verified limitation, uncertainty, source bias, leakage cluster, and unresolved metadata gap identified across [FINAL_CSV_VALIDATION_REPORT.md](../audit/FINAL_CSV_VALIDATION_REPORT.md), [MANUAL_REVIEW_RESULTS.md](../audit/MANUAL_REVIEW_RESULTS.md), [METADATA_AUDIT_REPORT.md](../audit/METADATA_AUDIT_REPORT.md), [METADATA_COMPLETENESS_REPORT.md](../audit/METADATA_COMPLETENESS_REPORT.md), and [PRE_TRAINING_READINESS.md](../audit/PRE_TRAINING_READINESS.md).
 
 ---

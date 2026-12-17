@@ -1,6 +1,7 @@
 {
-  "backbone": "MobileNetV3-Small (ImageNet pretrained, frozen 1024-d L2-normalized features + closed-form L2 Ridge head)",
+  "backbone": "MobileNetV3-Small (ImageNet pretrained, frozen 1024-d L2-normalized features + dual L2 Ridge heads)",
   "input_resolution": "224x224",
+  "dataset_csv_sha256": "dd89c8e74f30f449f5911ce1245f63e023b1604e60132bf9da8ee615100f8331",
   "classes": [
     "Attending",
     "Looking_Back",
@@ -10,16 +11,49 @@
   ],
   "hyperparameters": {
     "ridge_lambda": 2.0,
+    "count_vis_lambda": 1.0,
+    "count_tgt_lambda": 2.0,
     "logit_temperature": 4.5,
     "train_augmentation": "original + horizontal_flip"
   },
-  "total_parameters": 1522981,
-  "head_parameters": 5125,
-  "pytorch_size_mb": 5.939,
-  "onnx_size_mb": 5.819,
+  "total_parameters": 1525031,
+  "head_parameters": 7175,
+  "pytorch_size_mb": 5.948,
+  "onnx_size_mb": 5.827,
   "onnx_max_logit_diff": 5.2e-06,
-  "cpu_latency_mean_ms": 2.73,
-  "cpu_latency_p95_ms": 3.3,
+  "onnx_max_count_diff": 2.1e-06,
+  "cpu_latency_mean_ms": 3.0,
+  "cpu_latency_p95_ms": 3.69,
+  "owner_verified_count_summary": {
+    "total_visible_students": 628,
+    "total_target_students": 193,
+    "visible_min": 1,
+    "visible_max": 42,
+    "visible_mean": 12.56,
+    "target_mean": 3.86,
+    "per_class": {
+      "Attending": {
+        "visible_sum": 143,
+        "target_sum": 130
+      },
+      "Looking_Back": {
+        "visible_sum": 168,
+        "target_sum": 13
+      },
+      "Side_Talking": {
+        "visible_sum": 197,
+        "target_sum": 21
+      },
+      "Using_Mobile_Phone": {
+        "visible_sum": 60,
+        "target_sum": 16
+      },
+      "Sleeping": {
+        "visible_sum": 60,
+        "target_sum": 13
+      }
+    }
+  },
   "grouped_5fold_cv": {
     "oof_accuracy": 0.6,
     "oof_correct": 30,
@@ -143,6 +177,29 @@
         "support": 50.0
       }
     },
+    "density_stratified_accuracy": {
+      "small_1_to_5": {
+        "count": 15,
+        "correct": 12,
+        "accuracy": 0.8
+      },
+      "medium_6_to_15": {
+        "count": 21,
+        "correct": 10,
+        "accuracy": 0.4762
+      },
+      "large_16_plus": {
+        "count": 14,
+        "correct": 8,
+        "accuracy": 0.5714
+      }
+    },
+    "count_estimation": {
+      "visible_mae": 4.87,
+      "visible_pearson_r": 0.766,
+      "target_mae": 2.84,
+      "target_pearson_r": 0.339
+    },
     "oof_predictions": [
       {
         "image_id": "attending_003",
@@ -155,7 +212,11 @@
           "Side_Talking": 0.1225,
           "Using_Mobile_Phone": 0.09,
           "Sleeping": 0.0873
-        }
+        },
+        "true_visible_students": 10,
+        "true_target_students": 10,
+        "est_visible_students": 16.86,
+        "est_target_students": 4.23
       },
       {
         "image_id": "attending_005",
@@ -168,7 +229,11 @@
           "Side_Talking": 0.0859,
           "Using_Mobile_Phone": 0.0653,
           "Sleeping": 0.0852
-        }
+        },
+        "true_visible_students": 9,
+        "true_target_students": 9,
+        "est_visible_students": 18.02,
+        "est_target_students": 4.03
       },
       {
         "image_id": "looking_back_002",
@@ -181,7 +246,11 @@
           "Side_Talking": 0.1089,
           "Using_Mobile_Phone": 0.1373,
           "Sleeping": 0.1557
-        }
+        },
+        "true_visible_students": 15,
+        "true_target_students": 1,
+        "est_visible_students": 12.27,
+        "est_target_students": 2.93
       },
       {
         "image_id": "looking_back_004",
@@ -194,7 +263,11 @@
           "Side_Talking": 0.1599,
           "Using_Mobile_Phone": 0.0787,
           "Sleeping": 0.1122
-        }
+        },
+        "true_visible_students": 15,
+        "true_target_students": 1,
+        "est_visible_students": 12.75,
+        "est_target_students": 3.26
       },
       {
         "image_id": "side_talking_006",
@@ -207,7 +280,11 @@
           "Side_Talking": 0.316,
           "Using_Mobile_Phone": 0.1102,
           "Sleeping": 0.1006
-        }
+        },
+        "true_visible_students": 28,
+        "true_target_students": 2,
+        "est_visible_students": 20.8,
+        "est_target_students": 2.64
       },
       {
         "image_id": "side_talking_009",
@@ -220,7 +297,11 @@
           "Side_Talking": 0.3695,
           "Using_Mobile_Phone": 0.084,
           "Sleeping": 0.1174
-        }
+        },
+        "true_visible_students": 32,
+        "true_target_students": 2,
+        "est_visible_students": 17.88,
+        "est_target_students": 3.19
       },
       {
         "image_id": "using_mobile_phone_001",
@@ -233,7 +314,11 @@
           "Side_Talking": 0.0858,
           "Using_Mobile_Phone": 0.138,
           "Sleeping": 0.3826
-        }
+        },
+        "true_visible_students": 8,
+        "true_target_students": 1,
+        "est_visible_students": 5.43,
+        "est_target_students": 1.44
       },
       {
         "image_id": "using_mobile_phone_010",
@@ -246,7 +331,11 @@
           "Side_Talking": 0.1676,
           "Using_Mobile_Phone": 0.1503,
           "Sleeping": 0.1942
-        }
+        },
+        "true_visible_students": 15,
+        "true_target_students": 1,
+        "est_visible_students": 10.11,
+        "est_target_students": 1.78
       },
       {
         "image_id": "sleeping_001",
@@ -259,7 +348,11 @@
           "Side_Talking": 0.1006,
           "Using_Mobile_Phone": 0.0831,
           "Sleeping": 0.3849
-        }
+        },
+        "true_visible_students": 8,
+        "true_target_students": 1,
+        "est_visible_students": 9.25,
+        "est_target_students": 2.0
       },
       {
         "image_id": "sleeping_004",
@@ -272,7 +365,11 @@
           "Side_Talking": 0.0933,
           "Using_Mobile_Phone": 0.1922,
           "Sleeping": 0.5433
-        }
+        },
+        "true_visible_students": 1,
+        "true_target_students": 1,
+        "est_visible_students": 2.7,
+        "est_target_students": 1.56
       },
       {
         "image_id": "attending_001",
@@ -285,7 +382,11 @@
           "Side_Talking": 0.2786,
           "Using_Mobile_Phone": 0.0948,
           "Sleeping": 0.1372
-        }
+        },
+        "true_visible_students": 10,
+        "true_target_students": 10,
+        "est_visible_students": 12.4,
+        "est_target_students": 2.82
       },
       {
         "image_id": "attending_007",
@@ -298,7 +399,11 @@
           "Side_Talking": 0.0925,
           "Using_Mobile_Phone": 0.0709,
           "Sleeping": 0.1136
-        }
+        },
+        "true_visible_students": 42,
+        "true_target_students": 42,
+        "est_visible_students": 10.08,
+        "est_target_students": 3.71
       },
       {
         "image_id": "looking_back_006",
@@ -311,7 +416,11 @@
           "Side_Talking": 0.1298,
           "Using_Mobile_Phone": 0.0708,
           "Sleeping": 0.0705
-        }
+        },
+        "true_visible_students": 25,
+        "true_target_students": 1,
+        "est_visible_students": 17.55,
+        "est_target_students": 3.45
       },
       {
         "image_id": "looking_back_008",
@@ -324,7 +433,11 @@
           "Side_Talking": 0.2576,
           "Using_Mobile_Phone": 0.1201,
           "Sleeping": 0.1112
-        }
+        },
+        "true_visible_students": 21,
+        "true_target_students": 1,
+        "est_visible_students": 14.58,
+        "est_target_students": 2.64
       },
       {
         "image_id": "side_talking_001",
@@ -337,7 +450,11 @@
           "Side_Talking": 0.3344,
           "Using_Mobile_Phone": 0.1525,
           "Sleeping": 0.1343
-        }
+        },
+        "true_visible_students": 32,
+        "true_target_students": 2,
+        "est_visible_students": 20.8,
+        "est_target_students": 1.91
       },
       {
         "image_id": "side_talking_003",
@@ -350,7 +467,11 @@
           "Side_Talking": 0.2109,
           "Using_Mobile_Phone": 0.1327,
           "Sleeping": 0.1255
-        }
+        },
+        "true_visible_students": 7,
+        "true_target_students": 2,
+        "est_visible_students": 12.04,
+        "est_target_students": 3.74
       },
       {
         "image_id": "using_mobile_phone_002",
@@ -363,7 +484,11 @@
           "Side_Talking": 0.2239,
           "Using_Mobile_Phone": 0.436,
           "Sleeping": 0.0975
-        }
+        },
+        "true_visible_students": 7,
+        "true_target_students": 1,
+        "est_visible_students": 5.48,
+        "est_target_students": 1.9
       },
       {
         "image_id": "using_mobile_phone_004",
@@ -376,7 +501,11 @@
           "Side_Talking": 0.1883,
           "Using_Mobile_Phone": 0.3935,
           "Sleeping": 0.182
-        }
+        },
+        "true_visible_students": 2,
+        "true_target_students": 1,
+        "est_visible_students": 5.3,
+        "est_target_students": 2.12
       },
       {
         "image_id": "sleeping_002",
@@ -389,7 +518,11 @@
           "Side_Talking": 0.2905,
           "Using_Mobile_Phone": 0.0948,
           "Sleeping": 0.1052
-        }
+        },
+        "true_visible_students": 31,
+        "true_target_students": 1,
+        "est_visible_students": 21.24,
+        "est_target_students": 2.68
       },
       {
         "image_id": "sleeping_005",
@@ -402,7 +535,11 @@
           "Side_Talking": 0.1056,
           "Using_Mobile_Phone": 0.2067,
           "Sleeping": 0.5262
-        }
+        },
+        "true_visible_students": 2,
+        "true_target_students": 1,
+        "est_visible_students": 4.99,
+        "est_target_students": 1.65
       },
       {
         "image_id": "attending_002",
@@ -415,7 +552,11 @@
           "Side_Talking": 0.1968,
           "Using_Mobile_Phone": 0.5228,
           "Sleeping": 0.0902
-        }
+        },
+        "true_visible_students": 6,
+        "true_target_students": 6,
+        "est_visible_students": 5.92,
+        "est_target_students": 2.27
       },
       {
         "image_id": "attending_009",
@@ -428,7 +569,11 @@
           "Side_Talking": 0.2195,
           "Using_Mobile_Phone": 0.4071,
           "Sleeping": 0.1228
-        }
+        },
+        "true_visible_students": 4,
+        "true_target_students": 4,
+        "est_visible_students": 4.71,
+        "est_target_students": 1.74
       },
       {
         "image_id": "looking_back_001",
@@ -441,7 +586,11 @@
           "Side_Talking": 0.1149,
           "Using_Mobile_Phone": 0.1032,
           "Sleeping": 0.0875
-        }
+        },
+        "true_visible_students": 15,
+        "true_target_students": 4,
+        "est_visible_students": 15.39,
+        "est_target_students": 2.85
       },
       {
         "image_id": "looking_back_003",
@@ -454,7 +603,11 @@
           "Side_Talking": 0.1855,
           "Using_Mobile_Phone": 0.3057,
           "Sleeping": 0.2487
-        }
+        },
+        "true_visible_students": 24,
+        "true_target_students": 1,
+        "est_visible_students": 10.17,
+        "est_target_students": 1.84
       },
       {
         "image_id": "side_talking_002",
@@ -467,7 +620,11 @@
           "Side_Talking": 0.1605,
           "Using_Mobile_Phone": 0.5082,
           "Sleeping": 0.076
-        }
+        },
+        "true_visible_students": 8,
+        "true_target_students": 2,
+        "est_visible_students": 5.79,
+        "est_target_students": 1.78
       },
       {
         "image_id": "side_talking_005",
@@ -480,7 +637,11 @@
           "Side_Talking": 0.118,
           "Using_Mobile_Phone": 0.274,
           "Sleeping": 0.2793
-        }
+        },
+        "true_visible_students": 11,
+        "true_target_students": 2,
+        "est_visible_students": 5.0,
+        "est_target_students": 2.62
       },
       {
         "image_id": "using_mobile_phone_003",
@@ -493,7 +654,11 @@
           "Side_Talking": 0.2719,
           "Using_Mobile_Phone": 0.5198,
           "Sleeping": 0.1011
-        }
+        },
+        "true_visible_students": 4,
+        "true_target_students": 1,
+        "est_visible_students": 4.59,
+        "est_target_students": 1.51
       },
       {
         "image_id": "using_mobile_phone_005",
@@ -506,7 +671,11 @@
           "Side_Talking": 0.1314,
           "Using_Mobile_Phone": 0.5021,
           "Sleeping": 0.2385
-        }
+        },
+        "true_visible_students": 3,
+        "true_target_students": 1,
+        "est_visible_students": 3.48,
+        "est_target_students": 1.73
       },
       {
         "image_id": "sleeping_003",
@@ -519,7 +688,11 @@
           "Side_Talking": 0.1115,
           "Using_Mobile_Phone": 0.2156,
           "Sleeping": 0.325
-        }
+        },
+        "true_visible_students": 2,
+        "true_target_students": 1,
+        "est_visible_students": 4.23,
+        "est_target_students": 1.5
       },
       {
         "image_id": "sleeping_008",
@@ -532,7 +705,11 @@
           "Side_Talking": 0.0799,
           "Using_Mobile_Phone": 0.149,
           "Sleeping": 0.6422
-        }
+        },
+        "true_visible_students": 2,
+        "true_target_students": 1,
+        "est_visible_students": 3.22,
+        "est_target_students": 1.52
       },
       {
         "image_id": "attending_004",
@@ -545,7 +722,11 @@
           "Side_Talking": 0.2438,
           "Using_Mobile_Phone": 0.0671,
           "Sleeping": 0.1195
-        }
+        },
+        "true_visible_students": 17,
+        "true_target_students": 17,
+        "est_visible_students": 15.38,
+        "est_target_students": 2.8
       },
       {
         "image_id": "attending_008",
@@ -558,7 +739,11 @@
           "Side_Talking": 0.2588,
           "Using_Mobile_Phone": 0.1389,
           "Sleeping": 0.175
-        }
+        },
+        "true_visible_students": 18,
+        "true_target_students": 18,
+        "est_visible_students": 10.26,
+        "est_target_students": 2.16
       },
       {
         "image_id": "looking_back_005",
@@ -571,7 +756,11 @@
           "Side_Talking": 0.1428,
           "Using_Mobile_Phone": 0.0798,
           "Sleeping": 0.0717
-        }
+        },
+        "true_visible_students": 16,
+        "true_target_students": 1,
+        "est_visible_students": 19.69,
+        "est_target_students": 4.38
       },
       {
         "image_id": "looking_back_007",
@@ -584,7 +773,11 @@
           "Side_Talking": 0.1649,
           "Using_Mobile_Phone": 0.1242,
           "Sleeping": 0.1987
-        }
+        },
+        "true_visible_students": 13,
+        "true_target_students": 1,
+        "est_visible_students": 10.92,
+        "est_target_students": 3.27
       },
       {
         "image_id": "side_talking_004",
@@ -597,7 +790,11 @@
           "Side_Talking": 0.1711,
           "Using_Mobile_Phone": 0.2164,
           "Sleeping": 0.1145
-        }
+        },
+        "true_visible_students": 8,
+        "true_target_students": 3,
+        "est_visible_students": 6.63,
+        "est_target_students": 3.05
       },
       {
         "image_id": "side_talking_008",
@@ -610,7 +807,11 @@
           "Side_Talking": 0.5722,
           "Using_Mobile_Phone": 0.0772,
           "Sleeping": 0.1066
-        }
+        },
+        "true_visible_students": 27,
+        "true_target_students": 2,
+        "est_visible_students": 16.47,
+        "est_target_students": 2.09
       },
       {
         "image_id": "using_mobile_phone_006",
@@ -623,7 +824,11 @@
           "Side_Talking": 0.235,
           "Using_Mobile_Phone": 0.361,
           "Sleeping": 0.2189
-        }
+        },
+        "true_visible_students": 2,
+        "true_target_students": 1,
+        "est_visible_students": 4.23,
+        "est_target_students": 1.22
       },
       {
         "image_id": "using_mobile_phone_007",
@@ -636,7 +841,11 @@
           "Side_Talking": 0.2058,
           "Using_Mobile_Phone": 0.2811,
           "Sleeping": 0.2232
-        }
+        },
+        "true_visible_students": 2,
+        "true_target_students": 2,
+        "est_visible_students": 3.7,
+        "est_target_students": 1.8
       },
       {
         "image_id": "sleeping_006",
@@ -649,7 +858,11 @@
           "Side_Talking": 0.0938,
           "Using_Mobile_Phone": 0.0738,
           "Sleeping": 0.371
-        }
+        },
+        "true_visible_students": 3,
+        "true_target_students": 2,
+        "est_visible_students": 4.59,
+        "est_target_students": 2.75
       },
       {
         "image_id": "sleeping_007",
@@ -662,7 +875,11 @@
           "Side_Talking": 0.1559,
           "Using_Mobile_Phone": 0.1581,
           "Sleeping": 0.4094
-        }
+        },
+        "true_visible_students": 7,
+        "true_target_students": 3,
+        "est_visible_students": 5.7,
+        "est_target_students": 2.25
       },
       {
         "image_id": "attending_006",
@@ -675,7 +892,11 @@
           "Side_Talking": 0.2045,
           "Using_Mobile_Phone": 0.0417,
           "Sleeping": 0.0726
-        }
+        },
+        "true_visible_students": 12,
+        "true_target_students": 12,
+        "est_visible_students": 21.51,
+        "est_target_students": 3.36
       },
       {
         "image_id": "attending_010",
@@ -688,7 +909,11 @@
           "Side_Talking": 0.1849,
           "Using_Mobile_Phone": 0.1083,
           "Sleeping": 0.1347
-        }
+        },
+        "true_visible_students": 15,
+        "true_target_students": 2,
+        "est_visible_students": 13.7,
+        "est_target_students": 3.41
       },
       {
         "image_id": "looking_back_009",
@@ -701,7 +926,11 @@
           "Side_Talking": 0.1077,
           "Using_Mobile_Phone": 0.2338,
           "Sleeping": 0.2725
-        }
+        },
+        "true_visible_students": 6,
+        "true_target_students": 1,
+        "est_visible_students": 6.33,
+        "est_target_students": 1.75
       },
       {
         "image_id": "looking_back_010",
@@ -714,7 +943,11 @@
           "Side_Talking": 0.2151,
           "Using_Mobile_Phone": 0.0786,
           "Sleeping": 0.1211
-        }
+        },
+        "true_visible_students": 18,
+        "true_target_students": 1,
+        "est_visible_students": 19.56,
+        "est_target_students": 3.48
       },
       {
         "image_id": "side_talking_007",
@@ -727,7 +960,11 @@
           "Side_Talking": 0.095,
           "Using_Mobile_Phone": 0.4986,
           "Sleeping": 0.1331
-        }
+        },
+        "true_visible_students": 2,
+        "true_target_students": 2,
+        "est_visible_students": 4.39,
+        "est_target_students": 2.55
       },
       {
         "image_id": "side_talking_010",
@@ -740,7 +977,11 @@
           "Side_Talking": 0.3313,
           "Using_Mobile_Phone": 0.1203,
           "Sleeping": 0.0873
-        }
+        },
+        "true_visible_students": 42,
+        "true_target_students": 2,
+        "est_visible_students": 25.2,
+        "est_target_students": 2.3
       },
       {
         "image_id": "using_mobile_phone_008",
@@ -753,7 +994,11 @@
           "Side_Talking": 0.1058,
           "Using_Mobile_Phone": 0.348,
           "Sleeping": 0.162
-        }
+        },
+        "true_visible_students": 3,
+        "true_target_students": 3,
+        "est_visible_students": 7.22,
+        "est_target_students": 2.28
       },
       {
         "image_id": "using_mobile_phone_009",
@@ -766,7 +1011,11 @@
           "Side_Talking": 0.2759,
           "Using_Mobile_Phone": 0.358,
           "Sleeping": 0.087
-        }
+        },
+        "true_visible_students": 14,
+        "true_target_students": 4,
+        "est_visible_students": 8.04,
+        "est_target_students": 2.3
       },
       {
         "image_id": "sleeping_009",
@@ -779,7 +1028,11 @@
           "Side_Talking": 0.0963,
           "Using_Mobile_Phone": 0.3213,
           "Sleeping": 0.4649
-        }
+        },
+        "true_visible_students": 1,
+        "true_target_students": 1,
+        "est_visible_students": 3.48,
+        "est_target_students": 1.54
       },
       {
         "image_id": "sleeping_010",
@@ -792,7 +1045,11 @@
           "Side_Talking": 0.1025,
           "Using_Mobile_Phone": 0.599,
           "Sleeping": 0.0958
-        }
+        },
+        "true_visible_students": 3,
+        "true_target_students": 1,
+        "est_visible_students": 5.99,
+        "est_target_students": 1.95
       }
     ]
   },
@@ -804,6 +1061,18 @@
     "test_correct": 5,
     "val_accuracy": 0.5,
     "test_accuracy": 0.5,
+    "val_count_estimation": {
+      "visible_mae": 5.24,
+      "visible_pearson_r": 0.829,
+      "target_mae": 1.96,
+      "target_pearson_r": 0.406
+    },
+    "test_count_estimation": {
+      "visible_mae": 3.98,
+      "visible_pearson_r": 0.754,
+      "target_mae": 2.42,
+      "target_pearson_r": 0.059
+    },
     "test_confusion_matrix": [
       [
         1,
@@ -853,7 +1122,11 @@
           "Side_Talking": 0.2346,
           "Using_Mobile_Phone": 0.0643,
           "Sleeping": 0.1167
-        }
+        },
+        "true_visible_students": 12,
+        "true_target_students": 12,
+        "est_visible_students": 19.06,
+        "est_target_students": 3.63
       },
       {
         "image_id": "attending_009",
@@ -866,7 +1139,11 @@
           "Side_Talking": 0.2115,
           "Using_Mobile_Phone": 0.4107,
           "Sleeping": 0.14
-        }
+        },
+        "true_visible_students": 4,
+        "true_target_students": 4,
+        "est_visible_students": 5.7,
+        "est_target_students": 1.76
       },
       {
         "image_id": "looking_back_005",
@@ -879,7 +1156,11 @@
           "Side_Talking": 0.1799,
           "Using_Mobile_Phone": 0.0985,
           "Sleeping": 0.0767
-        }
+        },
+        "true_visible_students": 16,
+        "true_target_students": 1,
+        "est_visible_students": 20.51,
+        "est_target_students": 4.38
       },
       {
         "image_id": "looking_back_009",
@@ -892,7 +1173,11 @@
           "Side_Talking": 0.1185,
           "Using_Mobile_Phone": 0.2606,
           "Sleeping": 0.2645
-        }
+        },
+        "true_visible_students": 6,
+        "true_target_students": 1,
+        "est_visible_students": 7.17,
+        "est_target_students": 1.83
       },
       {
         "image_id": "side_talking_007",
@@ -905,7 +1190,11 @@
           "Side_Talking": 0.1247,
           "Using_Mobile_Phone": 0.443,
           "Sleeping": 0.1745
-        }
+        },
+        "true_visible_students": 2,
+        "true_target_students": 2,
+        "est_visible_students": 4.96,
+        "est_target_students": 2.48
       },
       {
         "image_id": "side_talking_010",
@@ -918,7 +1207,11 @@
           "Side_Talking": 0.3812,
           "Using_Mobile_Phone": 0.1636,
           "Sleeping": 0.0915
-        }
+        },
+        "true_visible_students": 42,
+        "true_target_students": 2,
+        "est_visible_students": 22.84,
+        "est_target_students": 2.47
       },
       {
         "image_id": "using_mobile_phone_004",
@@ -931,7 +1224,11 @@
           "Side_Talking": 0.1554,
           "Using_Mobile_Phone": 0.5105,
           "Sleeping": 0.1438
-        }
+        },
+        "true_visible_students": 2,
+        "true_target_students": 1,
+        "est_visible_students": 6.06,
+        "est_target_students": 1.82
       },
       {
         "image_id": "using_mobile_phone_009",
@@ -944,7 +1241,11 @@
           "Side_Talking": 0.2081,
           "Using_Mobile_Phone": 0.3461,
           "Sleeping": 0.1252
-        }
+        },
+        "true_visible_students": 14,
+        "true_target_students": 4,
+        "est_visible_students": 8.59,
+        "est_target_students": 2.48
       },
       {
         "image_id": "sleeping_005",
@@ -957,7 +1258,11 @@
           "Side_Talking": 0.1116,
           "Using_Mobile_Phone": 0.232,
           "Sleeping": 0.4915
-        }
+        },
+        "true_visible_students": 2,
+        "true_target_students": 1,
+        "est_visible_students": 6.31,
+        "est_target_students": 1.9
       },
       {
         "image_id": "sleeping_008",
@@ -970,7 +1275,11 @@
           "Side_Talking": 0.0869,
           "Using_Mobile_Phone": 0.1838,
           "Sleeping": 0.5913
-        }
+        },
+        "true_visible_students": 2,
+        "true_target_students": 1,
+        "est_visible_students": 4.03,
+        "est_target_students": 1.63
       }
     ],
     "test_predictions": [
@@ -985,7 +1294,11 @@
           "Side_Talking": 0.1614,
           "Using_Mobile_Phone": 0.168,
           "Sleeping": 0.26
-        }
+        },
+        "true_visible_students": 18,
+        "true_target_students": 18,
+        "est_visible_students": 10.84,
+        "est_target_students": 2.44
       },
       {
         "image_id": "attending_010",
@@ -998,7 +1311,11 @@
           "Side_Talking": 0.154,
           "Using_Mobile_Phone": 0.1285,
           "Sleeping": 0.162
-        }
+        },
+        "true_visible_students": 15,
+        "true_target_students": 2,
+        "est_visible_students": 13.66,
+        "est_target_students": 3.49
       },
       {
         "image_id": "looking_back_003",
@@ -1011,7 +1328,11 @@
           "Side_Talking": 0.1973,
           "Using_Mobile_Phone": 0.2739,
           "Sleeping": 0.2731
-        }
+        },
+        "true_visible_students": 24,
+        "true_target_students": 1,
+        "est_visible_students": 10.82,
+        "est_target_students": 1.66
       },
       {
         "image_id": "looking_back_010",
@@ -1024,7 +1345,11 @@
           "Side_Talking": 0.2185,
           "Using_Mobile_Phone": 0.0832,
           "Sleeping": 0.144
-        }
+        },
+        "true_visible_students": 18,
+        "true_target_students": 1,
+        "est_visible_students": 18.89,
+        "est_target_students": 3.26
       },
       {
         "image_id": "side_talking_003",
@@ -1037,7 +1362,11 @@
           "Side_Talking": 0.2471,
           "Using_Mobile_Phone": 0.1165,
           "Sleeping": 0.2276
-        }
+        },
+        "true_visible_students": 7,
+        "true_target_students": 2,
+        "est_visible_students": 11.41,
+        "est_target_students": 2.79
       },
       {
         "image_id": "side_talking_005",
@@ -1050,7 +1379,11 @@
           "Side_Talking": 0.1126,
           "Using_Mobile_Phone": 0.2323,
           "Sleeping": 0.3294
-        }
+        },
+        "true_visible_students": 11,
+        "true_target_students": 2,
+        "est_visible_students": 5.95,
+        "est_target_students": 2.39
       },
       {
         "image_id": "using_mobile_phone_005",
@@ -1063,7 +1396,11 @@
           "Side_Talking": 0.1191,
           "Using_Mobile_Phone": 0.5499,
           "Sleeping": 0.183
-        }
+        },
+        "true_visible_students": 3,
+        "true_target_students": 1,
+        "est_visible_students": 4.08,
+        "est_target_students": 1.92
       },
       {
         "image_id": "using_mobile_phone_007",
@@ -1076,7 +1413,11 @@
           "Side_Talking": 0.1666,
           "Using_Mobile_Phone": 0.334,
           "Sleeping": 0.2683
-        }
+        },
+        "true_visible_students": 2,
+        "true_target_students": 2,
+        "est_visible_students": 3.99,
+        "est_target_students": 2.05
       },
       {
         "image_id": "sleeping_004",
@@ -1089,7 +1430,11 @@
           "Side_Talking": 0.0771,
           "Using_Mobile_Phone": 0.199,
           "Sleeping": 0.5648
-        }
+        },
+        "true_visible_students": 1,
+        "true_target_students": 1,
+        "est_visible_students": 3.56,
+        "est_target_students": 2.08
       },
       {
         "image_id": "sleeping_010",
@@ -1102,7 +1447,11 @@
           "Side_Talking": 0.1295,
           "Using_Mobile_Phone": 0.5206,
           "Sleeping": 0.148
-        }
+        },
+        "true_visible_students": 3,
+        "true_target_students": 1,
+        "est_visible_students": 5.09,
+        "est_target_students": 1.98
       }
     ]
   }

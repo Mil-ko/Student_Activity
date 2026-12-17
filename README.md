@@ -17,6 +17,7 @@ A curated, audited **50/50 clean image corpus** for single-label classroom stude
 | **AI-Generated Photographs** | 28 (`23` Nano Banana, `5` Gemini) | [student_activity_dataset.csv](Student_Activity_Corpus/student_activity_dataset.csv) |
 | **Real Photographs** | 22 (`21` public web, `1` classroom video frame) | [student_activity_dataset.csv](Student_Activity_Corpus/student_activity_dataset.csv) |
 | **Approved Images** | **50 / 50 (`100%`)** | [REVIEW_TRACKER.csv](quality_assurance/REVIEW_TRACKER.csv) |
+| **Student Counts (`student_activity_dataset.csv`)** | **50 / 50 exact owner ints** (`628` visible, `193` target; `0` uncertain) | [student_activity_dataset.csv](Student_Activity_Corpus/student_activity_dataset.csv) |
 | **Flagged for Manual Review** | **0** | [MANUAL_REVIEW.md](labels/MANUAL_REVIEW.md) |
 | **Unique MD5 Digests / Scene Groups** | 50 MD5 (`0` dupes) / 44 leakage groups | [split_manifest.csv](splits/split_manifest.csv) |
 
@@ -37,10 +38,11 @@ A curated, audited **50/50 clean image corpus** for single-label classroom stude
 
 | Artifact / Metric | Measured Result | Reference |
 |---|---:|---|
-| **Architecture** | `MobileNetV3-Small` (frozen ImageNet `1024-d` L2-norm + Ridge head) | [scripts/train_model.py](scripts/train_model.py) |
-| **Parameters / ONNX Size** | `1,522,981` params / **`5.819 MB`** (`.onnx`) | [model/student_activity_mobilenetv3.onnx](model/student_activity_mobilenetv3.onnx) |
-| **CPU Inference Latency** | **`2.73 ms`** mean (`3.30 ms` p95, single-image ONNX Runtime) | [model/training_metrics.json](model/training_metrics.json) |
-| **5-Fold Grouped OOF Accuracy** | **`60.0%` (`30 / 50`)** (`3x` over `20%` random chance) | [model/training_metrics.json](model/training_metrics.json) |
+| **Architecture** | Dual-head `MobileNetV3-Small` (frozen ImageNet `1024-d` L2-norm + class &amp; `log1p` count Ridge heads) | [scripts/train_model.py](scripts/train_model.py) |
+| **Parameters / ONNX Size** | `1,525,031` params (`7,175` dual head) / **`5.827 MB`** (`.onnx`) | [model/student_activity_mobilenetv3.onnx](model/student_activity_mobilenetv3.onnx) |
+| **CPU Inference Latency** | **`3.0 ms`** mean (`3.69 ms` p95, single-image ONNX Runtime) | [model/training_metrics.json](model/training_metrics.json) |
+| **5-Fold Grouped OOF Accuracy** | **`60.0%` (`30 / 50`)** (`80.0%` on 1–5 student scenes; `3x` over `20%` chance) | [model/training_metrics.json](model/training_metrics.json) |
+| **5-Fold Count Est. MAE** | **`4.87`** visible (`r = 0.766`), **`2.84`** target students | [model/training_metrics.json](model/training_metrics.json) |
 | **Static Split (10 val / 10 test)** | `50.0%` val (`5 / 10`) / `50.0%` test (`5 / 10`) | [model/training_metrics.json](model/training_metrics.json) |
 
 ---
@@ -48,8 +50,8 @@ A curated, audited **50/50 clean image corpus** for single-label classroom stude
 ## Essential Project Deliverables
 
 1. **Formal RTES Engineering Report:** [Student_Activity_Corpus/Dataset_Report.pdf](Student_Activity_Corpus/Dataset_Report.pdf) (6 pages answering Assignment Questions 1–5 & 7 with contact sheets, architecture diagram, confusion matrices, UI screenshot, privacy analysis, and submission checklist).
-2. **Consolidated Dataset CSV (Authoritative):** [Student_Activity_Corpus/student_activity_dataset.csv](Student_Activity_Corpus/student_activity_dataset.csv) (`51` lines, `22` columns, `50 / 50 approved`).
-3. **Assignment Schema CSV & JSON:** [Student_Activity_Corpus/metadata.csv](Student_Activity_Corpus/metadata.csv) (`51` lines, `10` columns) & [Student_Activity_Corpus/annotations.json](Student_Activity_Corpus/annotations.json).
+2. **Consolidated Dataset CSV (Authoritative):** [Student_Activity_Corpus/student_activity_dataset.csv](Student_Activity_Corpus/student_activity_dataset.csv) (`51` lines, `22` columns, `50 / 50 approved`, manually verified `50/50` exact integer student counts `628` visible / `193` target; `0` other fields altered).
+3. **Assignment Schema CSV & JSON (Preserved Untouched):** [Student_Activity_Corpus/metadata.csv](Student_Activity_Corpus/metadata.csv) (`51` lines, `10` columns) & [Student_Activity_Corpus/annotations.json](Student_Activity_Corpus/annotations.json).
 4. **Classroom Image Folders & `.txt` Labels:** [Student_Activity_Corpus/](Student_Activity_Corpus/) (`Attending/`, `Looking_Back/`, `Side_Talking/`, `Using_Mobile_Phone/`, `Sleeping/`) & [labels/](labels/).
 5. **Leakage-Safe Splits:** [splits/split_manifest.csv](splits/split_manifest.csv) (`30 train / 10 val / 10 test` + `5` grouped CV folds, `0` scene-group leakage).
 6. **Embedded Architecture Diagram:** [docs/diagrams/system_architecture.png](docs/diagrams/system_architecture.png) ([.dot](docs/diagrams/system_architecture.dot), [.svg](docs/diagrams/system_architecture.svg)).
@@ -90,7 +92,7 @@ Student_Activity/
 ├── splits/
 │   └── split_manifest.csv                     # 30/10/10 static split + 5-fold grouped CV
 ├── model/
-│   ├── student_activity_mobilenetv3.onnx      # Standalone edge ONNX model (5.819 MB)
+│   ├── student_activity_mobilenetv3.onnx      # Standalone dual-head ONNX model (5.827 MB)
 │   ├── student_activity_mobilenetv3.pt        # PyTorch state checkpoint (5.939 MB)
 │   └── training_metrics.json                  # Exact CV, static test & latency telemetry
 ├── app/

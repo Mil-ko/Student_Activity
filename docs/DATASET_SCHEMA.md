@@ -1,5 +1,8 @@
 # Dataset Schema Specification
 
+> [!NOTE]
+> **Authoritative Post-v3 & Owner Count Update (`n = 50`):** Following Phase-2 replacements and manual image-by-image verification by the dataset owner, [Student_Activity_Corpus/student_activity_dataset.csv](../Student_Activity_Corpus/student_activity_dataset.csv) (`SHA-256: dd89c8e74f30f449f5911ce1245f63e023b1604e60132bf9da8ee615100f8331`) now holds **`50 / 50` `approved`** (`manual_review_required = false`) and **exact owner-corrected positive integer counts (`628` total visible students, `193` total target-activity students; `0` remaining `needs_manual_review` count cells in CSV)** across columns 13 and 14. The original baseline table below retains the historical Phase-1 breakdown for auditability alongside [FINAL_DELIVERABLE_VALIDATION_REPORT.md](../audit/FINAL_DELIVERABLE_VALIDATION_REPORT.md).
+
 This document specifies all **22 columns** of the consolidated dataset index [Student_Activity_Corpus/student_activity_dataset.csv](../Student_Activity_Corpus/student_activity_dataset.csv) (`51` lines: `1` header row + `50` data records) and explains its relationship to the preserved 10-column [Student_Activity_Corpus/metadata.csv](../Student_Activity_Corpus/metadata.csv).
 
 ---
