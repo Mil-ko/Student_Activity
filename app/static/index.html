@@ -136,9 +136,48 @@
       background: #e2e8f0;
       color: #334155;
     }
-    .status-pill.connected { background: var(--ok-soft); color: var(--ok); border: 1px solid #a7f3d0; }
-    .status-pill.connecting, .status-pill.reconnecting { background: var(--warn-soft); color: var(--warn); border: 1px solid #fde68a; }
-    .status-pill.disconnected, .status-pill.error { background: var(--bad-soft); color: var(--bad); border: 1px solid #fecaca; }
+    .status-pill.connected, .status-pill.confident { background: var(--ok-soft); color: var(--ok); border: 1px solid #a7f3d0; }
+    .status-pill.connecting, .status-pill.reconnecting, .status-pill.uncertain { background: var(--warn-soft); color: var(--warn); border: 1px solid #fde68a; }
+    .status-pill.disconnected, .status-pill.error, .status-pill.unreliable_lighting, .status-pill.unusable_frame { background: var(--bad-soft); color: var(--bad); border: 1px solid #fecaca; }
+    .status-pill.empty_scene { background: #e0f2fe; color: #0369a1; border: 1px solid #bae6fd; }
+    .collect-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 18px;
+      align-items: start;
+      margin-top: 12px;
+    }
+    @media (max-width: 960px) { .collect-grid { grid-template-columns: 1fr; } }
+    .form-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    .gap-chip {
+      display: inline-block;
+      margin: 2px 4px 2px 0;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-size: 0.76rem;
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #fde68a;
+    }
+    .collect-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .collect-thumb {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px;
+      background: #fff;
+      font-size: 0.78rem;
+      overflow-wrap: anywhere;
+    }
+    .collect-thumb img { width: 100%; height: 95px; object-fit: cover; border-radius: 5px; }
     .preview-box {
       margin-top: 16px;
       background: #f1f5f9;
@@ -253,7 +292,14 @@
     <section class="card full-width">
       <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px;">
         <h2 style="margin:0;">Live Android / USB Camera Activity Monitoring</h2>
-        <span class="status-pill" id="camStatusPill">STOPPED</span>
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+          <label style="font-size:0.82rem;color:var(--muted);display:flex;align-items:center;gap:6px;cursor:pointer;">
+            <input type="checkbox" id="showBoxesToggle" checked onchange="toggleMotionBoxes(this.checked)" />
+            Show Green Motion Boxes (OpenCV MOG2 &mdash; Non-AI)
+          </label>
+          <span class="status-pill idle" id="liveReliabilityPill">IDLE</span>
+          <span class="status-pill" id="camStatusPill">STOPPED</span>
+        </div>
       </div>
 
       <div class="cam-controls">
@@ -286,34 +332,174 @@
             <span id="livePlaceholder" style="color:var(--muted);font-size:0.9rem;">Enter a camera index or phone stream URL and click Start Camera.</span>
             <img id="liveStreamImg" alt="Live camera preview" style="display:none;" />
           </div>
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px;">
+            <button class="btn secondary" id="setEmptyBaselineBtn" type="button" style="margin-top:0;padding:6px 11px;font-size:0.8rem;" onclick="setEmptyBaseline()" disabled>Set Empty Room Baseline</button>
+            <button class="btn secondary" id="clearEmptyBaselineBtn" type="button" style="margin-top:0;padding:6px 11px;font-size:0.8rem;" onclick="clearEmptyBaseline()" disabled>Clear Baseline</button>
+            <span class="pill" id="emptyBaselinePill">Baseline: off</span>
+          </div>
           <div id="camErrorBar" style="display:none;margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--bad-soft);color:var(--bad);font-size:0.82rem;"></div>
         </div>
 
         <div>
-          <div class="pred-banner">
-            <div>
-              <div style="font-size:0.78rem;color:var(--muted);">Live Predicted Activity</div>
-              <div class="pred-class" id="livePredClass">—</div>
+          <div id="liveScenePanel" style="padding:10px 12px;border-radius:10px;border:1px solid var(--border);background:#f8fafc;margin-bottom:10px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+              <span style="font-size:0.78rem;font-weight:700;color:var(--muted);">Stage 1 &amp; 2 &bull; Scene Understanding</span>
+              <span class="pill" id="sceneQualityBadge">IDLE</span>
             </div>
-            <div class="pred-conf" id="livePredConf">—</div>
+            <div style="font-size:0.86rem;font-weight:600;margin-top:4px;color:var(--text);" id="sceneOccupancyTitle">Start camera to assess lighting, framing, and occupancy before classifying.</div>
+            <div class="meta-grid" style="grid-template-columns: repeat(3, 1fr);margin-top:8px;">
+              <div class="meta-stat"><span>Occupancy Cue</span><strong id="sceneOccLabel">—</strong></div>
+              <div class="meta-stat"><span>Framing / Scale</span><strong id="sceneScaleLabel">—</strong></div>
+              <div class="meta-stat"><span>Posture Geometry</span><strong id="scenePostureLabel">—</strong></div>
+            </div>
+          </div>
+
+          <div class="pred-banner" id="livePredBanner">
+            <div>
+              <div style="font-size:0.78rem;color:var(--muted);">Stage 3 &bull; Gated Activity Recognition</div>
+              <div class="pred-class" id="livePredClass">—</div>
+              <div style="font-size:0.78rem;color:var(--muted);margin-top:2px;" id="liveSmoothedNote">Requires usable frame, verified occupancy &amp; classifier certainty</div>
+            </div>
+            <div style="text-align:right;">
+              <div class="pred-conf" id="livePredConf">—</div>
+              <div style="font-size:0.76rem;color:var(--muted);" id="liveUncertaintyMeta">Margin: — • Entropy: —</div>
+            </div>
           </div>
 
           <div class="prob-list" id="liveProbList" style="margin-top:12px;"></div>
 
           <div class="meta-grid" style="grid-template-columns: repeat(3, 1fr);margin-top:12px;">
-            <div class="meta-stat"><span>Est. Visible Students</span><strong id="liveVisCount">—</strong></div>
-            <div class="meta-stat"><span>Est. Target Students</span><strong id="liveTgtCount">—</strong></div>
+            <div class="meta-stat"><span>Student Count Status</span><strong id="liveVisCount">—</strong></div>
+            <div class="meta-stat"><span>Target Activity Est.</span><strong id="liveTgtCount">—</strong></div>
             <div class="meta-stat"><span>Actual Processed FPS</span><strong id="liveFps">0.0 FPS</strong></div>
             <div class="meta-stat"><span>Model Inference Latency</span><strong id="liveInfMs">— ms</strong></div>
             <div class="meta-stat"><span>End-to-End Latency</span><strong id="liveE2eMs">— ms</strong></div>
-            <div class="meta-stat"><span>Frames (Inferred / Dropped)</span><strong id="liveFrameStats">0 / 0</strong></div>
+            <div class="meta-stat"><span>Frame Quality (Luma / Sharpness)</span><strong id="liveLighting">—</strong></div>
+          </div>
+          <div class="meta-stat" style="margin-top:10px;display:flex;justify-content:space-between;align-items:center;">
+            <span>Frames (Inferred / Dropped)</span>
+            <strong id="liveFrameStats">0 / 0</strong>
+          </div>
+
+          <div id="liveMotionRow" class="meta-stat" style="display:none;margin-top:10px;border-color:#86efac;background:#f0fdf4;">
+            <span>Active Non-AI Motion Regions (OpenCV MOG2)</span>
+            <strong id="liveMotionSummary" style="color:#047857;">0</strong>
           </div>
 
           <div class="notice" id="liveDisclaimer" style="margin-top:10px;">
-            Whole-image activity classification and auxiliary scene-count estimation only (not bounding-box individual student detection).
+            MobileNetV3-Small ONNX outputs whole-image activity classes and rough scene-level count estimates only (no individual person detection). Verify visually when confidence is low or close-up scenes differ from classroom training photos.
           </div>
         </div>
       </div>
+    </section>
+
+    <section class="card full-width" id="collectionSection">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+        <h2 style="margin:0;">Real-World Webcam Dataset Collection &amp; Human Review</h2>
+        <span class="pill" id="collectTotalBadge">0 collected in Real_World_Corpus/</span>
+      </div>
+      <div style="font-size:0.83rem;color:var(--muted);margin-top:6px;">
+        Captures unannotated frames from the active webcam into <code>Real_World_Corpus/</code> with full review and MD5 deduplication.
+        Original 50 images, <code>labels/*.txt</code>, <code>metadata.csv</code>, and manually corrected <code>student_activity_dataset.csv</code> remain untouched.
+      </div>
+
+      <div style="display:flex;gap:10px;align-items:end;flex-wrap:wrap;margin-top:12px;">
+        <div class="field" style="min-width:220px;">
+          <label for="collectClassSelect">Target Capture Class</label>
+          <select id="collectClassSelect">
+            <option value="Attending">Attending (Priority: Solo vis=1 &amp; Close-up)</option>
+            <option value="Looking_Back">Looking_Back</option>
+            <option value="Side_Talking">Side_Talking</option>
+            <option value="Using_Mobile_Phone">Using_Mobile_Phone</option>
+            <option value="Sleeping">Sleeping</option>
+            <option value="Empty">Empty (Priority: No Students, 0/0)</option>
+          </select>
+        </div>
+        <button class="btn" id="captureFrameBtn" type="button" style="margin-top:0;" onclick="captureCleanFrame()">Capture Clean Frame from Live Camera</button>
+        <div class="field" style="min-width:170px;">
+          <label for="sessionLabelInput">New Session Tag (optional)</label>
+          <input type="text" id="sessionLabelInput" placeholder="e.g. desk2_window" />
+        </div>
+        <button class="btn secondary" id="newSessionBtn" type="button" style="margin-top:0;" onclick="startNewSession()">Start New Session</button>
+      </div>
+      <div style="font-size:0.78rem;color:var(--muted);margin-top:6px;">
+        Active Session ID: <code id="collectSessionId">loading...</code> (<span id="collectSessionsTotal">0</span> session(s) recorded). Start a new session or restart the server between setups so splits group cleanly by <code>(session_id, activity_class)</code>.
+      </div>
+
+      <div id="collectIntegrityBox" style="display:none;margin-top:10px;padding:10px 12px;border-radius:8px;background:var(--bad-soft);border:1px solid #fecaca;color:var(--bad);font-size:0.82rem;"></div>
+      <div id="collectChecklistBox" style="margin-top:10px;"></div>
+      <div id="collectGapBox" style="margin-top:8px;"></div>
+      <div id="collectMsgBar" style="display:none;margin-top:8px;padding:8px 10px;border-radius:8px;font-size:0.82rem;"></div>
+
+      <div id="stagedReviewPanel" class="collect-grid" style="display:none;">
+        <div>
+          <div class="preview-box" style="margin-top:0;min-height:220px;">
+            <img id="stagedImg" alt="Staged clean webcam frame preview" />
+          </div>
+          <div id="stagedMetaInfo" style="margin-top:8px;font-size:0.8rem;color:var(--muted);"></div>
+        </div>
+        <div>
+          <div class="form-grid-2">
+            <div class="field">
+              <label for="reviewClassSelect">Verified Activity Class</label>
+              <select id="reviewClassSelect" onchange="onReviewClassChange()">
+                <option value="Attending">Attending</option>
+                <option value="Looking_Back">Looking_Back</option>
+                <option value="Side_Talking">Side_Talking</option>
+                <option value="Using_Mobile_Phone">Using_Mobile_Phone</option>
+                <option value="Sleeping">Sleeping</option>
+                <option value="Empty">Empty</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="reviewAngleSelect">Camera Angle</label>
+              <select id="reviewAngleSelect">
+                <option value="Eye-level front">Eye-level front</option>
+                <option value="Slightly elevated webcam">Slightly elevated webcam</option>
+                <option value="Elevated corner">Elevated corner</option>
+                <option value="Side angle">Side angle</option>
+                <option value="Back-of-room">Back-of-room</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="reviewVisInput">Verified Visible Students</label>
+              <input type="number" id="reviewVisInput" min="0" max="100" value="1" />
+            </div>
+            <div class="field">
+              <label for="reviewTgtInput">Verified Target Activity Students</label>
+              <input type="number" id="reviewTgtInput" min="0" max="100" value="1" />
+            </div>
+            <div class="field">
+              <label for="reviewDistSelect">Subject Distance</label>
+              <select id="reviewDistSelect">
+                <option value="Close-up">Close-up</option>
+                <option value="Mid-range">Mid-range</option>
+                <option value="Wide classroom">Wide classroom</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="reviewLightSelect">Lighting Conditions</label>
+              <select id="reviewLightSelect">
+                <option value="Indoor overhead">Indoor overhead</option>
+                <option value="Natural window">Natural window</option>
+                <option value="Mixed indoor">Mixed indoor</option>
+                <option value="Dim classroom">Dim classroom</option>
+              </select>
+            </div>
+          </div>
+          <div class="field" style="margin-top:10px;">
+            <label for="reviewNotesInput">Human Reviewer Notes (optional)</label>
+            <input type="text" id="reviewNotesInput" placeholder="e.g. Solo laptop desk test, bright front window" />
+          </div>
+          <div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap;">
+            <button class="btn ok" id="acceptSampleBtn" type="button" style="margin-top:0;" onclick="acceptStagedCapture()">Accept &amp; Save Sample</button>
+            <button class="btn danger" id="rejectSampleBtn" type="button" style="margin-top:0;" onclick="rejectStagedCapture()">Reject &amp; Discard</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="collectClassStats" style="margin-top:12px;"></div>
+      <div class="collect-gallery" id="collectedGallery"></div>
     </section>
 
     <section class="card">
@@ -420,22 +606,29 @@
         ? `<div class="meta-stat"><span>Model Count Est. (Vis / Tgt)</span><strong>~${data.estimated_visible_students} / ~${data.estimated_target_students}</strong></div>`
         : `<div class="meta-stat"><span>Model Input</span><strong>${data.preprocessed_input}</strong></div>`;
 
+      const relStatus = data.uncertainty_status || "confident";
+      const relPill = relStatus === "unreliable_lighting"
+        ? `<span class="pill bad">UNRELIABLE LIGHTING (${escHtml(data.lighting_status || "dark")})</span>`
+        : relStatus === "uncertain"
+          ? `<span class="pill" style="background:var(--warn-soft);color:var(--warn);">UNCERTAIN (Margin: ${data.prob_margin ?? "-"}, H: ${data.normalized_entropy ?? "-"})</span>`
+          : `<span class="pill ok">CONFIDENT (Margin: ${data.prob_margin ?? "-"})</span>`;
+
       document.getElementById("resultArea").innerHTML = `
         <div class="pred-banner">
           <div>
-            <div style="font-size:0.78rem;color:var(--muted);">Predicted Classroom Activity ${matchBadge}</div>
-            <div class="pred-class">${data.predicted_class}</div>
+            <div style="font-size:0.78rem;color:var(--muted);">Predicted Classroom Activity ${matchBadge} ${relPill}</div>
+            <div class="pred-class">${escHtml(data.predicted_class)}</div>
           </div>
           <div class="pred-conf">${(data.confidence * 100).toFixed(1)}% confidence</div>
         </div>
         <div class="prob-list">${bars}</div>
         <div class="meta-grid" style="grid-template-columns: repeat(2, 1fr);">
           <div class="meta-stat"><span>CPU Latency</span><strong>${data.inference_ms} ms</strong></div>
-          <div class="meta-stat"><span>Original Size</span><strong>${data.original_dimensions}</strong></div>
+          <div class="meta-stat"><span>Original Size / Lighting</span><strong>${data.original_dimensions} • ${escHtml(data.lighting_status || "normal")}</strong></div>
           ${countStat}
           ${estStat}
         </div>
-        <div class="notice">${data.disclaimer}</div>
+        <div class="notice">${escHtml(data.model_caveat || data.disclaimer)} ${escHtml(data.count_reliability_note || "")}</div>
       `;
     }
 
@@ -532,6 +725,7 @@
       initLiveProbBars();
       await refreshCameraDevices();
       await syncCameraStatus();
+      await loadCollectionSummary();
     })();
 
     let camPollTimer = null;
@@ -570,6 +764,7 @@
     async function startCamera() {
       const source = document.getElementById("camSourceInput").value.trim();
       const targetFps = parseFloat(document.getElementById("camFpsSelect").value || "0");
+      const showBoxes = document.getElementById("showBoxesToggle").checked;
       if (!source) {
         showCamError("Please enter a camera index (e.g. 0), /dev/videoN path, or phone stream URL.");
         return;
@@ -578,7 +773,7 @@
       const res = await fetch("/api/camera/start", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ source, target_fps: targetFps }),
+        body: JSON.stringify({ source, target_fps: targetFps, show_boxes: showBoxes }),
       });
       const data = await res.json();
       if (!res.ok) {
@@ -636,41 +831,193 @@
       }
     }
 
+    async function toggleMotionBoxes(enabled) {
+      try {
+        const res = await fetch("/api/camera/overlay", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ show_boxes: Boolean(enabled) }),
+        });
+        const data = await res.json();
+        updateLiveTelemetry(data);
+      } catch (e) {
+        console.warn("Failed to toggle motion overlay:", e);
+      }
+    }
+
+    let currentStagedId = null;
+
+    function escHtml(val) {
+      return String(val ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    async function setEmptyBaseline() {
+      hideCamError();
+      const res = await fetch("/api/camera/empty-baseline", { method: "POST" });
+      const data = await res.json();
+      if (!res.ok) {
+        showCamError(data.detail || "Unable to set empty room baseline.");
+        return;
+      }
+      updateLiveTelemetry(data);
+    }
+
+    async function clearEmptyBaseline() {
+      const res = await fetch("/api/camera/empty-baseline", { method: "DELETE" });
+      if (res.ok) {
+        updateLiveTelemetry(await res.json());
+      }
+    }
+
     function updateLiveTelemetry(d) {
       const pill = document.getElementById("camStatusPill");
       const st = d.status || "stopped";
       pill.textContent = st.toUpperCase();
       pill.className = `status-pill ${st}`;
 
+      const relPill = document.getElementById("liveReliabilityPill");
+      const uStat = d.uncertainty_status || "idle";
+      relPill.className = `status-pill ${uStat}`;
+      if (uStat === "unusable_frame" || uStat === "unreliable_lighting") {
+        relPill.textContent = "FRAME TOO POOR";
+      } else if (uStat === "empty_scene") {
+        relPill.textContent = "VERIFIED EMPTY ROOM";
+      } else if (uStat === "uncertain") {
+        relPill.textContent = "UNCERTAIN — NEEDS EVIDENCE";
+      } else if (uStat === "confident") {
+        relPill.textContent = "CONFIDENT";
+      } else {
+        relPill.textContent = "IDLE";
+      }
+
       const srcInput = document.getElementById("camSourceInput");
       if (d.source && !srcInput.value) {
         srcInput.value = d.source;
+      }
+      if (typeof d.motion_boxes_enabled === "boolean") {
+        document.getElementById("showBoxesToggle").checked = d.motion_boxes_enabled;
       }
 
       const running = st !== "stopped";
       document.getElementById("startCamBtn").disabled = running;
       document.getElementById("stopCamBtn").disabled = !running;
+      document.getElementById("setEmptyBaselineBtn").disabled = !running || !d.predicted_class;
+      document.getElementById("clearEmptyBaselineBtn").disabled = !d.empty_baseline_active;
+      const bPill = document.getElementById("emptyBaselinePill");
+      bPill.textContent = d.empty_baseline_active ? "Baseline: active (empty ref set)" : "Baseline: off";
+      bPill.className = d.empty_baseline_active ? "pill ok" : "pill";
 
       if (d.last_error) showCamError(d.last_error);
       else hideCamError();
 
+      const disc = document.getElementById("liveDisclaimer");
+      const banner = document.getElementById("livePredBanner");
       if (d.predicted_class) {
-        document.getElementById("livePredClass").textContent = d.predicted_class;
-        document.getElementById("livePredConf").textContent = `${((d.confidence || 0) * 100).toFixed(1)}% confidence`;
-        document.getElementById("liveVisCount").textContent = d.estimated_visible_students ?? "—";
-        document.getElementById("liveTgtCount").textContent = d.estimated_target_students ?? "—";
+        const qBadge = document.getElementById("sceneQualityBadge");
+        qBadge.textContent = `${d.quality_status || "usable"}`.toUpperCase();
+        qBadge.className = d.frame_usable ? "pill ok" : "pill bad";
+        document.getElementById("sceneOccupancyTitle").textContent = d.scene_summary || "—";
+        document.getElementById("sceneOccLabel").textContent = d.scene_occupancy || "—";
+        document.getElementById("sceneScaleLabel").textContent = d.framing_scale || "unknown";
+        document.getElementById("scenePostureLabel").textContent = d.posture_cue || "unknown";
+
+        const gatedDisp = d.activity_display || (d.activity_gate_passed ? d.predicted_class : "Uncertain — needs more evidence");
+        document.getElementById("livePredClass").textContent = gatedDisp;
+        document.getElementById("livePredConf").textContent = d.activity_gate_passed
+          ? `${((d.smoothed_confidence ?? d.confidence ?? 0) * 100).toFixed(1)}% (gated pass)`
+          : `Withheld (raw ${((d.confidence || 0) * 100).toFixed(1)}%)`;
+
+        if (uStat === "unusable_frame" || uStat === "unreliable_lighting") {
+          banner.style.background = "var(--bad-soft)";
+          banner.style.borderColor = "#fecaca";
+        } else if (!d.activity_gate_passed) {
+          banner.style.background = "var(--warn-soft)";
+          banner.style.borderColor = "#fde68a";
+        } else if (uStat === "empty_scene") {
+          banner.style.background = "#e0f2fe";
+          banner.style.borderColor = "#bae6fd";
+        } else {
+          banner.style.background = "var(--primary-soft)";
+          banner.style.borderColor = "#bfdbfe";
+        }
+
+        if (!d.activity_gate_passed) {
+          const smTxt = d.smoothed_predicted_class
+            ? ` • 5f smooth (${d.smoothing_window || 0}/5): ${d.smoothed_predicted_class} (${((d.smoothed_confidence || 0) * 100).toFixed(1)}%)`
+            : "";
+          document.getElementById("liveSmoothedNote").textContent =
+            `Raw ONNX guess withheld: ${d.predicted_class} (${((d.confidence || 0) * 100).toFixed(1)}%)${smTxt}`;
+        } else if (uStat === "empty_scene") {
+          document.getElementById("liveSmoothedNote").textContent =
+            `Empty baseline verified (raw closed-set ONNX '${d.predicted_class}' suppressed)`;
+        } else {
+          document.getElementById("liveSmoothedNote").textContent =
+            `5f Smooth (${d.smoothing_window || 1}/5): ${d.smoothed_predicted_class || d.predicted_class} • Raw: ${d.predicted_class} (${((d.confidence || 0) * 100).toFixed(1)}%)`;
+        }
+
+        document.getElementById("liveUncertaintyMeta").textContent =
+          `Margin: ${d.prob_margin ?? "—"} • Norm. Entropy: ${d.normalized_entropy ?? "—"}`;
+
+        if (!d.frame_usable) {
+          document.getElementById("liveVisCount").textContent = "Unknown (unusable)";
+          document.getElementById("liveTgtCount").textContent = "Unknown";
+        } else if (uStat === "empty_scene") {
+          document.getElementById("liveVisCount").textContent = "0 (Verified Empty)";
+          document.getElementById("liveTgtCount").textContent = "0";
+        } else if (!d.occupancy_verified_for_activity) {
+          document.getElementById("liveVisCount").textContent = `Unverified (raw ~${d.estimated_visible_students ?? "?"})`;
+          document.getElementById("liveTgtCount").textContent = "Unverified";
+        } else if (d.estimated_occupancy_count != null) {
+          document.getElementById("liveVisCount").textContent =
+            `~${d.estimated_occupancy_count} region(s) (ONNX ~${d.estimated_visible_students ?? "?"})`;
+          document.getElementById("liveTgtCount").textContent = d.activity_gate_passed ? `~${d.estimated_target_students ?? "?"}` : "Unverified";
+        } else {
+          document.getElementById("liveVisCount").textContent = `Uncertain (ONNX ~${d.estimated_visible_students ?? "?"})`;
+          document.getElementById("liveTgtCount").textContent = "Unverified";
+        }
+
         document.getElementById("liveFps").textContent = `${(d.processed_fps || 0).toFixed(1)} FPS`;
         document.getElementById("liveInfMs").textContent = `${(d.inference_ms || 0).toFixed(2)} ms`;
         document.getElementById("liveE2eMs").textContent = `${(d.end_to_end_ms || 0).toFixed(2)} ms`;
+        document.getElementById("liveLighting").textContent =
+          `${d.lighting_status || "normal"} (μ=${d.frame_luma_mean ?? "—"}, lap=${d.laplacian_var ?? "—"})`;
         const c = d.counters || {};
         document.getElementById("liveFrameStats").textContent = `${c.frames_inferred || 0} / ${c.frames_dropped || 0}`;
+
+        if (!d.frame_usable || uStat === "unreliable_lighting") {
+          disc.style.background = "var(--bad-soft)";
+          disc.style.borderColor = "#fecaca";
+          disc.style.color = "var(--bad)";
+        } else {
+          disc.style.background = "var(--warn-soft)";
+          disc.style.borderColor = "#fde68a";
+          disc.style.color = "#92400e";
+        }
+        disc.textContent = `${d.model_caveat || d.disclaimer} ${d.count_reliability_note || ""}`;
+
+        const motionRow = document.getElementById("liveMotionRow");
+        if (d.motion_boxes_enabled && (d.motion_region_count || 0) > 0) {
+          motionRow.style.display = "block";
+          const coords = (d.motion_regions || [])
+            .map((r, i) => `#${i + 1}[${r.x},${r.y} ${r.w}x${r.h}]`)
+            .join(", ");
+          document.getElementById("liveMotionSummary").textContent =
+            `${d.motion_region_count} region(s) (${(d.motion_tracking_ms || 0).toFixed(2)} ms) • ${coords}`;
+        } else {
+          motionRow.style.display = "none";
+        }
 
         if (d.ranked) {
           document.getElementById("liveProbList").innerHTML = d.ranked.map((item, idx) => {
             const pct = (item.probability * 100).toFixed(1);
             return `
               <div class="prob-item">
-                <span>${item.class}</span>
+                <span>${escHtml(item.class)}</span>
                 <div class="bar-bg"><div class="bar-fill ${idx === 0 ? 'top' : ''}" style="width:${pct}%"></div></div>
                 <strong>${pct}%</strong>
               </div>
@@ -678,16 +1025,259 @@
           }).join("");
         }
       } else if (!running) {
+        document.getElementById("sceneQualityBadge").textContent = "IDLE";
+        document.getElementById("sceneQualityBadge").className = "pill";
+        document.getElementById("sceneOccupancyTitle").textContent = "Start camera to assess lighting, framing, and occupancy before classifying.";
+        document.getElementById("sceneOccLabel").textContent = "—";
+        document.getElementById("sceneScaleLabel").textContent = "—";
+        document.getElementById("scenePostureLabel").textContent = "—";
         document.getElementById("livePredClass").textContent = "—";
         document.getElementById("livePredConf").textContent = "—";
+        document.getElementById("liveSmoothedNote").textContent = "Requires usable frame, verified occupancy & classifier certainty";
+        document.getElementById("liveUncertaintyMeta").textContent = "Margin: — • Entropy: —";
+        banner.style.background = "var(--primary-soft)";
+        banner.style.borderColor = "#bfdbfe";
         document.getElementById("liveVisCount").textContent = "—";
         document.getElementById("liveTgtCount").textContent = "—";
         document.getElementById("liveFps").textContent = "0.0 FPS";
         document.getElementById("liveInfMs").textContent = "— ms";
         document.getElementById("liveE2eMs").textContent = "— ms";
+        document.getElementById("liveLighting").textContent = "—";
         document.getElementById("liveFrameStats").textContent = "0 / 0";
+        document.getElementById("liveMotionRow").style.display = "none";
+        disc.style.background = "var(--warn-soft)";
+        disc.style.borderColor = "#fde68a";
+        disc.style.color = "#92400e";
+        disc.textContent = "MobileNetV3-Small ONNX outputs whole-image activity classes and rough scene-level count estimates only (no individual person detection).";
         initLiveProbBars();
       }
+    }
+
+    function showCollectMsg(msg, isError = false) {
+      const el = document.getElementById("collectMsgBar");
+      el.textContent = msg;
+      el.style.display = "block";
+      el.style.background = isError ? "var(--bad-soft)" : "var(--ok-soft)";
+      el.style.color = isError ? "var(--bad)" : "var(--ok)";
+    }
+    function hideCollectMsg() {
+      document.getElementById("collectMsgBar").style.display = "none";
+    }
+
+    function onReviewClassChange() {
+      const cls = document.getElementById("reviewClassSelect").value;
+      const visEl = document.getElementById("reviewVisInput");
+      const tgtEl = document.getElementById("reviewTgtInput");
+      if (cls === "Empty") {
+        visEl.value = "0";
+        tgtEl.value = "0";
+      } else if (parseInt(visEl.value || "0", 10) < 1) {
+        visEl.value = "1";
+        tgtEl.value = "1";
+      }
+    }
+
+    async function captureCleanFrame() {
+      hideCollectMsg();
+      const suggested = document.getElementById("collectClassSelect").value;
+      const res = await fetch("/api/collect/capture", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ suggested_class: suggested }),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        showCollectMsg(data.detail || "Unable to capture frame.", true);
+        return;
+      }
+      currentStagedId = data.staged_id;
+      document.getElementById("stagedImg").src = `${data.preview_url}?t=${Date.now()}`;
+      document.getElementById("reviewClassSelect").value = suggested;
+      onReviewClassChange();
+
+      const snap = data.model_snapshot || {};
+      const light = data.lighting_stats || {};
+      const dupWarn = data.is_duplicate ? " | DUPLICATE FRAME WARNING (MD5 already recorded)" : "";
+      document.getElementById("stagedMetaInfo").textContent =
+        `Staged ID: ${data.staged_id} • ${data.width}x${data.height} • Luma: ${light.lighting_status || "normal"} (μ=${light.frame_luma_mean ?? "-"}) • ONNX hint: ${snap.predicted_class || "-"} (${snap.confidence != null ? (snap.confidence * 100).toFixed(1) + "%" : "-"})${dupWarn}`;
+      document.getElementById("stagedReviewPanel").style.display = "grid";
+      showCollectMsg("Clean unannotated frame staged for human review. Verify class & exact counts before saving.", false);
+    }
+
+    async function acceptStagedCapture() {
+      if (!currentStagedId) return;
+      hideCollectMsg();
+      const payload = {
+        staged_id: currentStagedId,
+        activity_class: document.getElementById("reviewClassSelect").value,
+        visible_students: parseInt(document.getElementById("reviewVisInput").value || "0", 10),
+        target_students: parseInt(document.getElementById("reviewTgtInput").value || "0", 10),
+        camera_angle: document.getElementById("reviewAngleSelect").value,
+        subject_distance: document.getElementById("reviewDistSelect").value,
+        lighting_conditions: document.getElementById("reviewLightSelect").value,
+        notes: document.getElementById("reviewNotesInput").value.trim(),
+      };
+      const res = await fetch("/api/collect/accept", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        showCollectMsg(data.detail || "Failed to save capture.", true);
+        return;
+      }
+      currentStagedId = null;
+      document.getElementById("stagedReviewPanel").style.display = "none";
+      document.getElementById("reviewNotesInput").value = "";
+      renderCollectionSummary(data.summary);
+      showCollectMsg(`Saved ${data.record.image_filename} + annotation under ${data.record.image_path}.`, false);
+    }
+
+    async function rejectStagedCapture() {
+      if (!currentStagedId) return;
+      await fetch("/api/collect/reject", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ staged_id: currentStagedId }),
+      });
+      currentStagedId = null;
+      document.getElementById("stagedReviewPanel").style.display = "none";
+      showCollectMsg("Staged capture discarded without saving.", false);
+    }
+
+    async function deleteCollectedSample(imageId) {
+      const res = await fetch(`/api/collect/item/${encodeURIComponent(imageId)}`, { method: "DELETE" });
+      const data = await res.json();
+      if (!res.ok) {
+        showCollectMsg(data.detail || "Failed to delete item.", true);
+        return;
+      }
+      renderCollectionSummary(data.summary);
+      showCollectMsg(`Removed ${imageId} from Real_World_Corpus/.`, false);
+    }
+
+    async function startNewSession() {
+      hideCollectMsg();
+      const labelEl = document.getElementById("sessionLabelInput");
+      const label = (labelEl ? labelEl.value : "").trim();
+      const res = await fetch("/api/collect/session/new", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ label }),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        showCollectMsg(data.detail || "Unable to rotate session.", true);
+        return;
+      }
+      if (labelEl) labelEl.value = "";
+      renderCollectionSummary(data.summary);
+      showCollectMsg(`Started new collection session: ${data.current_session_id}`, false);
+    }
+
+    async function loadCollectionSummary() {
+      try {
+        const res = await fetch("/api/collect/summary");
+        if (res.ok) {
+          renderCollectionSummary(await res.json());
+        }
+      } catch (e) {
+        console.warn("Collection summary load failed:", e);
+      }
+    }
+
+    function renderCollectionSummary(s) {
+      if (!s) return;
+      const csvCount = s.total_csv_records ?? s.total_collected;
+      const countTxt = csvCount !== s.total_collected
+        ? `${s.total_collected} valid (${csvCount} CSV rows) in ${s.corpus_dir || "Real_World_Corpus"}/`
+        : `${s.total_collected} collected in ${s.corpus_dir || "Real_World_Corpus"}/`;
+      document.getElementById("collectTotalBadge").textContent = countTxt;
+      document.getElementById("collectSessionId").textContent = s.current_session_id || "unknown";
+      document.getElementById("collectSessionsTotal").textContent = String(s.distinct_sessions_count ?? 0);
+
+      const intBox = document.getElementById("collectIntegrityBox");
+      const warnings = s.integrity_warnings || [];
+      if (warnings.length > 0) {
+        intBox.style.display = "block";
+        intBox.innerHTML = `<strong>Dataset Index Integrity Warning:</strong><ul style="margin:4px 0 0 18px;padding:0;">` +
+          warnings.map(w => `<li>${escHtml(w)}</li>`).join("") + `</ul>`;
+      } else {
+        intBox.style.display = "none";
+        intBox.innerHTML = "";
+      }
+
+      const chk = s.requirements_checklist || [];
+      const readyPill = s.ready_for_real_world_retrain
+        ? `<span class="pill ok">READY FOR HELD-OUT TRAINING &amp; EVALUATION GATE</span>`
+        : `<span class="pill" style="background:var(--warn-soft);color:var(--warn);">COLLECTION INCOMPLETE &mdash; DO NOT RETRAIN/PROMOTE YET</span>`;
+      document.getElementById("collectChecklistBox").innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+          <span style="font-size:0.8rem;font-weight:700;color:var(--muted);">Retraining Readiness Requirements (6 Classes)</span>
+          ${readyPill}
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:6px;">
+          ${chk.map(item => `
+            <div style="border:1px solid ${item.met ? "#a7f3d0" : "#fde68a"};background:${item.met ? "var(--ok-soft)" : "#fffbeb"};border-radius:8px;padding:7px 10px;font-size:0.78rem;display:flex;justify-content:space-between;gap:8px;align-items:center;">
+              <span><strong>${item.met ? "OK" : "NEED"}</strong> &bull; ${escHtml(item.label)}</span>
+              <span class="pill ${item.met ? "ok" : ""}">${escHtml(item.progress)}</span>
+            </div>
+          `).join("")}
+        </div>
+      `;
+
+      const gapsHtml = (s.priority_gaps || []).length
+        ? `<div style="font-size:0.78rem;font-weight:600;color:var(--muted);margin-bottom:4px;">Missing Requirements Breakdown:</div>` +
+          s.priority_gaps.map(g => `<span class="gap-chip">${escHtml(g)}</span>`).join("")
+        : `<span class="pill ok">All minimum collection, solo Attending, Empty, and multi-session gates satisfied!</span>`;
+      document.getElementById("collectGapBox").innerHTML = gapsHtml;
+
+      const pc = s.per_class || {};
+      const rows = Object.entries(pc).map(([cls, info]) => {
+        const minN = info.target_min ?? 5;
+        const soloStr = cls === "Attending"
+          ? `<strong>${info.solo_vis_eq_1}</strong> / 3+ needed`
+          : `${info.solo_vis_eq_1}`;
+        const sessOk = info.session_count >= (info.session_target_min ?? 2);
+        const cntOk = info.count >= minN;
+        const rowReady = cntOk && sessOk && (cls !== "Attending" || info.solo_vis_eq_1 >= 3);
+        const badge = rowReady
+          ? `<span class="pill ok">Ready</span>`
+          : `<span class="pill" style="background:var(--warn-soft);color:var(--warn);">Incomplete</span>`;
+        return `<tr>
+          <td><strong>${escHtml(cls)}</strong></td>
+          <td><strong>${info.count}</strong> / ${minN} min (goal ${info.target})</td>
+          <td>${soloStr}</td>
+          <td>${info.closeup_vis_le_2}</td>
+          <td><strong>${info.session_count}</strong> / 2&ndash;3 sessions</td>
+          <td>${badge}</td>
+        </tr>`;
+      }).join("");
+      document.getElementById("collectClassStats").innerHTML = `
+        <table>
+          <thead><tr><th>Class</th><th>Valid Samples</th><th>Solo (vis=1)</th><th>Close-up (vis&le;2)</th><th>Independent Sessions</th><th>Gate Status</th></tr></thead>
+          <tbody>${rows}</tbody>
+        </table>
+      `;
+
+      const items = s.recent_items || [];
+      document.getElementById("collectedGallery").innerHTML = items.length
+        ? items.map(it => {
+            const thumbMedia = it.image_exists
+              ? `<img src="/api/collect/image/${encodeURIComponent(it.activity_class)}/${encodeURIComponent(it.image_filename)}" alt="${escHtml(it.image_filename)}" />`
+              : `<div style="height:95px;display:flex;align-items:center;justify-content:center;background:var(--bad-soft);color:var(--bad);border:1px dashed #fca5a5;border-radius:5px;font-size:0.74rem;text-align:center;padding:6px;">Missing Image on Disk<br/>Restore file or Delete</div>`;
+            return `
+              <div class="collect-thumb">
+                ${thumbMedia}
+                <div style="font-weight:600;margin-top:5px;">${escHtml(it.image_id)}</div>
+                <div style="color:var(--muted);">${escHtml(it.activity_class)} &bull; Vis ${escHtml(it.number_of_visible_students)} / Tgt ${escHtml(it.number_of_students_showing_target_activity)}</div>
+                <div style="color:var(--muted);font-size:0.72rem;">Session: ${escHtml(it.session_id || "-")}</div>
+                <button class="btn danger" type="button" style="padding:4px 8px;font-size:0.74rem;margin-top:6px;" onclick="deleteCollectedSample('${escHtml(it.image_id)}')">Delete</button>
+              </div>
+            `;
+          }).join("")
+        : `<div style="color:var(--muted);font-size:0.84rem;grid-column:1/-1;">No valid real-world webcam photos collected yet in Real_World_Corpus/.</div>`;
     }
 
     function showCamError(msg) {

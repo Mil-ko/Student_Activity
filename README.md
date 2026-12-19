@@ -69,13 +69,16 @@ Launch the local FastAPI verification server to perform live camera inference (A
 # Then open http://127.0.0.1:8000 in your browser
 ```
 
-For Android USB/ADB, `v4l2loopback`, Wi-Fi stream, and Linux V4L2 setup details, see [docs/LIVE_CAMERA_SETUP.md](docs/LIVE_CAMERA_SETUP.md).
+For Android USB/ADB, `v4l2loopback`, Wi-Fi stream, and Linux V4L2 setup details, see [docs/LIVE_CAMERA_SETUP.md](docs/LIVE_CAMERA_SETUP.md). For capturing genuine close-up webcam training samples into isolated `Real_World_Corpus/` (without touching the preserved `50` `v3` files), see [docs/REAL_WORLD_DATA_COLLECTION.md](docs/REAL_WORLD_DATA_COLLECTION.md).
 
-Re-create leakage-safe splits or re-train and export the ONNX model:
+Re-create leakage-safe splits or evaluate / safely promote the embedded ONNX model:
 
 ```bash
 /home/miko/Work/Student_Activity/.venv/bin/python /home/miko/Work/Student_Activity/scripts/create_splits.py
+# Safe non-destructive candidate evaluation in model_candidates/latest/ (4-view density-weighted count head)
 /home/miko/Work/Student_Activity/.venv/bin/python /home/miko/Work/Student_Activity/scripts/train_model.py
+# Include owner-verified Real_World_Corpus captures & promote to model/ ONLY if quality gate passes
+/home/miko/Work/Student_Activity/.venv/bin/python /home/miko/Work/Student_Activity/scripts/train_model.py --include-collected --balance-classes --real-weight 1.5 --promote
 ```
 
 ---
@@ -98,13 +101,17 @@ Student_Activity/
 │   ├── student_activity_mobilenetv3.pt        # PyTorch state checkpoint (5.939 MB)
 │   └── training_metrics.json                  # Exact CV, static test & latency telemetry
 ├── app/
-│   ├── camera.py                              # Decoupled OpenCV capture & bounded inference worker
-│   ├── server.py                              # FastAPI + ONNX Runtime API (uploads & live camera)
-│   └── static/index.html                      # Interactive live camera, upload & split-test UI
+│   ├── camera.py                              # Decoupled OpenCV capture, lighting, smoothing & uncertainty worker
+│   ├── collection.py                          # Real-world webcam capture review, MD5 dedup & storage manager
+│   ├── motion_tracker.py                      # Non-AI OpenCV MOG2 moving foreground region tracker
+│   ├── scene_analyzer.py                      # Stage 1 quality, Stage 2 occupancy & Stage 3 activity gate
+│   ├── server.py                              # FastAPI + ONNX Runtime API (uploads, live camera & collection)
+│   └── static/index.html                      # Interactive live camera, reliability warnings & webcam collector UI
 ├── scripts/
 │   ├── create_splits.py                       # Scene-grouped stratified split generator
-│   ├── train_model.py                         # Embedded MobileNetV3 trainer & ONNX exporter
+│   ├── train_model.py                         # Embedded MobileNetV3 trainer, calibration & --promote gate exporter
 │   ├── test_live_camera.py                    # Live camera lifecycle, fault & UI tests
+│   ├── validate_live_camera.py                # Multi-condition scene-first camera validation suite
 │   ├── benchmark_live_camera.py               # Sustained CPU, memory, FPS & latency benchmark
 │   └── auto_label_workflow.py                 # Original vision-labeling workflow
 ├── labels/                                    # 50 structured 12-field .txt annotation files
@@ -127,4 +134,6 @@ Student_Activity/
 - **Known Uncertainties & Biases:** [docs/DATASET_LIMITATIONS.md](docs/DATASET_LIMITATIONS.md)
 - **QA Protocol & Decision Log:** [quality_assurance/HUMAN_REVIEW_PROTOCOL.md](quality_assurance/HUMAN_REVIEW_PROTOCOL.md), [quality_assurance/REVIEW_DECISIONS.md](quality_assurance/REVIEW_DECISIONS.md)
 - **Live Camera Setup (Linux & Android):** [docs/LIVE_CAMERA_SETUP.md](docs/LIVE_CAMERA_SETUP.md)
-- **Live Camera Audit & Benchmarks:** [LIVE_CAMERA_IMPLEMENTATION_REPORT.md](audit/LIVE_CAMERA_IMPLEMENTATION_REPORT.md), [LIVE_CAMERA_PERFORMANCE_REPORT.md](audit/LIVE_CAMERA_PERFORMANCE_REPORT.md)
+- **Real-World Webcam Collection Guide:** [docs/REAL_WORLD_DATA_COLLECTION.md](docs/REAL_WORLD_DATA_COLLECTION.md)
+- **Live Camera Audit & Scene Understanding:** [LIVE_CAMERA_IMPLEMENTATION_REPORT.md](audit/LIVE_CAMERA_IMPLEMENTATION_REPORT.md), [LIVE_CAMERA_PERFORMANCE_REPORT.md](audit/LIVE_CAMERA_PERFORMANCE_REPORT.md), [PERSON_BOUNDING_BOX_REPORT.md](audit/PERSON_BOUNDING_BOX_REPORT.md), [LIVE_CAMERA_RELIABILITY_AND_SCENE_REPORT.md](audit/LIVE_CAMERA_RELIABILITY_AND_SCENE_REPORT.md)
+- **Accuracy Diagnostic & Phase 3 Reports:** [MODEL_ACCURACY_DIAGNOSTIC_REPORT.md](audit/MODEL_ACCURACY_DIAGNOSTIC_REPORT.md), [DATASET_IMPROVEMENT_REPORT.md](audit/DATASET_IMPROVEMENT_REPORT.md), [MODEL_ACCURACY_REPORT.md](audit/MODEL_ACCURACY_REPORT.md)

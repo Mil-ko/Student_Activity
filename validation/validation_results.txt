@@ -1,0 +1,14 @@
+CLASSROOM STUDENT ACTIVITY MONITORING — SUBMISSION VALIDATION LOG
+Timestamp (UTC): 2026-12-18T16:18:15+00:00
+Repository Root: /home/miko/Work/Student_Activity
+------------------------------------------------------------------------
+[PASS] Five class folders verified: {'Attending': 10, 'Looking_Back': 10, 'Side_Talking': 10, 'Using_Mobile_Phone': 10, 'Sleeping': 10} (total=50, 50/50 readable, 50/50 unique filenames & MD5).
+[WARN] RTES Page-1 target is 500 images (100/class); actual count is 50 (10/class, meeting Page-3 general minimum; shortfall=450).
+[PASS] Authoritative owner CSV preserved unchanged (SHA-256=dd89c8e74f30f449..., visible=628, target=193).
+[PASS] metadata.csv, metadata.xlsx (51 rows), and annotations.json match disk images and authoritative counts 50/50.
+[PASS] 50/50 labels/*.txt resolve and annotations/student_annotations.csv is consistent (0 fabricated bounding boxes).
+[PASS] splits/split_manifest.csv verified: 30 train / 10 val / 10 test (6/2/2 per class) across 44 leakage groups (0 leaks).
+[PASS] All PDFs (%PDF header verified), quality CSV/JSON reports, docs, and architecture diagrams exist and are readable.
+[PASS] submission.zip verified (37,673,459 bytes, 127 entries, CRC testzip=OK).
+------------------------------------------------------------------------
+SUMMARY: 7 PASS, 1 WARNING(S), 0 FAILURES

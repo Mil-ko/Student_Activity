@@ -16,6 +16,7 @@ import os
 import socket
 import subprocess
 import sys
+import tempfile
 import threading
 import time
 import urllib.error
@@ -34,7 +35,7 @@ sys.path.insert(0, str(ROOT))
 from app.camera import LiveCameraManager, parse_camera_source, validate_frame_to_rgb
 from app.server import app, infer_image
 
-SCRATCH = Path("/home/miko/.gemini/antigravity-cli/brain/23a2fd8c-152e-4bb7-91ab-0b70b9eec1a0/scratch")
+SCRATCH = Path(tempfile.gettempdir()) / "student_activity_live_test"
 SCRATCH.mkdir(parents=True, exist_ok=True)
 
 

@@ -190,7 +190,7 @@ def main() -> None:
         "unthrottled_max_throughput": unthrottled,
         "paced_10fps_mode": paced_10fps,
     }
-    out_path = ROOT / "audit" / "live_camera_benchmark.json"
+    out_path = Path(sys.argv[1]) if len(sys.argv) > 1 else (ROOT / "audit" / "live_camera_benchmark_with_boxes.json")
     out_path.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report, indent=2))
 

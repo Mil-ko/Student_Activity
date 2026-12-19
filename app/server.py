@@ -23,6 +23,8 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from app.camera import LiveCameraManager, discover_linux_cameras  # noqa: E402
+from app.collection import COLLECTION_CLASSES, RealWorldCollectionManager  # noqa: E402
+from app.scene_analyzer import assess_frame_quality, compute_reliability_metadata  # noqa: E402
 
 MODEL_PATH = ROOT / "model" / "student_activity_mobilenetv3.onnx"
 METRICS_PATH = ROOT / "model" / "training_metrics.json"
@@ -56,19 +58,28 @@ def get_session() -> ort.InferenceSession:
     return _session
 
 
+def _tensor_from_rgb(rgb_img: Image.Image) -> np.ndarray:
+    resized = rgb_img.resize((IMG_SIZE, IMG_SIZE), Image.Resampling.BILINEAR)
+    arr = np.asarray(resized, dtype=np.float32) / 255.0
+    arr = np.transpose(arr, (2, 0, 1))[None, ...]
+    return (arr - MEAN) / STD
+
+
 def preprocess_pil(img: Image.Image) -> tuple[np.ndarray, tuple[int, int]]:
     img = ImageOps.exif_transpose(img)
     orig_size = img.size
-    rgb = img.convert("RGB").resize((IMG_SIZE, IMG_SIZE), Image.Resampling.BILINEAR)
-    arr = np.asarray(rgb, dtype=np.float32) / 255.0
-    arr = np.transpose(arr, (2, 0, 1))[None, ...]
-    arr = (arr - MEAN) / STD
-    return arr, orig_size
+    rgb = img.convert("RGB")
+    return _tensor_from_rgb(rgb), orig_size
 
 
 def infer_image(img: Image.Image) -> dict:
     sess = get_session()
-    tensor, orig_size = preprocess_pil(img)
+    img_t = ImageOps.exif_transpose(img)
+    orig_size = img_t.size
+    rgb_img = img_t if img_t.mode == "RGB" else img_t.convert("RGB")
+    tensor = _tensor_from_rgb(rgb_img)
+    lighting = assess_frame_quality(np.asarray(rgb_img))
+
     t0 = time.perf_counter()
     ort_outs = sess.run(None, {"input": tensor})
     latency_ms = (time.perf_counter() - t0) * 1000.0
@@ -83,22 +94,25 @@ def infer_image(img: Image.Image) -> dict:
     exp = np.exp(logits - np.max(logits))
     probs = exp / np.sum(exp)
     pred_idx = int(np.argmax(probs))
+    probs_dict = {c: round(float(probs[i]), 4) for i, c in enumerate(CLASSES)}
 
     ranked = sorted(
         [{"class": CLASSES[i], "probability": round(float(probs[i]), 4)} for i in range(len(CLASSES))],
         key=lambda x: x["probability"],
         reverse=True,
     )
+    reliability = compute_reliability_metadata(probs=probs_dict, ranked=ranked, lighting_stats=lighting)
     return {
         "predicted_class": CLASSES[pred_idx],
         "confidence": round(float(probs[pred_idx]), 4),
-        "probabilities": {c: round(float(probs[i]), 4) for i, c in enumerate(CLASSES)},
+        "probabilities": probs_dict,
         "ranked": ranked,
         "estimated_visible_students": est_vis,
         "estimated_target_students": est_tgt,
         "inference_ms": round(latency_ms, 2),
         "original_dimensions": f"{orig_size[0]}x{orig_size[1]}",
         "preprocessed_input": f"1x3x{IMG_SIZE}x{IMG_SIZE}",
+        **reliability,
         "disclaimer": (
             "Describes visible classroom behavior in this single image only; "
             "does not measure mental attention or comprehension. Teacher review required."
@@ -107,6 +121,7 @@ def infer_image(img: Image.Image) -> dict:
 
 
 camera_manager = LiveCameraManager(infer_fn=infer_image)
+collection_manager = RealWorldCollectionManager(repo_root=ROOT)
 
 
 @asynccontextmanager
@@ -204,6 +219,11 @@ def serve_corpus_image(activity_class: str, filename: str) -> FileResponse:
 class CameraStartRequest(BaseModel):
     source: str
     target_fps: float = 0.0
+    show_boxes: bool = True
+
+
+class CameraOverlayRequest(BaseModel):
+    show_boxes: bool
 
 
 @app.get("/api/camera/devices")
@@ -214,9 +234,14 @@ def camera_devices() -> dict:
 @app.post("/api/camera/start")
 def camera_start(req: CameraStartRequest) -> dict:
     try:
-        return camera_manager.start(req.source, target_fps=req.target_fps)
+        return camera_manager.start(req.source, target_fps=req.target_fps, show_boxes=req.show_boxes)
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+
+@app.post("/api/camera/overlay")
+def camera_overlay(req: CameraOverlayRequest) -> dict:
+    return camera_manager.set_show_boxes(req.show_boxes)
 
 
 @app.post("/api/camera/stop")
@@ -243,6 +268,129 @@ def camera_stream() -> StreamingResponse:
         camera_manager.mjpeg_generator(),
         media_type="multipart/x-mixed-replace; boundary=frame",
     )
+
+
+@app.post("/api/camera/empty-baseline")
+def camera_set_empty_baseline() -> dict:
+    try:
+        return camera_manager.set_empty_baseline()
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+
+@app.delete("/api/camera/empty-baseline")
+def camera_clear_empty_baseline() -> dict:
+    return camera_manager.clear_empty_baseline()
+
+
+class CaptureRequest(BaseModel):
+    suggested_class: str = "Attending"
+
+
+class AcceptCollectRequest(BaseModel):
+    staged_id: str
+    activity_class: str
+    visible_students: int
+    target_students: int
+    camera_angle: str = "Eye-level front"
+    subject_distance: str = "Close-up"
+    lighting_conditions: str = "Indoor natural/overhead"
+    notes: str = ""
+    session_id: str = ""
+    allow_duplicate: bool = False
+
+
+class RejectCollectRequest(BaseModel):
+    staged_id: str
+
+
+class NewSessionRequest(BaseModel):
+    label: str = ""
+
+
+@app.get("/api/collect/summary")
+def collect_summary() -> dict:
+    return collection_manager.get_summary()
+
+
+@app.post("/api/collect/session/new")
+def collect_new_session(req: NewSessionRequest) -> dict:
+    return collection_manager.start_new_session(label=req.label)
+
+
+@app.post("/api/collect/capture")
+def collect_capture(req: CaptureRequest) -> dict:
+    snap = camera_manager.get_latest_raw_rgb()
+    if snap is None:
+        raise HTTPException(
+            status_code=400,
+            detail="Camera is not streaming yet. Start the camera and wait for at least one processed frame before capturing.",
+        )
+    try:
+        staged = collection_manager.stage_rgb_frame(
+            snap["rgb_frame"],
+            suggested_class=req.suggested_class,
+            camera_source=snap["camera_source"],
+            model_snapshot=snap["model_snapshot"],
+        )
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+    staged["lighting_stats"] = snap["lighting_stats"]
+    staged["model_snapshot"] = snap["model_snapshot"]
+    return staged
+
+
+@app.get("/api/collect/staged/{staged_id}/image")
+def collect_staged_image(staged_id: str) -> Response:
+    jpg = collection_manager.get_staged_jpeg(staged_id)
+    if jpg is None:
+        raise HTTPException(status_code=404, detail="Staged capture not found or expired")
+    return Response(content=jpg, media_type="image/jpeg")
+
+
+@app.post("/api/collect/accept")
+def collect_accept(req: AcceptCollectRequest) -> dict:
+    try:
+        return collection_manager.accept_staged(
+            staged_id=req.staged_id,
+            activity_class=req.activity_class,
+            visible_students=req.visible_students,
+            target_students=req.target_students,
+            camera_angle=req.camera_angle,
+            subject_distance=req.subject_distance,
+            lighting_conditions=req.lighting_conditions,
+            notes=req.notes,
+            session_id=req.session_id,
+            allow_duplicate=req.allow_duplicate,
+        )
+    except KeyError as exc:
+        raise HTTPException(status_code=404, detail=str(exc)) from exc
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+
+@app.post("/api/collect/reject")
+def collect_reject(req: RejectCollectRequest) -> dict:
+    return collection_manager.reject_staged(req.staged_id)
+
+
+@app.get("/api/collect/image/{activity_class}/{filename}")
+def collect_image(activity_class: str, filename: str) -> FileResponse:
+    if activity_class not in COLLECTION_CLASSES:
+        raise HTTPException(status_code=404, detail="Invalid collection class")
+    base_dir = (collection_manager.corpus_dir / activity_class).resolve()
+    target = (base_dir / filename).resolve()
+    if base_dir not in target.parents or not target.is_file():
+        raise HTTPException(status_code=404, detail="Collected image not found")
+    return FileResponse(target)
+
+
+@app.delete("/api/collect/item/{image_id}")
+def collect_delete(image_id: str) -> dict:
+    try:
+        return collection_manager.delete_collected(image_id)
+    except KeyError as exc:
+        raise HTTPException(status_code=404, detail=str(exc)) from exc
 
 
 if __name__ == "__main__":
