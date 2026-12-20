@@ -9,8 +9,8 @@ Tests the full Stage 1 (Frame Quality) -> Stage 2 (Scene Occupancy / Scale / Pos
 5. Optional direct hardware probe via `--source 0` (or `/dev/videoN` / phone stream URL).
 
 Outputs:
-- Visual multi-scenario report sheet: audit/screenshots/camera_validation_matrix.png
-- Full telemetry & latency/FPS summary: audit/live_camera_validation_results.json
+- Visual multi-scenario report sheet: reports/camera_validation_matrix.png
+- Full telemetry & latency/FPS summary: reports/live_camera_validation_results.json
 """
 
 from __future__ import annotations
@@ -35,8 +35,8 @@ from app.camera import LiveCameraManager  # noqa: E402
 from app.server import infer_image  # noqa: E402
 
 SCRATCH = Path("/home/miko/.gemini/antigravity-cli/brain/23a2fd8c-152e-4bb7-91ab-0b70b9eec1a0/scratch")
-SHEET_OUT = ROOT / "audit" / "screenshots" / "camera_validation_matrix.png"
-JSON_OUT = ROOT / "audit" / "live_camera_validation_results.json"
+SHEET_OUT = ROOT / "reports" / "camera_validation_matrix.png"
+JSON_OUT = ROOT / "reports" / "live_camera_validation_results.json"
 
 
 class DynamicScenarioStream:

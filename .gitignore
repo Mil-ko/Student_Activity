@@ -7,10 +7,7 @@ __pycache__/
 *.py[cod]
 
 annotation/
-archive/
-audit/
 deletethis/
-docs/
 quality_assessment/
 submission.zip
 Real_World_Corpus/

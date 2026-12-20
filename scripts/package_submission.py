@@ -52,29 +52,13 @@ def collect_submission_entries() -> list[tuple[Path, str]]:
         "invalid_or_suspicious_annotations.csv",
     ):
         entries.append((ROOT / "quality_assessment" / fname, f"{PREFIX}/quality_assessment/{fname}"))
-    entries.append((ROOT / "quality_assurance" / "REVIEW_TRACKER.csv", f"{PREFIX}/quality_assessment/REVIEW_TRACKER.csv"))
-
-    # 5. Architecture diagrams
-    entries.append((ROOT / "docs" / "diagrams" / "system_architecture.dot", f"{PREFIX}/architecture/architecture_diagram.dot"))
-    entries.append((ROOT / "docs" / "diagrams" / "system_architecture.png", f"{PREFIX}/architecture/architecture_diagram.png"))
-    entries.append((ROOT / "docs" / "diagrams" / "system_architecture.svg", f"{PREFIX}/architecture/architecture_diagram.svg"))
-
-    # 6. Reports
+    # 5. Reports
     entries.append((ROOT / "reports" / "Final_Assignment_Report.pdf", f"{PREFIX}/reports/Final_Assignment_Report.pdf"))
 
-    # 7. Documentation
+    # 6. Annotation guidance
     entries.append((ROOT / "labels" / "LABELING_GUIDE.md", f"{PREFIX}/documentation/LABELING_GUIDE.md"))
-    for fname in (
-        "DATASET_METHODOLOGY.md",
-        "EMBEDDED_SYSTEM_CONSIDERATIONS.md",
-        "PRIVACY_AND_DATA_GOVERNANCE.md",
-        "CLASS_DEFINITIONS.md",
-        "DATA_COLLECTION_AND_PROVENANCE.md",
-        "DATASET_LIMITATIONS.md",
-    ):
-        entries.append((ROOT / "docs" / fname, f"{PREFIX}/documentation/{fname}"))
 
-    # 8. Validation summary (if already generated)
+    # 7. Validation summary (if already generated)
     val_txt = ROOT / "validation" / "validation_results.txt"
     if val_txt.is_file():
         entries.append((val_txt, f"{PREFIX}/validation/validation_results.txt"))

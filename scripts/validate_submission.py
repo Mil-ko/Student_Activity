@@ -147,7 +147,7 @@ def validate_all(check_zip: bool = True) -> list[str]:
     assert all(len(v) == 1 for v in grp_folds.values())
     log_pass(f"splits/split_manifest.csv verified: 30 train / 10 val / 10 test (6/2/2 per class) across {len(grp_splits)} leakage groups (0 leaks).")
 
-    # 6. Verify PDF reports, quality artifacts, and architecture diagrams
+    # 6. Verify PDF reports and quality artifacts
     required_files = [
         CORPUS / "Dataset_Report.pdf",
         ROOT / "reports" / "Final_Assignment_Report.pdf",
@@ -157,20 +157,12 @@ def validate_all(check_zip: bool = True) -> list[str]:
         ROOT / "quality_assessment" / "quality_assessment_results.csv",
         ROOT / "quality_assessment" / "quality_assessment.json",
         ROOT / "quality_assessment" / "invalid_or_suspicious_annotations.csv",
-        ROOT / "docs" / "diagrams" / "system_architecture.dot",
-        ROOT / "docs" / "diagrams" / "system_architecture.png",
-        ROOT / "docs" / "diagrams" / "system_architecture.svg",
-        ROOT / "docs" / "DATASET_METHODOLOGY.md",
-        ROOT / "docs" / "EMBEDDED_SYSTEM_CONSIDERATIONS.md",
-        ROOT / "docs" / "PRIVACY_AND_DATA_GOVERNANCE.md",
     ]
     for rf in required_files:
         assert rf.is_file() and rf.stat().st_size > 0, f"Missing/empty required file: {rf}"
         if rf.suffix == ".pdf":
             assert rf.read_bytes()[:4] == b"%PDF", f"Invalid PDF header: {rf}"
-    with Image.open(ROOT / "docs" / "diagrams" / "system_architecture.png") as diag_im:
-        assert diag_im.size[0] >= 1200 and diag_im.size[1] >= 500
-    log_pass("All PDFs (%PDF header verified), quality CSV/JSON reports, docs, and architecture diagrams exist and are readable.")
+    log_pass("All PDFs (%PDF header verified) and quality CSV/JSON reports exist and are readable.")
 
     # 7. Verify submission.zip archive
     if check_zip:
@@ -178,7 +170,6 @@ def validate_all(check_zip: bool = True) -> list[str]:
         with zipfile.ZipFile(ZIP_PATH, "r") as zf:
             assert zf.testzip() is None
             names = set(zf.namelist())
-            assert len(names) >= 124
             for cls in CLASSES:
                 cls_entries = [n for n in names if n.startswith(f"Student_Activity_Submission/Student_Activity_Corpus/{cls}/")]
                 assert len(cls_entries) == 10, f"Zip class count mismatch for {cls}: {len(cls_entries)}"
@@ -191,12 +182,8 @@ def validate_all(check_zip: bool = True) -> list[str]:
                 "Student_Activity_Submission/quality_assessment/quality_report.pdf",
                 "Student_Activity_Submission/quality_assessment/duplicate_report.csv",
                 "Student_Activity_Submission/quality_assessment/class_distribution.csv",
-                "Student_Activity_Submission/architecture/architecture_diagram.png",
-                "Student_Activity_Submission/architecture/architecture_diagram.svg",
                 "Student_Activity_Submission/reports/Final_Assignment_Report.pdf",
                 "Student_Activity_Submission/documentation/LABELING_GUIDE.md",
-                "Student_Activity_Submission/documentation/DATASET_METHODOLOGY.md",
-                "Student_Activity_Submission/documentation/EMBEDDED_SYSTEM_CONSIDERATIONS.md",
                 "Student_Activity_Submission/validation/validation_results.txt",
             ):
                 assert req_arc in names, f"Missing from submission.zip: {req_arc}"

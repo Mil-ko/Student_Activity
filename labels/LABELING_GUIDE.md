@@ -10,7 +10,7 @@
 
 1. **Human-Verified Visual Inspection Only:** Every `.txt` label must be written only after inspecting the actual image collaboratively. Never batch-generate descriptions from filenames, metadata, or assumptions.
 2. **Zero Invented Details & Evidence Priority:** Describe only what is directly visible in the frame, focusing on behaviorally relevant posture, gaze direction, hand/arm actions, and desk/device/peer interactions. Avoid unnecessary descriptions of clothing, hairstyles, footwear, or unrelated clutter unless briefly needed to identify a target student or occlusion. If student count or gaze is obscured, state `"Uncertain (...)"` cleanly.
-3. **Preserve Corpus Integrity:** Do **not** modify, move, or rename files inside `Student_Activity_Corpus/`, `metadata.csv`, `audit/`, or `backups/`.
+3. **Preserve Corpus Integrity:** Do **not** modify, move, or rename files inside `Student_Activity_Corpus/`, its metadata files, or the active labels without recording the corresponding dataset update.
 4. **No Splits, Training, or Bounding Boxes:** This stage builds natural-language image documentation only. Do not create dataset splits, training scripts, or coordinate/bounding-box annotations.
 
 ---

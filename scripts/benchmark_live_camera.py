@@ -8,7 +8,7 @@ Tests across two modes:
 1. Unthrottled max-throughput mode (target_fps = 0.0)
 2. Edge-paced classroom monitoring mode (target_fps = 10.0)
 
-Writes exact observed measurements to audit/live_camera_benchmark.json.
+Writes exact observed measurements to reports/live_camera_benchmark.json.
 """
 
 from __future__ import annotations
@@ -190,7 +190,8 @@ def main() -> None:
         "unthrottled_max_throughput": unthrottled,
         "paced_10fps_mode": paced_10fps,
     }
-    out_path = Path(sys.argv[1]) if len(sys.argv) > 1 else (ROOT / "audit" / "live_camera_benchmark_with_boxes.json")
+    out_path = Path(sys.argv[1]) if len(sys.argv) > 1 else (ROOT / "reports" / "live_camera_benchmark.json")
+    out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report, indent=2))
 
