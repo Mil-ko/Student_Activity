@@ -183,8 +183,8 @@ def validate_all(check_zip: bool = True) -> list[str]:
                 "Student_Activity_Submission/quality_assessment/duplicate_report.csv",
                 "Student_Activity_Submission/quality_assessment/class_distribution.csv",
                 "Student_Activity_Submission/reports/Final_Assignment_Report.pdf",
+                "Student_Activity_Submission/MILKESA ABOMA.docx",
                 "Student_Activity_Submission/documentation/LABELING_GUIDE.md",
-                "Student_Activity_Submission/validation/validation_results.txt",
             ):
                 assert req_arc in names, f"Missing from submission.zip: {req_arc}"
         log_pass(f"submission.zip verified ({ZIP_PATH.stat().st_size:,} bytes, {len(names)} entries, CRC testzip=OK).")

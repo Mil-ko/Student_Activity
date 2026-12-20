@@ -54,14 +54,10 @@ def collect_submission_entries() -> list[tuple[Path, str]]:
         entries.append((ROOT / "quality_assessment" / fname, f"{PREFIX}/quality_assessment/{fname}"))
     # 5. Reports
     entries.append((ROOT / "reports" / "Final_Assignment_Report.pdf", f"{PREFIX}/reports/Final_Assignment_Report.pdf"))
+    entries.append((ROOT / "MILKESA ABOMA.docx", f"{PREFIX}/MILKESA ABOMA.docx"))
 
     # 6. Annotation guidance
     entries.append((ROOT / "labels" / "LABELING_GUIDE.md", f"{PREFIX}/documentation/LABELING_GUIDE.md"))
-
-    # 7. Validation summary (if already generated)
-    val_txt = ROOT / "validation" / "validation_results.txt"
-    if val_txt.is_file():
-        entries.append((val_txt, f"{PREFIX}/validation/validation_results.txt"))
 
     return entries
 
